@@ -1,0 +1,6 @@
+{
+  "experiments": [
+    "configs/smoke_webshop.json",
+    "configs/smoke_gaia.json"
+  ]
+}

@@ -1,0 +1,2 @@
+[console_scripts]
+hr-agent-rl = hr_agent_rl.cli.main:main

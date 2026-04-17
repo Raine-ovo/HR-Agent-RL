@@ -1,0 +1,7202 @@
+[
+  {
+    "task_id": "gaia_0001",
+    "question": "What is the capital of Japan?",
+    "answer": "Tokyo",
+    "tool_context": {
+      "search": {
+        "capital of japan": "Tokyo is the capital of Japan."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0002",
+    "question": "Name the capital city of Japan.",
+    "answer": "Tokyo",
+    "tool_context": {
+      "search": {
+        "capital of japan": "Tokyo is the capital of Japan."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0003",
+    "question": "Which city is the capital of Japan?",
+    "answer": "Tokyo",
+    "tool_context": {
+      "search": {
+        "capital of japan": "Tokyo is the capital of Japan."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0004",
+    "question": "Identify the capital of Japan.",
+    "answer": "Tokyo",
+    "tool_context": {
+      "search": {
+        "capital of japan": "Tokyo is the capital of Japan."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0005",
+    "question": "For the country Japan, what is its capital?",
+    "answer": "Tokyo",
+    "tool_context": {
+      "search": {
+        "capital of japan": "Tokyo is the capital of Japan."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0006",
+    "question": "Tell me the capital of Japan.",
+    "answer": "Tokyo",
+    "tool_context": {
+      "search": {
+        "capital of japan": "Tokyo is the capital of Japan."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0007",
+    "question": "What is the capital of France?",
+    "answer": "Paris",
+    "tool_context": {
+      "search": {
+        "capital of france": "Paris is the capital of France."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0008",
+    "question": "Name the capital city of France.",
+    "answer": "Paris",
+    "tool_context": {
+      "search": {
+        "capital of france": "Paris is the capital of France."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0009",
+    "question": "Which city is the capital of France?",
+    "answer": "Paris",
+    "tool_context": {
+      "search": {
+        "capital of france": "Paris is the capital of France."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0010",
+    "question": "Identify the capital of France.",
+    "answer": "Paris",
+    "tool_context": {
+      "search": {
+        "capital of france": "Paris is the capital of France."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0011",
+    "question": "For the country France, what is its capital?",
+    "answer": "Paris",
+    "tool_context": {
+      "search": {
+        "capital of france": "Paris is the capital of France."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0012",
+    "question": "Tell me the capital of France.",
+    "answer": "Paris",
+    "tool_context": {
+      "search": {
+        "capital of france": "Paris is the capital of France."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0013",
+    "question": "What is the capital of Germany?",
+    "answer": "Berlin",
+    "tool_context": {
+      "search": {
+        "capital of germany": "Berlin is the capital of Germany."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0014",
+    "question": "Name the capital city of Germany.",
+    "answer": "Berlin",
+    "tool_context": {
+      "search": {
+        "capital of germany": "Berlin is the capital of Germany."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0015",
+    "question": "Which city is the capital of Germany?",
+    "answer": "Berlin",
+    "tool_context": {
+      "search": {
+        "capital of germany": "Berlin is the capital of Germany."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0016",
+    "question": "Identify the capital of Germany.",
+    "answer": "Berlin",
+    "tool_context": {
+      "search": {
+        "capital of germany": "Berlin is the capital of Germany."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0017",
+    "question": "For the country Germany, what is its capital?",
+    "answer": "Berlin",
+    "tool_context": {
+      "search": {
+        "capital of germany": "Berlin is the capital of Germany."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0018",
+    "question": "Tell me the capital of Germany.",
+    "answer": "Berlin",
+    "tool_context": {
+      "search": {
+        "capital of germany": "Berlin is the capital of Germany."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0019",
+    "question": "What is the capital of Italy?",
+    "answer": "Rome",
+    "tool_context": {
+      "search": {
+        "capital of italy": "Rome is the capital of Italy."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0020",
+    "question": "Name the capital city of Italy.",
+    "answer": "Rome",
+    "tool_context": {
+      "search": {
+        "capital of italy": "Rome is the capital of Italy."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0021",
+    "question": "Which city is the capital of Italy?",
+    "answer": "Rome",
+    "tool_context": {
+      "search": {
+        "capital of italy": "Rome is the capital of Italy."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0022",
+    "question": "Identify the capital of Italy.",
+    "answer": "Rome",
+    "tool_context": {
+      "search": {
+        "capital of italy": "Rome is the capital of Italy."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0023",
+    "question": "For the country Italy, what is its capital?",
+    "answer": "Rome",
+    "tool_context": {
+      "search": {
+        "capital of italy": "Rome is the capital of Italy."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0024",
+    "question": "Tell me the capital of Italy.",
+    "answer": "Rome",
+    "tool_context": {
+      "search": {
+        "capital of italy": "Rome is the capital of Italy."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0025",
+    "question": "What is the capital of Canada?",
+    "answer": "Ottawa",
+    "tool_context": {
+      "search": {
+        "capital of canada": "Ottawa is the capital of Canada."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0026",
+    "question": "Name the capital city of Canada.",
+    "answer": "Ottawa",
+    "tool_context": {
+      "search": {
+        "capital of canada": "Ottawa is the capital of Canada."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0027",
+    "question": "Which city is the capital of Canada?",
+    "answer": "Ottawa",
+    "tool_context": {
+      "search": {
+        "capital of canada": "Ottawa is the capital of Canada."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0028",
+    "question": "Identify the capital of Canada.",
+    "answer": "Ottawa",
+    "tool_context": {
+      "search": {
+        "capital of canada": "Ottawa is the capital of Canada."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0029",
+    "question": "For the country Canada, what is its capital?",
+    "answer": "Ottawa",
+    "tool_context": {
+      "search": {
+        "capital of canada": "Ottawa is the capital of Canada."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0030",
+    "question": "Tell me the capital of Canada.",
+    "answer": "Ottawa",
+    "tool_context": {
+      "search": {
+        "capital of canada": "Ottawa is the capital of Canada."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0031",
+    "question": "What is the capital of Australia?",
+    "answer": "Canberra",
+    "tool_context": {
+      "search": {
+        "capital of australia": "Canberra is the capital of Australia."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0032",
+    "question": "Name the capital city of Australia.",
+    "answer": "Canberra",
+    "tool_context": {
+      "search": {
+        "capital of australia": "Canberra is the capital of Australia."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0033",
+    "question": "Which city is the capital of Australia?",
+    "answer": "Canberra",
+    "tool_context": {
+      "search": {
+        "capital of australia": "Canberra is the capital of Australia."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0034",
+    "question": "Identify the capital of Australia.",
+    "answer": "Canberra",
+    "tool_context": {
+      "search": {
+        "capital of australia": "Canberra is the capital of Australia."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0035",
+    "question": "For the country Australia, what is its capital?",
+    "answer": "Canberra",
+    "tool_context": {
+      "search": {
+        "capital of australia": "Canberra is the capital of Australia."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0036",
+    "question": "Tell me the capital of Australia.",
+    "answer": "Canberra",
+    "tool_context": {
+      "search": {
+        "capital of australia": "Canberra is the capital of Australia."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0037",
+    "question": "What is the capital of Brazil?",
+    "answer": "Brasilia",
+    "tool_context": {
+      "search": {
+        "capital of brazil": "Brasilia is the capital of Brazil."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0038",
+    "question": "Name the capital city of Brazil.",
+    "answer": "Brasilia",
+    "tool_context": {
+      "search": {
+        "capital of brazil": "Brasilia is the capital of Brazil."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0039",
+    "question": "Which city is the capital of Brazil?",
+    "answer": "Brasilia",
+    "tool_context": {
+      "search": {
+        "capital of brazil": "Brasilia is the capital of Brazil."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0040",
+    "question": "Identify the capital of Brazil.",
+    "answer": "Brasilia",
+    "tool_context": {
+      "search": {
+        "capital of brazil": "Brasilia is the capital of Brazil."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0041",
+    "question": "For the country Brazil, what is its capital?",
+    "answer": "Brasilia",
+    "tool_context": {
+      "search": {
+        "capital of brazil": "Brasilia is the capital of Brazil."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0042",
+    "question": "Tell me the capital of Brazil.",
+    "answer": "Brasilia",
+    "tool_context": {
+      "search": {
+        "capital of brazil": "Brasilia is the capital of Brazil."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0043",
+    "question": "What is the capital of Spain?",
+    "answer": "Madrid",
+    "tool_context": {
+      "search": {
+        "capital of spain": "Madrid is the capital of Spain."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0044",
+    "question": "Name the capital city of Spain.",
+    "answer": "Madrid",
+    "tool_context": {
+      "search": {
+        "capital of spain": "Madrid is the capital of Spain."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0045",
+    "question": "Which city is the capital of Spain?",
+    "answer": "Madrid",
+    "tool_context": {
+      "search": {
+        "capital of spain": "Madrid is the capital of Spain."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0046",
+    "question": "Identify the capital of Spain.",
+    "answer": "Madrid",
+    "tool_context": {
+      "search": {
+        "capital of spain": "Madrid is the capital of Spain."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0047",
+    "question": "For the country Spain, what is its capital?",
+    "answer": "Madrid",
+    "tool_context": {
+      "search": {
+        "capital of spain": "Madrid is the capital of Spain."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0048",
+    "question": "Tell me the capital of Spain.",
+    "answer": "Madrid",
+    "tool_context": {
+      "search": {
+        "capital of spain": "Madrid is the capital of Spain."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0049",
+    "question": "What is the capital of Portugal?",
+    "answer": "Lisbon",
+    "tool_context": {
+      "search": {
+        "capital of portugal": "Lisbon is the capital of Portugal."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0050",
+    "question": "Name the capital city of Portugal.",
+    "answer": "Lisbon",
+    "tool_context": {
+      "search": {
+        "capital of portugal": "Lisbon is the capital of Portugal."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0051",
+    "question": "Which city is the capital of Portugal?",
+    "answer": "Lisbon",
+    "tool_context": {
+      "search": {
+        "capital of portugal": "Lisbon is the capital of Portugal."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0052",
+    "question": "Identify the capital of Portugal.",
+    "answer": "Lisbon",
+    "tool_context": {
+      "search": {
+        "capital of portugal": "Lisbon is the capital of Portugal."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0053",
+    "question": "For the country Portugal, what is its capital?",
+    "answer": "Lisbon",
+    "tool_context": {
+      "search": {
+        "capital of portugal": "Lisbon is the capital of Portugal."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0054",
+    "question": "Tell me the capital of Portugal.",
+    "answer": "Lisbon",
+    "tool_context": {
+      "search": {
+        "capital of portugal": "Lisbon is the capital of Portugal."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0055",
+    "question": "What is the capital of India?",
+    "answer": "New Delhi",
+    "tool_context": {
+      "search": {
+        "capital of india": "New Delhi is the capital of India."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0056",
+    "question": "Name the capital city of India.",
+    "answer": "New Delhi",
+    "tool_context": {
+      "search": {
+        "capital of india": "New Delhi is the capital of India."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0057",
+    "question": "Which city is the capital of India?",
+    "answer": "New Delhi",
+    "tool_context": {
+      "search": {
+        "capital of india": "New Delhi is the capital of India."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0058",
+    "question": "Identify the capital of India.",
+    "answer": "New Delhi",
+    "tool_context": {
+      "search": {
+        "capital of india": "New Delhi is the capital of India."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0059",
+    "question": "For the country India, what is its capital?",
+    "answer": "New Delhi",
+    "tool_context": {
+      "search": {
+        "capital of india": "New Delhi is the capital of India."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0060",
+    "question": "Tell me the capital of India.",
+    "answer": "New Delhi",
+    "tool_context": {
+      "search": {
+        "capital of india": "New Delhi is the capital of India."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0061",
+    "question": "What is the capital of China?",
+    "answer": "Beijing",
+    "tool_context": {
+      "search": {
+        "capital of china": "Beijing is the capital of China."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0062",
+    "question": "Name the capital city of China.",
+    "answer": "Beijing",
+    "tool_context": {
+      "search": {
+        "capital of china": "Beijing is the capital of China."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0063",
+    "question": "Which city is the capital of China?",
+    "answer": "Beijing",
+    "tool_context": {
+      "search": {
+        "capital of china": "Beijing is the capital of China."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0064",
+    "question": "Identify the capital of China.",
+    "answer": "Beijing",
+    "tool_context": {
+      "search": {
+        "capital of china": "Beijing is the capital of China."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0065",
+    "question": "For the country China, what is its capital?",
+    "answer": "Beijing",
+    "tool_context": {
+      "search": {
+        "capital of china": "Beijing is the capital of China."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0066",
+    "question": "Tell me the capital of China.",
+    "answer": "Beijing",
+    "tool_context": {
+      "search": {
+        "capital of china": "Beijing is the capital of China."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0067",
+    "question": "What is the capital of South Korea?",
+    "answer": "Seoul",
+    "tool_context": {
+      "search": {
+        "capital of south korea": "Seoul is the capital of South Korea."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0068",
+    "question": "Name the capital city of South Korea.",
+    "answer": "Seoul",
+    "tool_context": {
+      "search": {
+        "capital of south korea": "Seoul is the capital of South Korea."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0069",
+    "question": "Which city is the capital of South Korea?",
+    "answer": "Seoul",
+    "tool_context": {
+      "search": {
+        "capital of south korea": "Seoul is the capital of South Korea."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0070",
+    "question": "Identify the capital of South Korea.",
+    "answer": "Seoul",
+    "tool_context": {
+      "search": {
+        "capital of south korea": "Seoul is the capital of South Korea."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0071",
+    "question": "For the country South Korea, what is its capital?",
+    "answer": "Seoul",
+    "tool_context": {
+      "search": {
+        "capital of south korea": "Seoul is the capital of South Korea."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0072",
+    "question": "Tell me the capital of South Korea.",
+    "answer": "Seoul",
+    "tool_context": {
+      "search": {
+        "capital of south korea": "Seoul is the capital of South Korea."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0073",
+    "question": "What is the capital of Mexico?",
+    "answer": "Mexico City",
+    "tool_context": {
+      "search": {
+        "capital of mexico": "Mexico City is the capital of Mexico."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0074",
+    "question": "Name the capital city of Mexico.",
+    "answer": "Mexico City",
+    "tool_context": {
+      "search": {
+        "capital of mexico": "Mexico City is the capital of Mexico."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0075",
+    "question": "Which city is the capital of Mexico?",
+    "answer": "Mexico City",
+    "tool_context": {
+      "search": {
+        "capital of mexico": "Mexico City is the capital of Mexico."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0076",
+    "question": "Identify the capital of Mexico.",
+    "answer": "Mexico City",
+    "tool_context": {
+      "search": {
+        "capital of mexico": "Mexico City is the capital of Mexico."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0077",
+    "question": "For the country Mexico, what is its capital?",
+    "answer": "Mexico City",
+    "tool_context": {
+      "search": {
+        "capital of mexico": "Mexico City is the capital of Mexico."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0078",
+    "question": "Tell me the capital of Mexico.",
+    "answer": "Mexico City",
+    "tool_context": {
+      "search": {
+        "capital of mexico": "Mexico City is the capital of Mexico."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0079",
+    "question": "What is the capital of Argentina?",
+    "answer": "Buenos Aires",
+    "tool_context": {
+      "search": {
+        "capital of argentina": "Buenos Aires is the capital of Argentina."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0080",
+    "question": "Name the capital city of Argentina.",
+    "answer": "Buenos Aires",
+    "tool_context": {
+      "search": {
+        "capital of argentina": "Buenos Aires is the capital of Argentina."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0081",
+    "question": "Which city is the capital of Argentina?",
+    "answer": "Buenos Aires",
+    "tool_context": {
+      "search": {
+        "capital of argentina": "Buenos Aires is the capital of Argentina."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0082",
+    "question": "Identify the capital of Argentina.",
+    "answer": "Buenos Aires",
+    "tool_context": {
+      "search": {
+        "capital of argentina": "Buenos Aires is the capital of Argentina."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0083",
+    "question": "For the country Argentina, what is its capital?",
+    "answer": "Buenos Aires",
+    "tool_context": {
+      "search": {
+        "capital of argentina": "Buenos Aires is the capital of Argentina."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0084",
+    "question": "Tell me the capital of Argentina.",
+    "answer": "Buenos Aires",
+    "tool_context": {
+      "search": {
+        "capital of argentina": "Buenos Aires is the capital of Argentina."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0085",
+    "question": "What is the capital of Egypt?",
+    "answer": "Cairo",
+    "tool_context": {
+      "search": {
+        "capital of egypt": "Cairo is the capital of Egypt."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0086",
+    "question": "Name the capital city of Egypt.",
+    "answer": "Cairo",
+    "tool_context": {
+      "search": {
+        "capital of egypt": "Cairo is the capital of Egypt."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0087",
+    "question": "Which city is the capital of Egypt?",
+    "answer": "Cairo",
+    "tool_context": {
+      "search": {
+        "capital of egypt": "Cairo is the capital of Egypt."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0088",
+    "question": "Identify the capital of Egypt.",
+    "answer": "Cairo",
+    "tool_context": {
+      "search": {
+        "capital of egypt": "Cairo is the capital of Egypt."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0089",
+    "question": "For the country Egypt, what is its capital?",
+    "answer": "Cairo",
+    "tool_context": {
+      "search": {
+        "capital of egypt": "Cairo is the capital of Egypt."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0090",
+    "question": "Tell me the capital of Egypt.",
+    "answer": "Cairo",
+    "tool_context": {
+      "search": {
+        "capital of egypt": "Cairo is the capital of Egypt."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0091",
+    "question": "What is the capital of Kenya?",
+    "answer": "Nairobi",
+    "tool_context": {
+      "search": {
+        "capital of kenya": "Nairobi is the capital of Kenya."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0092",
+    "question": "Name the capital city of Kenya.",
+    "answer": "Nairobi",
+    "tool_context": {
+      "search": {
+        "capital of kenya": "Nairobi is the capital of Kenya."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0093",
+    "question": "Which city is the capital of Kenya?",
+    "answer": "Nairobi",
+    "tool_context": {
+      "search": {
+        "capital of kenya": "Nairobi is the capital of Kenya."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0094",
+    "question": "Identify the capital of Kenya.",
+    "answer": "Nairobi",
+    "tool_context": {
+      "search": {
+        "capital of kenya": "Nairobi is the capital of Kenya."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0095",
+    "question": "For the country Kenya, what is its capital?",
+    "answer": "Nairobi",
+    "tool_context": {
+      "search": {
+        "capital of kenya": "Nairobi is the capital of Kenya."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0096",
+    "question": "Tell me the capital of Kenya.",
+    "answer": "Nairobi",
+    "tool_context": {
+      "search": {
+        "capital of kenya": "Nairobi is the capital of Kenya."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0097",
+    "question": "What is the capital of Norway?",
+    "answer": "Oslo",
+    "tool_context": {
+      "search": {
+        "capital of norway": "Oslo is the capital of Norway."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0098",
+    "question": "Name the capital city of Norway.",
+    "answer": "Oslo",
+    "tool_context": {
+      "search": {
+        "capital of norway": "Oslo is the capital of Norway."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0099",
+    "question": "Which city is the capital of Norway?",
+    "answer": "Oslo",
+    "tool_context": {
+      "search": {
+        "capital of norway": "Oslo is the capital of Norway."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0100",
+    "question": "Identify the capital of Norway.",
+    "answer": "Oslo",
+    "tool_context": {
+      "search": {
+        "capital of norway": "Oslo is the capital of Norway."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0101",
+    "question": "For the country Norway, what is its capital?",
+    "answer": "Oslo",
+    "tool_context": {
+      "search": {
+        "capital of norway": "Oslo is the capital of Norway."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0102",
+    "question": "Tell me the capital of Norway.",
+    "answer": "Oslo",
+    "tool_context": {
+      "search": {
+        "capital of norway": "Oslo is the capital of Norway."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0103",
+    "question": "What is the capital of Sweden?",
+    "answer": "Stockholm",
+    "tool_context": {
+      "search": {
+        "capital of sweden": "Stockholm is the capital of Sweden."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0104",
+    "question": "Name the capital city of Sweden.",
+    "answer": "Stockholm",
+    "tool_context": {
+      "search": {
+        "capital of sweden": "Stockholm is the capital of Sweden."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0105",
+    "question": "Which city is the capital of Sweden?",
+    "answer": "Stockholm",
+    "tool_context": {
+      "search": {
+        "capital of sweden": "Stockholm is the capital of Sweden."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0106",
+    "question": "Identify the capital of Sweden.",
+    "answer": "Stockholm",
+    "tool_context": {
+      "search": {
+        "capital of sweden": "Stockholm is the capital of Sweden."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0107",
+    "question": "For the country Sweden, what is its capital?",
+    "answer": "Stockholm",
+    "tool_context": {
+      "search": {
+        "capital of sweden": "Stockholm is the capital of Sweden."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0108",
+    "question": "Tell me the capital of Sweden.",
+    "answer": "Stockholm",
+    "tool_context": {
+      "search": {
+        "capital of sweden": "Stockholm is the capital of Sweden."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0109",
+    "question": "What is the capital of Finland?",
+    "answer": "Helsinki",
+    "tool_context": {
+      "search": {
+        "capital of finland": "Helsinki is the capital of Finland."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0110",
+    "question": "Name the capital city of Finland.",
+    "answer": "Helsinki",
+    "tool_context": {
+      "search": {
+        "capital of finland": "Helsinki is the capital of Finland."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0111",
+    "question": "Which city is the capital of Finland?",
+    "answer": "Helsinki",
+    "tool_context": {
+      "search": {
+        "capital of finland": "Helsinki is the capital of Finland."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0112",
+    "question": "Identify the capital of Finland.",
+    "answer": "Helsinki",
+    "tool_context": {
+      "search": {
+        "capital of finland": "Helsinki is the capital of Finland."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0113",
+    "question": "For the country Finland, what is its capital?",
+    "answer": "Helsinki",
+    "tool_context": {
+      "search": {
+        "capital of finland": "Helsinki is the capital of Finland."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0114",
+    "question": "Tell me the capital of Finland.",
+    "answer": "Helsinki",
+    "tool_context": {
+      "search": {
+        "capital of finland": "Helsinki is the capital of Finland."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0115",
+    "question": "What is the capital of Poland?",
+    "answer": "Warsaw",
+    "tool_context": {
+      "search": {
+        "capital of poland": "Warsaw is the capital of Poland."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0116",
+    "question": "Name the capital city of Poland.",
+    "answer": "Warsaw",
+    "tool_context": {
+      "search": {
+        "capital of poland": "Warsaw is the capital of Poland."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0117",
+    "question": "Which city is the capital of Poland?",
+    "answer": "Warsaw",
+    "tool_context": {
+      "search": {
+        "capital of poland": "Warsaw is the capital of Poland."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0118",
+    "question": "Identify the capital of Poland.",
+    "answer": "Warsaw",
+    "tool_context": {
+      "search": {
+        "capital of poland": "Warsaw is the capital of Poland."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0119",
+    "question": "For the country Poland, what is its capital?",
+    "answer": "Warsaw",
+    "tool_context": {
+      "search": {
+        "capital of poland": "Warsaw is the capital of Poland."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0120",
+    "question": "Tell me the capital of Poland.",
+    "answer": "Warsaw",
+    "tool_context": {
+      "search": {
+        "capital of poland": "Warsaw is the capital of Poland."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0121",
+    "question": "What is the capital of Greece?",
+    "answer": "Athens",
+    "tool_context": {
+      "search": {
+        "capital of greece": "Athens is the capital of Greece."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0122",
+    "question": "Name the capital city of Greece.",
+    "answer": "Athens",
+    "tool_context": {
+      "search": {
+        "capital of greece": "Athens is the capital of Greece."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0123",
+    "question": "Which city is the capital of Greece?",
+    "answer": "Athens",
+    "tool_context": {
+      "search": {
+        "capital of greece": "Athens is the capital of Greece."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0124",
+    "question": "Identify the capital of Greece.",
+    "answer": "Athens",
+    "tool_context": {
+      "search": {
+        "capital of greece": "Athens is the capital of Greece."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0125",
+    "question": "For the country Greece, what is its capital?",
+    "answer": "Athens",
+    "tool_context": {
+      "search": {
+        "capital of greece": "Athens is the capital of Greece."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0126",
+    "question": "Tell me the capital of Greece.",
+    "answer": "Athens",
+    "tool_context": {
+      "search": {
+        "capital of greece": "Athens is the capital of Greece."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0127",
+    "question": "What is the capital of Turkey?",
+    "answer": "Ankara",
+    "tool_context": {
+      "search": {
+        "capital of turkey": "Ankara is the capital of Turkey."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0128",
+    "question": "Name the capital city of Turkey.",
+    "answer": "Ankara",
+    "tool_context": {
+      "search": {
+        "capital of turkey": "Ankara is the capital of Turkey."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0129",
+    "question": "Which city is the capital of Turkey?",
+    "answer": "Ankara",
+    "tool_context": {
+      "search": {
+        "capital of turkey": "Ankara is the capital of Turkey."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0130",
+    "question": "Identify the capital of Turkey.",
+    "answer": "Ankara",
+    "tool_context": {
+      "search": {
+        "capital of turkey": "Ankara is the capital of Turkey."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0131",
+    "question": "For the country Turkey, what is its capital?",
+    "answer": "Ankara",
+    "tool_context": {
+      "search": {
+        "capital of turkey": "Ankara is the capital of Turkey."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0132",
+    "question": "Tell me the capital of Turkey.",
+    "answer": "Ankara",
+    "tool_context": {
+      "search": {
+        "capital of turkey": "Ankara is the capital of Turkey."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0133",
+    "question": "What is the capital of Thailand?",
+    "answer": "Bangkok",
+    "tool_context": {
+      "search": {
+        "capital of thailand": "Bangkok is the capital of Thailand."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0134",
+    "question": "Name the capital city of Thailand.",
+    "answer": "Bangkok",
+    "tool_context": {
+      "search": {
+        "capital of thailand": "Bangkok is the capital of Thailand."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0135",
+    "question": "Which city is the capital of Thailand?",
+    "answer": "Bangkok",
+    "tool_context": {
+      "search": {
+        "capital of thailand": "Bangkok is the capital of Thailand."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0136",
+    "question": "Identify the capital of Thailand.",
+    "answer": "Bangkok",
+    "tool_context": {
+      "search": {
+        "capital of thailand": "Bangkok is the capital of Thailand."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0137",
+    "question": "For the country Thailand, what is its capital?",
+    "answer": "Bangkok",
+    "tool_context": {
+      "search": {
+        "capital of thailand": "Bangkok is the capital of Thailand."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0138",
+    "question": "Tell me the capital of Thailand.",
+    "answer": "Bangkok",
+    "tool_context": {
+      "search": {
+        "capital of thailand": "Bangkok is the capital of Thailand."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0139",
+    "question": "What is the capital of Vietnam?",
+    "answer": "Hanoi",
+    "tool_context": {
+      "search": {
+        "capital of vietnam": "Hanoi is the capital of Vietnam."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0140",
+    "question": "Name the capital city of Vietnam.",
+    "answer": "Hanoi",
+    "tool_context": {
+      "search": {
+        "capital of vietnam": "Hanoi is the capital of Vietnam."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0141",
+    "question": "Which city is the capital of Vietnam?",
+    "answer": "Hanoi",
+    "tool_context": {
+      "search": {
+        "capital of vietnam": "Hanoi is the capital of Vietnam."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0142",
+    "question": "Identify the capital of Vietnam.",
+    "answer": "Hanoi",
+    "tool_context": {
+      "search": {
+        "capital of vietnam": "Hanoi is the capital of Vietnam."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0143",
+    "question": "For the country Vietnam, what is its capital?",
+    "answer": "Hanoi",
+    "tool_context": {
+      "search": {
+        "capital of vietnam": "Hanoi is the capital of Vietnam."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0144",
+    "question": "Tell me the capital of Vietnam.",
+    "answer": "Hanoi",
+    "tool_context": {
+      "search": {
+        "capital of vietnam": "Hanoi is the capital of Vietnam."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0145",
+    "question": "What is the capital of Indonesia?",
+    "answer": "Jakarta",
+    "tool_context": {
+      "search": {
+        "capital of indonesia": "Jakarta is the capital of Indonesia."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0146",
+    "question": "Name the capital city of Indonesia.",
+    "answer": "Jakarta",
+    "tool_context": {
+      "search": {
+        "capital of indonesia": "Jakarta is the capital of Indonesia."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0147",
+    "question": "Which city is the capital of Indonesia?",
+    "answer": "Jakarta",
+    "tool_context": {
+      "search": {
+        "capital of indonesia": "Jakarta is the capital of Indonesia."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0148",
+    "question": "Identify the capital of Indonesia.",
+    "answer": "Jakarta",
+    "tool_context": {
+      "search": {
+        "capital of indonesia": "Jakarta is the capital of Indonesia."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0149",
+    "question": "For the country Indonesia, what is its capital?",
+    "answer": "Jakarta",
+    "tool_context": {
+      "search": {
+        "capital of indonesia": "Jakarta is the capital of Indonesia."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0150",
+    "question": "Tell me the capital of Indonesia.",
+    "answer": "Jakarta",
+    "tool_context": {
+      "search": {
+        "capital of indonesia": "Jakarta is the capital of Indonesia."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0151",
+    "question": "What is the capital of Philippines?",
+    "answer": "Manila",
+    "tool_context": {
+      "search": {
+        "capital of philippines": "Manila is the capital of Philippines."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0152",
+    "question": "Name the capital city of Philippines.",
+    "answer": "Manila",
+    "tool_context": {
+      "search": {
+        "capital of philippines": "Manila is the capital of Philippines."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0153",
+    "question": "Which city is the capital of Philippines?",
+    "answer": "Manila",
+    "tool_context": {
+      "search": {
+        "capital of philippines": "Manila is the capital of Philippines."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0154",
+    "question": "Identify the capital of Philippines.",
+    "answer": "Manila",
+    "tool_context": {
+      "search": {
+        "capital of philippines": "Manila is the capital of Philippines."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0155",
+    "question": "For the country Philippines, what is its capital?",
+    "answer": "Manila",
+    "tool_context": {
+      "search": {
+        "capital of philippines": "Manila is the capital of Philippines."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0156",
+    "question": "Tell me the capital of Philippines.",
+    "answer": "Manila",
+    "tool_context": {
+      "search": {
+        "capital of philippines": "Manila is the capital of Philippines."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0157",
+    "question": "What is the capital of Saudi Arabia?",
+    "answer": "Riyadh",
+    "tool_context": {
+      "search": {
+        "capital of saudi arabia": "Riyadh is the capital of Saudi Arabia."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0158",
+    "question": "Name the capital city of Saudi Arabia.",
+    "answer": "Riyadh",
+    "tool_context": {
+      "search": {
+        "capital of saudi arabia": "Riyadh is the capital of Saudi Arabia."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0159",
+    "question": "Which city is the capital of Saudi Arabia?",
+    "answer": "Riyadh",
+    "tool_context": {
+      "search": {
+        "capital of saudi arabia": "Riyadh is the capital of Saudi Arabia."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0160",
+    "question": "Identify the capital of Saudi Arabia.",
+    "answer": "Riyadh",
+    "tool_context": {
+      "search": {
+        "capital of saudi arabia": "Riyadh is the capital of Saudi Arabia."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0161",
+    "question": "For the country Saudi Arabia, what is its capital?",
+    "answer": "Riyadh",
+    "tool_context": {
+      "search": {
+        "capital of saudi arabia": "Riyadh is the capital of Saudi Arabia."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0162",
+    "question": "Tell me the capital of Saudi Arabia.",
+    "answer": "Riyadh",
+    "tool_context": {
+      "search": {
+        "capital of saudi arabia": "Riyadh is the capital of Saudi Arabia."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0163",
+    "question": "What is the capital of United Arab Emirates?",
+    "answer": "Abu Dhabi",
+    "tool_context": {
+      "search": {
+        "capital of united arab emirates": "Abu Dhabi is the capital of United Arab Emirates."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0164",
+    "question": "Name the capital city of United Arab Emirates.",
+    "answer": "Abu Dhabi",
+    "tool_context": {
+      "search": {
+        "capital of united arab emirates": "Abu Dhabi is the capital of United Arab Emirates."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0165",
+    "question": "Which city is the capital of United Arab Emirates?",
+    "answer": "Abu Dhabi",
+    "tool_context": {
+      "search": {
+        "capital of united arab emirates": "Abu Dhabi is the capital of United Arab Emirates."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0166",
+    "question": "Identify the capital of United Arab Emirates.",
+    "answer": "Abu Dhabi",
+    "tool_context": {
+      "search": {
+        "capital of united arab emirates": "Abu Dhabi is the capital of United Arab Emirates."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0167",
+    "question": "For the country United Arab Emirates, what is its capital?",
+    "answer": "Abu Dhabi",
+    "tool_context": {
+      "search": {
+        "capital of united arab emirates": "Abu Dhabi is the capital of United Arab Emirates."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0168",
+    "question": "Tell me the capital of United Arab Emirates.",
+    "answer": "Abu Dhabi",
+    "tool_context": {
+      "search": {
+        "capital of united arab emirates": "Abu Dhabi is the capital of United Arab Emirates."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0169",
+    "question": "What is the capital of South Africa?",
+    "answer": "Pretoria",
+    "tool_context": {
+      "search": {
+        "capital of south africa": "Pretoria is the capital of South Africa."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0170",
+    "question": "Name the capital city of South Africa.",
+    "answer": "Pretoria",
+    "tool_context": {
+      "search": {
+        "capital of south africa": "Pretoria is the capital of South Africa."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0171",
+    "question": "Which city is the capital of South Africa?",
+    "answer": "Pretoria",
+    "tool_context": {
+      "search": {
+        "capital of south africa": "Pretoria is the capital of South Africa."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0172",
+    "question": "Identify the capital of South Africa.",
+    "answer": "Pretoria",
+    "tool_context": {
+      "search": {
+        "capital of south africa": "Pretoria is the capital of South Africa."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0173",
+    "question": "For the country South Africa, what is its capital?",
+    "answer": "Pretoria",
+    "tool_context": {
+      "search": {
+        "capital of south africa": "Pretoria is the capital of South Africa."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0174",
+    "question": "Tell me the capital of South Africa.",
+    "answer": "Pretoria",
+    "tool_context": {
+      "search": {
+        "capital of south africa": "Pretoria is the capital of South Africa."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0175",
+    "question": "What is the capital of Netherlands?",
+    "answer": "Amsterdam",
+    "tool_context": {
+      "search": {
+        "capital of netherlands": "Amsterdam is the capital of Netherlands."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0176",
+    "question": "Name the capital city of Netherlands.",
+    "answer": "Amsterdam",
+    "tool_context": {
+      "search": {
+        "capital of netherlands": "Amsterdam is the capital of Netherlands."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0177",
+    "question": "Which city is the capital of Netherlands?",
+    "answer": "Amsterdam",
+    "tool_context": {
+      "search": {
+        "capital of netherlands": "Amsterdam is the capital of Netherlands."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0178",
+    "question": "Identify the capital of Netherlands.",
+    "answer": "Amsterdam",
+    "tool_context": {
+      "search": {
+        "capital of netherlands": "Amsterdam is the capital of Netherlands."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0179",
+    "question": "For the country Netherlands, what is its capital?",
+    "answer": "Amsterdam",
+    "tool_context": {
+      "search": {
+        "capital of netherlands": "Amsterdam is the capital of Netherlands."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0180",
+    "question": "Tell me the capital of Netherlands.",
+    "answer": "Amsterdam",
+    "tool_context": {
+      "search": {
+        "capital of netherlands": "Amsterdam is the capital of Netherlands."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0181",
+    "question": "What is the capital of Belgium?",
+    "answer": "Brussels",
+    "tool_context": {
+      "search": {
+        "capital of belgium": "Brussels is the capital of Belgium."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0182",
+    "question": "Name the capital city of Belgium.",
+    "answer": "Brussels",
+    "tool_context": {
+      "search": {
+        "capital of belgium": "Brussels is the capital of Belgium."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0183",
+    "question": "Which city is the capital of Belgium?",
+    "answer": "Brussels",
+    "tool_context": {
+      "search": {
+        "capital of belgium": "Brussels is the capital of Belgium."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0184",
+    "question": "Identify the capital of Belgium.",
+    "answer": "Brussels",
+    "tool_context": {
+      "search": {
+        "capital of belgium": "Brussels is the capital of Belgium."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0185",
+    "question": "For the country Belgium, what is its capital?",
+    "answer": "Brussels",
+    "tool_context": {
+      "search": {
+        "capital of belgium": "Brussels is the capital of Belgium."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0186",
+    "question": "Tell me the capital of Belgium.",
+    "answer": "Brussels",
+    "tool_context": {
+      "search": {
+        "capital of belgium": "Brussels is the capital of Belgium."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0187",
+    "question": "What is the capital of Switzerland?",
+    "answer": "Bern",
+    "tool_context": {
+      "search": {
+        "capital of switzerland": "Bern is the capital of Switzerland."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0188",
+    "question": "Name the capital city of Switzerland.",
+    "answer": "Bern",
+    "tool_context": {
+      "search": {
+        "capital of switzerland": "Bern is the capital of Switzerland."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0189",
+    "question": "Which city is the capital of Switzerland?",
+    "answer": "Bern",
+    "tool_context": {
+      "search": {
+        "capital of switzerland": "Bern is the capital of Switzerland."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0190",
+    "question": "Identify the capital of Switzerland.",
+    "answer": "Bern",
+    "tool_context": {
+      "search": {
+        "capital of switzerland": "Bern is the capital of Switzerland."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0191",
+    "question": "For the country Switzerland, what is its capital?",
+    "answer": "Bern",
+    "tool_context": {
+      "search": {
+        "capital of switzerland": "Bern is the capital of Switzerland."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0192",
+    "question": "Tell me the capital of Switzerland.",
+    "answer": "Bern",
+    "tool_context": {
+      "search": {
+        "capital of switzerland": "Bern is the capital of Switzerland."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0193",
+    "question": "What is the capital of Austria?",
+    "answer": "Vienna",
+    "tool_context": {
+      "search": {
+        "capital of austria": "Vienna is the capital of Austria."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0194",
+    "question": "Name the capital city of Austria.",
+    "answer": "Vienna",
+    "tool_context": {
+      "search": {
+        "capital of austria": "Vienna is the capital of Austria."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0195",
+    "question": "Which city is the capital of Austria?",
+    "answer": "Vienna",
+    "tool_context": {
+      "search": {
+        "capital of austria": "Vienna is the capital of Austria."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0196",
+    "question": "Identify the capital of Austria.",
+    "answer": "Vienna",
+    "tool_context": {
+      "search": {
+        "capital of austria": "Vienna is the capital of Austria."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0197",
+    "question": "For the country Austria, what is its capital?",
+    "answer": "Vienna",
+    "tool_context": {
+      "search": {
+        "capital of austria": "Vienna is the capital of Austria."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0198",
+    "question": "Tell me the capital of Austria.",
+    "answer": "Vienna",
+    "tool_context": {
+      "search": {
+        "capital of austria": "Vienna is the capital of Austria."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0199",
+    "question": "What is the capital of Ireland?",
+    "answer": "Dublin",
+    "tool_context": {
+      "search": {
+        "capital of ireland": "Dublin is the capital of Ireland."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0200",
+    "question": "Name the capital city of Ireland.",
+    "answer": "Dublin",
+    "tool_context": {
+      "search": {
+        "capital of ireland": "Dublin is the capital of Ireland."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0201",
+    "question": "Which city is the capital of Ireland?",
+    "answer": "Dublin",
+    "tool_context": {
+      "search": {
+        "capital of ireland": "Dublin is the capital of Ireland."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0202",
+    "question": "Identify the capital of Ireland.",
+    "answer": "Dublin",
+    "tool_context": {
+      "search": {
+        "capital of ireland": "Dublin is the capital of Ireland."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0203",
+    "question": "For the country Ireland, what is its capital?",
+    "answer": "Dublin",
+    "tool_context": {
+      "search": {
+        "capital of ireland": "Dublin is the capital of Ireland."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0204",
+    "question": "Tell me the capital of Ireland.",
+    "answer": "Dublin",
+    "tool_context": {
+      "search": {
+        "capital of ireland": "Dublin is the capital of Ireland."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0205",
+    "question": "What is the capital of Czech Republic?",
+    "answer": "Prague",
+    "tool_context": {
+      "search": {
+        "capital of czech republic": "Prague is the capital of Czech Republic."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0206",
+    "question": "Name the capital city of Czech Republic.",
+    "answer": "Prague",
+    "tool_context": {
+      "search": {
+        "capital of czech republic": "Prague is the capital of Czech Republic."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0207",
+    "question": "Which city is the capital of Czech Republic?",
+    "answer": "Prague",
+    "tool_context": {
+      "search": {
+        "capital of czech republic": "Prague is the capital of Czech Republic."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0208",
+    "question": "Identify the capital of Czech Republic.",
+    "answer": "Prague",
+    "tool_context": {
+      "search": {
+        "capital of czech republic": "Prague is the capital of Czech Republic."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0209",
+    "question": "For the country Czech Republic, what is its capital?",
+    "answer": "Prague",
+    "tool_context": {
+      "search": {
+        "capital of czech republic": "Prague is the capital of Czech Republic."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0210",
+    "question": "Tell me the capital of Czech Republic.",
+    "answer": "Prague",
+    "tool_context": {
+      "search": {
+        "capital of czech republic": "Prague is the capital of Czech Republic."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0211",
+    "question": "What is the capital of Hungary?",
+    "answer": "Budapest",
+    "tool_context": {
+      "search": {
+        "capital of hungary": "Budapest is the capital of Hungary."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0212",
+    "question": "Name the capital city of Hungary.",
+    "answer": "Budapest",
+    "tool_context": {
+      "search": {
+        "capital of hungary": "Budapest is the capital of Hungary."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0213",
+    "question": "Which city is the capital of Hungary?",
+    "answer": "Budapest",
+    "tool_context": {
+      "search": {
+        "capital of hungary": "Budapest is the capital of Hungary."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0214",
+    "question": "Identify the capital of Hungary.",
+    "answer": "Budapest",
+    "tool_context": {
+      "search": {
+        "capital of hungary": "Budapest is the capital of Hungary."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0215",
+    "question": "For the country Hungary, what is its capital?",
+    "answer": "Budapest",
+    "tool_context": {
+      "search": {
+        "capital of hungary": "Budapest is the capital of Hungary."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0216",
+    "question": "Tell me the capital of Hungary.",
+    "answer": "Budapest",
+    "tool_context": {
+      "search": {
+        "capital of hungary": "Budapest is the capital of Hungary."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0217",
+    "question": "What is the capital of Romania?",
+    "answer": "Bucharest",
+    "tool_context": {
+      "search": {
+        "capital of romania": "Bucharest is the capital of Romania."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0218",
+    "question": "Name the capital city of Romania.",
+    "answer": "Bucharest",
+    "tool_context": {
+      "search": {
+        "capital of romania": "Bucharest is the capital of Romania."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0219",
+    "question": "Which city is the capital of Romania?",
+    "answer": "Bucharest",
+    "tool_context": {
+      "search": {
+        "capital of romania": "Bucharest is the capital of Romania."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0220",
+    "question": "Identify the capital of Romania.",
+    "answer": "Bucharest",
+    "tool_context": {
+      "search": {
+        "capital of romania": "Bucharest is the capital of Romania."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0221",
+    "question": "For the country Romania, what is its capital?",
+    "answer": "Bucharest",
+    "tool_context": {
+      "search": {
+        "capital of romania": "Bucharest is the capital of Romania."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0222",
+    "question": "Tell me the capital of Romania.",
+    "answer": "Bucharest",
+    "tool_context": {
+      "search": {
+        "capital of romania": "Bucharest is the capital of Romania."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0223",
+    "question": "What is the capital of Chile?",
+    "answer": "Santiago",
+    "tool_context": {
+      "search": {
+        "capital of chile": "Santiago is the capital of Chile."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0224",
+    "question": "Name the capital city of Chile.",
+    "answer": "Santiago",
+    "tool_context": {
+      "search": {
+        "capital of chile": "Santiago is the capital of Chile."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0225",
+    "question": "Which city is the capital of Chile?",
+    "answer": "Santiago",
+    "tool_context": {
+      "search": {
+        "capital of chile": "Santiago is the capital of Chile."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0226",
+    "question": "Identify the capital of Chile.",
+    "answer": "Santiago",
+    "tool_context": {
+      "search": {
+        "capital of chile": "Santiago is the capital of Chile."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0227",
+    "question": "For the country Chile, what is its capital?",
+    "answer": "Santiago",
+    "tool_context": {
+      "search": {
+        "capital of chile": "Santiago is the capital of Chile."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0228",
+    "question": "Tell me the capital of Chile.",
+    "answer": "Santiago",
+    "tool_context": {
+      "search": {
+        "capital of chile": "Santiago is the capital of Chile."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0229",
+    "question": "What is the capital of Peru?",
+    "answer": "Lima",
+    "tool_context": {
+      "search": {
+        "capital of peru": "Lima is the capital of Peru."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0230",
+    "question": "Name the capital city of Peru.",
+    "answer": "Lima",
+    "tool_context": {
+      "search": {
+        "capital of peru": "Lima is the capital of Peru."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0231",
+    "question": "Which city is the capital of Peru?",
+    "answer": "Lima",
+    "tool_context": {
+      "search": {
+        "capital of peru": "Lima is the capital of Peru."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0232",
+    "question": "Identify the capital of Peru.",
+    "answer": "Lima",
+    "tool_context": {
+      "search": {
+        "capital of peru": "Lima is the capital of Peru."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0233",
+    "question": "For the country Peru, what is its capital?",
+    "answer": "Lima",
+    "tool_context": {
+      "search": {
+        "capital of peru": "Lima is the capital of Peru."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0234",
+    "question": "Tell me the capital of Peru.",
+    "answer": "Lima",
+    "tool_context": {
+      "search": {
+        "capital of peru": "Lima is the capital of Peru."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0235",
+    "question": "What is the capital of Colombia?",
+    "answer": "Bogota",
+    "tool_context": {
+      "search": {
+        "capital of colombia": "Bogota is the capital of Colombia."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0236",
+    "question": "Name the capital city of Colombia.",
+    "answer": "Bogota",
+    "tool_context": {
+      "search": {
+        "capital of colombia": "Bogota is the capital of Colombia."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0237",
+    "question": "Which city is the capital of Colombia?",
+    "answer": "Bogota",
+    "tool_context": {
+      "search": {
+        "capital of colombia": "Bogota is the capital of Colombia."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0238",
+    "question": "Identify the capital of Colombia.",
+    "answer": "Bogota",
+    "tool_context": {
+      "search": {
+        "capital of colombia": "Bogota is the capital of Colombia."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0239",
+    "question": "For the country Colombia, what is its capital?",
+    "answer": "Bogota",
+    "tool_context": {
+      "search": {
+        "capital of colombia": "Bogota is the capital of Colombia."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0240",
+    "question": "Tell me the capital of Colombia.",
+    "answer": "Bogota",
+    "tool_context": {
+      "search": {
+        "capital of colombia": "Bogota is the capital of Colombia."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0241",
+    "question": "What is 11 multiplied by 3?",
+    "answer": "33",
+    "tool_context": {
+      "calculator": {
+        "11 * 3": "33"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0242",
+    "question": "What is 11 multiplied by 4?",
+    "answer": "44",
+    "tool_context": {
+      "calculator": {
+        "11 * 4": "44"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0243",
+    "question": "What is 11 multiplied by 5?",
+    "answer": "55",
+    "tool_context": {
+      "calculator": {
+        "11 * 5": "55"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0244",
+    "question": "What is 11 multiplied by 6?",
+    "answer": "66",
+    "tool_context": {
+      "calculator": {
+        "11 * 6": "66"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0245",
+    "question": "What is 11 multiplied by 7?",
+    "answer": "77",
+    "tool_context": {
+      "calculator": {
+        "11 * 7": "77"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0246",
+    "question": "What is 11 multiplied by 8?",
+    "answer": "88",
+    "tool_context": {
+      "calculator": {
+        "11 * 8": "88"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0247",
+    "question": "What is 11 multiplied by 9?",
+    "answer": "99",
+    "tool_context": {
+      "calculator": {
+        "11 * 9": "99"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0248",
+    "question": "What is 11 multiplied by 10?",
+    "answer": "110",
+    "tool_context": {
+      "calculator": {
+        "11 * 10": "110"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0249",
+    "question": "What is 11 multiplied by 11?",
+    "answer": "121",
+    "tool_context": {
+      "calculator": {
+        "11 * 11": "121"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0250",
+    "question": "What is 11 multiplied by 12?",
+    "answer": "132",
+    "tool_context": {
+      "calculator": {
+        "11 * 12": "132"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0251",
+    "question": "What is 12 multiplied by 3?",
+    "answer": "36",
+    "tool_context": {
+      "calculator": {
+        "12 * 3": "36"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0252",
+    "question": "What is 12 multiplied by 4?",
+    "answer": "48",
+    "tool_context": {
+      "calculator": {
+        "12 * 4": "48"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0253",
+    "question": "What is 12 multiplied by 5?",
+    "answer": "60",
+    "tool_context": {
+      "calculator": {
+        "12 * 5": "60"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0254",
+    "question": "What is 12 multiplied by 6?",
+    "answer": "72",
+    "tool_context": {
+      "calculator": {
+        "12 * 6": "72"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0255",
+    "question": "What is 12 multiplied by 7?",
+    "answer": "84",
+    "tool_context": {
+      "calculator": {
+        "12 * 7": "84"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0256",
+    "question": "What is 12 multiplied by 8?",
+    "answer": "96",
+    "tool_context": {
+      "calculator": {
+        "12 * 8": "96"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0257",
+    "question": "What is 12 multiplied by 9?",
+    "answer": "108",
+    "tool_context": {
+      "calculator": {
+        "12 * 9": "108"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0258",
+    "question": "What is 12 multiplied by 10?",
+    "answer": "120",
+    "tool_context": {
+      "calculator": {
+        "12 * 10": "120"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0259",
+    "question": "What is 12 multiplied by 11?",
+    "answer": "132",
+    "tool_context": {
+      "calculator": {
+        "12 * 11": "132"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0260",
+    "question": "What is 12 multiplied by 12?",
+    "answer": "144",
+    "tool_context": {
+      "calculator": {
+        "12 * 12": "144"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0261",
+    "question": "What is 13 multiplied by 3?",
+    "answer": "39",
+    "tool_context": {
+      "calculator": {
+        "13 * 3": "39"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0262",
+    "question": "What is 13 multiplied by 4?",
+    "answer": "52",
+    "tool_context": {
+      "calculator": {
+        "13 * 4": "52"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0263",
+    "question": "What is 13 multiplied by 5?",
+    "answer": "65",
+    "tool_context": {
+      "calculator": {
+        "13 * 5": "65"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0264",
+    "question": "What is 13 multiplied by 6?",
+    "answer": "78",
+    "tool_context": {
+      "calculator": {
+        "13 * 6": "78"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0265",
+    "question": "What is 13 multiplied by 7?",
+    "answer": "91",
+    "tool_context": {
+      "calculator": {
+        "13 * 7": "91"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0266",
+    "question": "What is 13 multiplied by 8?",
+    "answer": "104",
+    "tool_context": {
+      "calculator": {
+        "13 * 8": "104"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0267",
+    "question": "What is 13 multiplied by 9?",
+    "answer": "117",
+    "tool_context": {
+      "calculator": {
+        "13 * 9": "117"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0268",
+    "question": "What is 13 multiplied by 10?",
+    "answer": "130",
+    "tool_context": {
+      "calculator": {
+        "13 * 10": "130"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0269",
+    "question": "What is 13 multiplied by 11?",
+    "answer": "143",
+    "tool_context": {
+      "calculator": {
+        "13 * 11": "143"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0270",
+    "question": "What is 13 multiplied by 12?",
+    "answer": "156",
+    "tool_context": {
+      "calculator": {
+        "13 * 12": "156"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0271",
+    "question": "What is 14 multiplied by 3?",
+    "answer": "42",
+    "tool_context": {
+      "calculator": {
+        "14 * 3": "42"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0272",
+    "question": "What is 14 multiplied by 4?",
+    "answer": "56",
+    "tool_context": {
+      "calculator": {
+        "14 * 4": "56"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0273",
+    "question": "What is 14 multiplied by 5?",
+    "answer": "70",
+    "tool_context": {
+      "calculator": {
+        "14 * 5": "70"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0274",
+    "question": "What is 14 multiplied by 6?",
+    "answer": "84",
+    "tool_context": {
+      "calculator": {
+        "14 * 6": "84"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0275",
+    "question": "What is 14 multiplied by 7?",
+    "answer": "98",
+    "tool_context": {
+      "calculator": {
+        "14 * 7": "98"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0276",
+    "question": "What is 14 multiplied by 8?",
+    "answer": "112",
+    "tool_context": {
+      "calculator": {
+        "14 * 8": "112"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0277",
+    "question": "What is 14 multiplied by 9?",
+    "answer": "126",
+    "tool_context": {
+      "calculator": {
+        "14 * 9": "126"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0278",
+    "question": "What is 14 multiplied by 10?",
+    "answer": "140",
+    "tool_context": {
+      "calculator": {
+        "14 * 10": "140"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0279",
+    "question": "What is 14 multiplied by 11?",
+    "answer": "154",
+    "tool_context": {
+      "calculator": {
+        "14 * 11": "154"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0280",
+    "question": "What is 14 multiplied by 12?",
+    "answer": "168",
+    "tool_context": {
+      "calculator": {
+        "14 * 12": "168"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0281",
+    "question": "What is 15 multiplied by 3?",
+    "answer": "45",
+    "tool_context": {
+      "calculator": {
+        "15 * 3": "45"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0282",
+    "question": "What is 15 multiplied by 4?",
+    "answer": "60",
+    "tool_context": {
+      "calculator": {
+        "15 * 4": "60"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0283",
+    "question": "What is 15 multiplied by 5?",
+    "answer": "75",
+    "tool_context": {
+      "calculator": {
+        "15 * 5": "75"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0284",
+    "question": "What is 15 multiplied by 6?",
+    "answer": "90",
+    "tool_context": {
+      "calculator": {
+        "15 * 6": "90"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0285",
+    "question": "What is 15 multiplied by 7?",
+    "answer": "105",
+    "tool_context": {
+      "calculator": {
+        "15 * 7": "105"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0286",
+    "question": "What is 15 multiplied by 8?",
+    "answer": "120",
+    "tool_context": {
+      "calculator": {
+        "15 * 8": "120"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0287",
+    "question": "What is 15 multiplied by 9?",
+    "answer": "135",
+    "tool_context": {
+      "calculator": {
+        "15 * 9": "135"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0288",
+    "question": "What is 15 multiplied by 10?",
+    "answer": "150",
+    "tool_context": {
+      "calculator": {
+        "15 * 10": "150"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0289",
+    "question": "What is 15 multiplied by 11?",
+    "answer": "165",
+    "tool_context": {
+      "calculator": {
+        "15 * 11": "165"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0290",
+    "question": "What is 15 multiplied by 12?",
+    "answer": "180",
+    "tool_context": {
+      "calculator": {
+        "15 * 12": "180"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0291",
+    "question": "What is 16 multiplied by 3?",
+    "answer": "48",
+    "tool_context": {
+      "calculator": {
+        "16 * 3": "48"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0292",
+    "question": "What is 16 multiplied by 4?",
+    "answer": "64",
+    "tool_context": {
+      "calculator": {
+        "16 * 4": "64"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0293",
+    "question": "What is 16 multiplied by 5?",
+    "answer": "80",
+    "tool_context": {
+      "calculator": {
+        "16 * 5": "80"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0294",
+    "question": "What is 16 multiplied by 6?",
+    "answer": "96",
+    "tool_context": {
+      "calculator": {
+        "16 * 6": "96"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0295",
+    "question": "What is 16 multiplied by 7?",
+    "answer": "112",
+    "tool_context": {
+      "calculator": {
+        "16 * 7": "112"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0296",
+    "question": "What is 16 multiplied by 8?",
+    "answer": "128",
+    "tool_context": {
+      "calculator": {
+        "16 * 8": "128"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0297",
+    "question": "What is 16 multiplied by 9?",
+    "answer": "144",
+    "tool_context": {
+      "calculator": {
+        "16 * 9": "144"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0298",
+    "question": "What is 16 multiplied by 10?",
+    "answer": "160",
+    "tool_context": {
+      "calculator": {
+        "16 * 10": "160"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0299",
+    "question": "What is 16 multiplied by 11?",
+    "answer": "176",
+    "tool_context": {
+      "calculator": {
+        "16 * 11": "176"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0300",
+    "question": "What is 16 multiplied by 12?",
+    "answer": "192",
+    "tool_context": {
+      "calculator": {
+        "16 * 12": "192"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0301",
+    "question": "What is 17 multiplied by 3?",
+    "answer": "51",
+    "tool_context": {
+      "calculator": {
+        "17 * 3": "51"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0302",
+    "question": "What is 17 multiplied by 4?",
+    "answer": "68",
+    "tool_context": {
+      "calculator": {
+        "17 * 4": "68"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0303",
+    "question": "What is 17 multiplied by 5?",
+    "answer": "85",
+    "tool_context": {
+      "calculator": {
+        "17 * 5": "85"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0304",
+    "question": "What is 17 multiplied by 6?",
+    "answer": "102",
+    "tool_context": {
+      "calculator": {
+        "17 * 6": "102"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0305",
+    "question": "What is 17 multiplied by 7?",
+    "answer": "119",
+    "tool_context": {
+      "calculator": {
+        "17 * 7": "119"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0306",
+    "question": "What is 17 multiplied by 8?",
+    "answer": "136",
+    "tool_context": {
+      "calculator": {
+        "17 * 8": "136"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0307",
+    "question": "What is 17 multiplied by 9?",
+    "answer": "153",
+    "tool_context": {
+      "calculator": {
+        "17 * 9": "153"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0308",
+    "question": "What is 17 multiplied by 10?",
+    "answer": "170",
+    "tool_context": {
+      "calculator": {
+        "17 * 10": "170"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0309",
+    "question": "What is 17 multiplied by 11?",
+    "answer": "187",
+    "tool_context": {
+      "calculator": {
+        "17 * 11": "187"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0310",
+    "question": "What is 17 multiplied by 12?",
+    "answer": "204",
+    "tool_context": {
+      "calculator": {
+        "17 * 12": "204"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0311",
+    "question": "What is 18 multiplied by 3?",
+    "answer": "54",
+    "tool_context": {
+      "calculator": {
+        "18 * 3": "54"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0312",
+    "question": "What is 18 multiplied by 4?",
+    "answer": "72",
+    "tool_context": {
+      "calculator": {
+        "18 * 4": "72"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0313",
+    "question": "What is 18 multiplied by 5?",
+    "answer": "90",
+    "tool_context": {
+      "calculator": {
+        "18 * 5": "90"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0314",
+    "question": "What is 18 multiplied by 6?",
+    "answer": "108",
+    "tool_context": {
+      "calculator": {
+        "18 * 6": "108"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0315",
+    "question": "What is 18 multiplied by 7?",
+    "answer": "126",
+    "tool_context": {
+      "calculator": {
+        "18 * 7": "126"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0316",
+    "question": "What is 18 multiplied by 8?",
+    "answer": "144",
+    "tool_context": {
+      "calculator": {
+        "18 * 8": "144"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0317",
+    "question": "What is 18 multiplied by 9?",
+    "answer": "162",
+    "tool_context": {
+      "calculator": {
+        "18 * 9": "162"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0318",
+    "question": "What is 18 multiplied by 10?",
+    "answer": "180",
+    "tool_context": {
+      "calculator": {
+        "18 * 10": "180"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0319",
+    "question": "What is 18 multiplied by 11?",
+    "answer": "198",
+    "tool_context": {
+      "calculator": {
+        "18 * 11": "198"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0320",
+    "question": "What is 18 multiplied by 12?",
+    "answer": "216",
+    "tool_context": {
+      "calculator": {
+        "18 * 12": "216"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0321",
+    "question": "What is 19 multiplied by 3?",
+    "answer": "57",
+    "tool_context": {
+      "calculator": {
+        "19 * 3": "57"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0322",
+    "question": "What is 19 multiplied by 4?",
+    "answer": "76",
+    "tool_context": {
+      "calculator": {
+        "19 * 4": "76"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0323",
+    "question": "What is 19 multiplied by 5?",
+    "answer": "95",
+    "tool_context": {
+      "calculator": {
+        "19 * 5": "95"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0324",
+    "question": "What is 19 multiplied by 6?",
+    "answer": "114",
+    "tool_context": {
+      "calculator": {
+        "19 * 6": "114"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0325",
+    "question": "What is 19 multiplied by 7?",
+    "answer": "133",
+    "tool_context": {
+      "calculator": {
+        "19 * 7": "133"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0326",
+    "question": "What is 19 multiplied by 8?",
+    "answer": "152",
+    "tool_context": {
+      "calculator": {
+        "19 * 8": "152"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0327",
+    "question": "What is 19 multiplied by 9?",
+    "answer": "171",
+    "tool_context": {
+      "calculator": {
+        "19 * 9": "171"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0328",
+    "question": "What is 19 multiplied by 10?",
+    "answer": "190",
+    "tool_context": {
+      "calculator": {
+        "19 * 10": "190"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0329",
+    "question": "What is 19 multiplied by 11?",
+    "answer": "209",
+    "tool_context": {
+      "calculator": {
+        "19 * 11": "209"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0330",
+    "question": "What is 19 multiplied by 12?",
+    "answer": "228",
+    "tool_context": {
+      "calculator": {
+        "19 * 12": "228"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0331",
+    "question": "What is 20 multiplied by 3?",
+    "answer": "60",
+    "tool_context": {
+      "calculator": {
+        "20 * 3": "60"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0332",
+    "question": "What is 20 multiplied by 4?",
+    "answer": "80",
+    "tool_context": {
+      "calculator": {
+        "20 * 4": "80"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0333",
+    "question": "What is 20 multiplied by 5?",
+    "answer": "100",
+    "tool_context": {
+      "calculator": {
+        "20 * 5": "100"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0334",
+    "question": "What is 20 multiplied by 6?",
+    "answer": "120",
+    "tool_context": {
+      "calculator": {
+        "20 * 6": "120"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0335",
+    "question": "What is 20 multiplied by 7?",
+    "answer": "140",
+    "tool_context": {
+      "calculator": {
+        "20 * 7": "140"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0336",
+    "question": "What is 20 multiplied by 8?",
+    "answer": "160",
+    "tool_context": {
+      "calculator": {
+        "20 * 8": "160"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0337",
+    "question": "What is 20 multiplied by 9?",
+    "answer": "180",
+    "tool_context": {
+      "calculator": {
+        "20 * 9": "180"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0338",
+    "question": "What is 20 multiplied by 10?",
+    "answer": "200",
+    "tool_context": {
+      "calculator": {
+        "20 * 10": "200"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0339",
+    "question": "What is 20 multiplied by 11?",
+    "answer": "220",
+    "tool_context": {
+      "calculator": {
+        "20 * 11": "220"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0340",
+    "question": "What is 20 multiplied by 12?",
+    "answer": "240",
+    "tool_context": {
+      "calculator": {
+        "20 * 12": "240"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0341",
+    "question": "What is 21 multiplied by 3?",
+    "answer": "63",
+    "tool_context": {
+      "calculator": {
+        "21 * 3": "63"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0342",
+    "question": "What is 21 multiplied by 4?",
+    "answer": "84",
+    "tool_context": {
+      "calculator": {
+        "21 * 4": "84"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0343",
+    "question": "What is 21 multiplied by 5?",
+    "answer": "105",
+    "tool_context": {
+      "calculator": {
+        "21 * 5": "105"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0344",
+    "question": "What is 21 multiplied by 6?",
+    "answer": "126",
+    "tool_context": {
+      "calculator": {
+        "21 * 6": "126"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0345",
+    "question": "What is 21 multiplied by 7?",
+    "answer": "147",
+    "tool_context": {
+      "calculator": {
+        "21 * 7": "147"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0346",
+    "question": "What is 21 multiplied by 8?",
+    "answer": "168",
+    "tool_context": {
+      "calculator": {
+        "21 * 8": "168"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0347",
+    "question": "What is 21 multiplied by 9?",
+    "answer": "189",
+    "tool_context": {
+      "calculator": {
+        "21 * 9": "189"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0348",
+    "question": "What is 21 multiplied by 10?",
+    "answer": "210",
+    "tool_context": {
+      "calculator": {
+        "21 * 10": "210"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0349",
+    "question": "What is 21 multiplied by 11?",
+    "answer": "231",
+    "tool_context": {
+      "calculator": {
+        "21 * 11": "231"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0350",
+    "question": "What is 21 multiplied by 12?",
+    "answer": "252",
+    "tool_context": {
+      "calculator": {
+        "21 * 12": "252"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0351",
+    "question": "What is 22 multiplied by 3?",
+    "answer": "66",
+    "tool_context": {
+      "calculator": {
+        "22 * 3": "66"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0352",
+    "question": "What is 22 multiplied by 4?",
+    "answer": "88",
+    "tool_context": {
+      "calculator": {
+        "22 * 4": "88"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0353",
+    "question": "What is 22 multiplied by 5?",
+    "answer": "110",
+    "tool_context": {
+      "calculator": {
+        "22 * 5": "110"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0354",
+    "question": "What is 22 multiplied by 6?",
+    "answer": "132",
+    "tool_context": {
+      "calculator": {
+        "22 * 6": "132"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0355",
+    "question": "What is 22 multiplied by 7?",
+    "answer": "154",
+    "tool_context": {
+      "calculator": {
+        "22 * 7": "154"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0356",
+    "question": "What is 22 multiplied by 8?",
+    "answer": "176",
+    "tool_context": {
+      "calculator": {
+        "22 * 8": "176"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0357",
+    "question": "What is 22 multiplied by 9?",
+    "answer": "198",
+    "tool_context": {
+      "calculator": {
+        "22 * 9": "198"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0358",
+    "question": "What is 22 multiplied by 10?",
+    "answer": "220",
+    "tool_context": {
+      "calculator": {
+        "22 * 10": "220"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0359",
+    "question": "What is 22 multiplied by 11?",
+    "answer": "242",
+    "tool_context": {
+      "calculator": {
+        "22 * 11": "242"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0360",
+    "question": "What is 22 multiplied by 12?",
+    "answer": "264",
+    "tool_context": {
+      "calculator": {
+        "22 * 12": "264"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0361",
+    "question": "What is 23 multiplied by 3?",
+    "answer": "69",
+    "tool_context": {
+      "calculator": {
+        "23 * 3": "69"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0362",
+    "question": "What is 23 multiplied by 4?",
+    "answer": "92",
+    "tool_context": {
+      "calculator": {
+        "23 * 4": "92"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0363",
+    "question": "What is 23 multiplied by 5?",
+    "answer": "115",
+    "tool_context": {
+      "calculator": {
+        "23 * 5": "115"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0364",
+    "question": "What is 23 multiplied by 6?",
+    "answer": "138",
+    "tool_context": {
+      "calculator": {
+        "23 * 6": "138"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0365",
+    "question": "What is 23 multiplied by 7?",
+    "answer": "161",
+    "tool_context": {
+      "calculator": {
+        "23 * 7": "161"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0366",
+    "question": "What is 23 multiplied by 8?",
+    "answer": "184",
+    "tool_context": {
+      "calculator": {
+        "23 * 8": "184"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0367",
+    "question": "What is 23 multiplied by 9?",
+    "answer": "207",
+    "tool_context": {
+      "calculator": {
+        "23 * 9": "207"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0368",
+    "question": "What is 23 multiplied by 10?",
+    "answer": "230",
+    "tool_context": {
+      "calculator": {
+        "23 * 10": "230"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0369",
+    "question": "What is 23 multiplied by 11?",
+    "answer": "253",
+    "tool_context": {
+      "calculator": {
+        "23 * 11": "253"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0370",
+    "question": "What is 23 multiplied by 12?",
+    "answer": "276",
+    "tool_context": {
+      "calculator": {
+        "23 * 12": "276"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0371",
+    "question": "What is 24 multiplied by 3?",
+    "answer": "72",
+    "tool_context": {
+      "calculator": {
+        "24 * 3": "72"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0372",
+    "question": "What is 24 multiplied by 4?",
+    "answer": "96",
+    "tool_context": {
+      "calculator": {
+        "24 * 4": "96"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0373",
+    "question": "What is 24 multiplied by 5?",
+    "answer": "120",
+    "tool_context": {
+      "calculator": {
+        "24 * 5": "120"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0374",
+    "question": "What is 24 multiplied by 6?",
+    "answer": "144",
+    "tool_context": {
+      "calculator": {
+        "24 * 6": "144"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0375",
+    "question": "What is 24 multiplied by 7?",
+    "answer": "168",
+    "tool_context": {
+      "calculator": {
+        "24 * 7": "168"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0376",
+    "question": "What is 24 multiplied by 8?",
+    "answer": "192",
+    "tool_context": {
+      "calculator": {
+        "24 * 8": "192"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0377",
+    "question": "What is 24 multiplied by 9?",
+    "answer": "216",
+    "tool_context": {
+      "calculator": {
+        "24 * 9": "216"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0378",
+    "question": "What is 24 multiplied by 10?",
+    "answer": "240",
+    "tool_context": {
+      "calculator": {
+        "24 * 10": "240"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0379",
+    "question": "What is 24 multiplied by 11?",
+    "answer": "264",
+    "tool_context": {
+      "calculator": {
+        "24 * 11": "264"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0380",
+    "question": "What is 24 multiplied by 12?",
+    "answer": "288",
+    "tool_context": {
+      "calculator": {
+        "24 * 12": "288"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0381",
+    "question": "What is 25 multiplied by 3?",
+    "answer": "75",
+    "tool_context": {
+      "calculator": {
+        "25 * 3": "75"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0382",
+    "question": "What is 25 multiplied by 4?",
+    "answer": "100",
+    "tool_context": {
+      "calculator": {
+        "25 * 4": "100"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0383",
+    "question": "What is 25 multiplied by 5?",
+    "answer": "125",
+    "tool_context": {
+      "calculator": {
+        "25 * 5": "125"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0384",
+    "question": "What is 25 multiplied by 6?",
+    "answer": "150",
+    "tool_context": {
+      "calculator": {
+        "25 * 6": "150"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0385",
+    "question": "What is 25 multiplied by 7?",
+    "answer": "175",
+    "tool_context": {
+      "calculator": {
+        "25 * 7": "175"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0386",
+    "question": "What is 25 multiplied by 8?",
+    "answer": "200",
+    "tool_context": {
+      "calculator": {
+        "25 * 8": "200"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0387",
+    "question": "What is 25 multiplied by 9?",
+    "answer": "225",
+    "tool_context": {
+      "calculator": {
+        "25 * 9": "225"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0388",
+    "question": "What is 25 multiplied by 10?",
+    "answer": "250",
+    "tool_context": {
+      "calculator": {
+        "25 * 10": "250"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0389",
+    "question": "What is 25 multiplied by 11?",
+    "answer": "275",
+    "tool_context": {
+      "calculator": {
+        "25 * 11": "275"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0390",
+    "question": "What is 25 multiplied by 12?",
+    "answer": "300",
+    "tool_context": {
+      "calculator": {
+        "25 * 12": "300"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0391",
+    "question": "What is 26 multiplied by 3?",
+    "answer": "78",
+    "tool_context": {
+      "calculator": {
+        "26 * 3": "78"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0392",
+    "question": "What is 26 multiplied by 4?",
+    "answer": "104",
+    "tool_context": {
+      "calculator": {
+        "26 * 4": "104"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0393",
+    "question": "What is 26 multiplied by 5?",
+    "answer": "130",
+    "tool_context": {
+      "calculator": {
+        "26 * 5": "130"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0394",
+    "question": "What is 26 multiplied by 6?",
+    "answer": "156",
+    "tool_context": {
+      "calculator": {
+        "26 * 6": "156"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0395",
+    "question": "What is 26 multiplied by 7?",
+    "answer": "182",
+    "tool_context": {
+      "calculator": {
+        "26 * 7": "182"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0396",
+    "question": "What is 26 multiplied by 8?",
+    "answer": "208",
+    "tool_context": {
+      "calculator": {
+        "26 * 8": "208"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0397",
+    "question": "What is 26 multiplied by 9?",
+    "answer": "234",
+    "tool_context": {
+      "calculator": {
+        "26 * 9": "234"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0398",
+    "question": "What is 26 multiplied by 10?",
+    "answer": "260",
+    "tool_context": {
+      "calculator": {
+        "26 * 10": "260"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0399",
+    "question": "What is 26 multiplied by 11?",
+    "answer": "286",
+    "tool_context": {
+      "calculator": {
+        "26 * 11": "286"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0400",
+    "question": "What is 26 multiplied by 12?",
+    "answer": "312",
+    "tool_context": {
+      "calculator": {
+        "26 * 12": "312"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0401",
+    "question": "What is 27 multiplied by 3?",
+    "answer": "81",
+    "tool_context": {
+      "calculator": {
+        "27 * 3": "81"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0402",
+    "question": "What is 27 multiplied by 4?",
+    "answer": "108",
+    "tool_context": {
+      "calculator": {
+        "27 * 4": "108"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0403",
+    "question": "What is 27 multiplied by 5?",
+    "answer": "135",
+    "tool_context": {
+      "calculator": {
+        "27 * 5": "135"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0404",
+    "question": "What is 27 multiplied by 6?",
+    "answer": "162",
+    "tool_context": {
+      "calculator": {
+        "27 * 6": "162"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0405",
+    "question": "What is 27 multiplied by 7?",
+    "answer": "189",
+    "tool_context": {
+      "calculator": {
+        "27 * 7": "189"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0406",
+    "question": "What is 27 multiplied by 8?",
+    "answer": "216",
+    "tool_context": {
+      "calculator": {
+        "27 * 8": "216"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0407",
+    "question": "What is 27 multiplied by 9?",
+    "answer": "243",
+    "tool_context": {
+      "calculator": {
+        "27 * 9": "243"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0408",
+    "question": "What is 27 multiplied by 10?",
+    "answer": "270",
+    "tool_context": {
+      "calculator": {
+        "27 * 10": "270"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0409",
+    "question": "What is 27 multiplied by 11?",
+    "answer": "297",
+    "tool_context": {
+      "calculator": {
+        "27 * 11": "297"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0410",
+    "question": "What is 27 multiplied by 12?",
+    "answer": "324",
+    "tool_context": {
+      "calculator": {
+        "27 * 12": "324"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0411",
+    "question": "What is 28 multiplied by 3?",
+    "answer": "84",
+    "tool_context": {
+      "calculator": {
+        "28 * 3": "84"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0412",
+    "question": "What is 28 multiplied by 4?",
+    "answer": "112",
+    "tool_context": {
+      "calculator": {
+        "28 * 4": "112"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0413",
+    "question": "What is 28 multiplied by 5?",
+    "answer": "140",
+    "tool_context": {
+      "calculator": {
+        "28 * 5": "140"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0414",
+    "question": "What is 28 multiplied by 6?",
+    "answer": "168",
+    "tool_context": {
+      "calculator": {
+        "28 * 6": "168"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0415",
+    "question": "What is 28 multiplied by 7?",
+    "answer": "196",
+    "tool_context": {
+      "calculator": {
+        "28 * 7": "196"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0416",
+    "question": "What is 28 multiplied by 8?",
+    "answer": "224",
+    "tool_context": {
+      "calculator": {
+        "28 * 8": "224"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0417",
+    "question": "What is 28 multiplied by 9?",
+    "answer": "252",
+    "tool_context": {
+      "calculator": {
+        "28 * 9": "252"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0418",
+    "question": "What is 28 multiplied by 10?",
+    "answer": "280",
+    "tool_context": {
+      "calculator": {
+        "28 * 10": "280"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0419",
+    "question": "What is 28 multiplied by 11?",
+    "answer": "308",
+    "tool_context": {
+      "calculator": {
+        "28 * 11": "308"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0420",
+    "question": "What is 28 multiplied by 12?",
+    "answer": "336",
+    "tool_context": {
+      "calculator": {
+        "28 * 12": "336"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0421",
+    "question": "What is 29 multiplied by 3?",
+    "answer": "87",
+    "tool_context": {
+      "calculator": {
+        "29 * 3": "87"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0422",
+    "question": "What is 29 multiplied by 4?",
+    "answer": "116",
+    "tool_context": {
+      "calculator": {
+        "29 * 4": "116"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0423",
+    "question": "What is 29 multiplied by 5?",
+    "answer": "145",
+    "tool_context": {
+      "calculator": {
+        "29 * 5": "145"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0424",
+    "question": "What is 29 multiplied by 6?",
+    "answer": "174",
+    "tool_context": {
+      "calculator": {
+        "29 * 6": "174"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0425",
+    "question": "What is 29 multiplied by 7?",
+    "answer": "203",
+    "tool_context": {
+      "calculator": {
+        "29 * 7": "203"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0426",
+    "question": "What is 29 multiplied by 8?",
+    "answer": "232",
+    "tool_context": {
+      "calculator": {
+        "29 * 8": "232"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0427",
+    "question": "What is 29 multiplied by 9?",
+    "answer": "261",
+    "tool_context": {
+      "calculator": {
+        "29 * 9": "261"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0428",
+    "question": "What is 29 multiplied by 10?",
+    "answer": "290",
+    "tool_context": {
+      "calculator": {
+        "29 * 10": "290"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0429",
+    "question": "What is 29 multiplied by 11?",
+    "answer": "319",
+    "tool_context": {
+      "calculator": {
+        "29 * 11": "319"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0430",
+    "question": "What is 29 multiplied by 12?",
+    "answer": "348",
+    "tool_context": {
+      "calculator": {
+        "29 * 12": "348"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0431",
+    "question": "What is 30 multiplied by 3?",
+    "answer": "90",
+    "tool_context": {
+      "calculator": {
+        "30 * 3": "90"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0432",
+    "question": "What is 30 multiplied by 4?",
+    "answer": "120",
+    "tool_context": {
+      "calculator": {
+        "30 * 4": "120"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0433",
+    "question": "What is 30 multiplied by 5?",
+    "answer": "150",
+    "tool_context": {
+      "calculator": {
+        "30 * 5": "150"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0434",
+    "question": "What is 30 multiplied by 6?",
+    "answer": "180",
+    "tool_context": {
+      "calculator": {
+        "30 * 6": "180"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0435",
+    "question": "What is 30 multiplied by 7?",
+    "answer": "210",
+    "tool_context": {
+      "calculator": {
+        "30 * 7": "210"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0436",
+    "question": "What is 30 multiplied by 8?",
+    "answer": "240",
+    "tool_context": {
+      "calculator": {
+        "30 * 8": "240"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0437",
+    "question": "What is 30 multiplied by 9?",
+    "answer": "270",
+    "tool_context": {
+      "calculator": {
+        "30 * 9": "270"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0438",
+    "question": "What is 30 multiplied by 10?",
+    "answer": "300",
+    "tool_context": {
+      "calculator": {
+        "30 * 10": "300"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0439",
+    "question": "What is 30 multiplied by 11?",
+    "answer": "330",
+    "tool_context": {
+      "calculator": {
+        "30 * 11": "330"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0440",
+    "question": "What is 30 multiplied by 12?",
+    "answer": "360",
+    "tool_context": {
+      "calculator": {
+        "30 * 12": "360"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0441",
+    "question": "What is 31 multiplied by 3?",
+    "answer": "93",
+    "tool_context": {
+      "calculator": {
+        "31 * 3": "93"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0442",
+    "question": "What is 31 multiplied by 4?",
+    "answer": "124",
+    "tool_context": {
+      "calculator": {
+        "31 * 4": "124"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0443",
+    "question": "What is 31 multiplied by 5?",
+    "answer": "155",
+    "tool_context": {
+      "calculator": {
+        "31 * 5": "155"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0444",
+    "question": "What is 31 multiplied by 6?",
+    "answer": "186",
+    "tool_context": {
+      "calculator": {
+        "31 * 6": "186"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0445",
+    "question": "What is 31 multiplied by 7?",
+    "answer": "217",
+    "tool_context": {
+      "calculator": {
+        "31 * 7": "217"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0446",
+    "question": "What is 31 multiplied by 8?",
+    "answer": "248",
+    "tool_context": {
+      "calculator": {
+        "31 * 8": "248"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0447",
+    "question": "What is 31 multiplied by 9?",
+    "answer": "279",
+    "tool_context": {
+      "calculator": {
+        "31 * 9": "279"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0448",
+    "question": "What is 31 multiplied by 10?",
+    "answer": "310",
+    "tool_context": {
+      "calculator": {
+        "31 * 10": "310"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0449",
+    "question": "What is 31 multiplied by 11?",
+    "answer": "341",
+    "tool_context": {
+      "calculator": {
+        "31 * 11": "341"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0450",
+    "question": "What is 31 multiplied by 12?",
+    "answer": "372",
+    "tool_context": {
+      "calculator": {
+        "31 * 12": "372"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0451",
+    "question": "What is 32 multiplied by 3?",
+    "answer": "96",
+    "tool_context": {
+      "calculator": {
+        "32 * 3": "96"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0452",
+    "question": "What is 32 multiplied by 4?",
+    "answer": "128",
+    "tool_context": {
+      "calculator": {
+        "32 * 4": "128"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0453",
+    "question": "What is 32 multiplied by 5?",
+    "answer": "160",
+    "tool_context": {
+      "calculator": {
+        "32 * 5": "160"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0454",
+    "question": "What is 32 multiplied by 6?",
+    "answer": "192",
+    "tool_context": {
+      "calculator": {
+        "32 * 6": "192"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0455",
+    "question": "What is 32 multiplied by 7?",
+    "answer": "224",
+    "tool_context": {
+      "calculator": {
+        "32 * 7": "224"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0456",
+    "question": "What is 32 multiplied by 8?",
+    "answer": "256",
+    "tool_context": {
+      "calculator": {
+        "32 * 8": "256"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0457",
+    "question": "What is 32 multiplied by 9?",
+    "answer": "288",
+    "tool_context": {
+      "calculator": {
+        "32 * 9": "288"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0458",
+    "question": "What is 32 multiplied by 10?",
+    "answer": "320",
+    "tool_context": {
+      "calculator": {
+        "32 * 10": "320"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0459",
+    "question": "What is 32 multiplied by 11?",
+    "answer": "352",
+    "tool_context": {
+      "calculator": {
+        "32 * 11": "352"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0460",
+    "question": "What is 32 multiplied by 12?",
+    "answer": "384",
+    "tool_context": {
+      "calculator": {
+        "32 * 12": "384"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0461",
+    "question": "What is 33 multiplied by 3?",
+    "answer": "99",
+    "tool_context": {
+      "calculator": {
+        "33 * 3": "99"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0462",
+    "question": "What is 33 multiplied by 4?",
+    "answer": "132",
+    "tool_context": {
+      "calculator": {
+        "33 * 4": "132"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0463",
+    "question": "What is 33 multiplied by 5?",
+    "answer": "165",
+    "tool_context": {
+      "calculator": {
+        "33 * 5": "165"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0464",
+    "question": "What is 33 multiplied by 6?",
+    "answer": "198",
+    "tool_context": {
+      "calculator": {
+        "33 * 6": "198"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0465",
+    "question": "What is 33 multiplied by 7?",
+    "answer": "231",
+    "tool_context": {
+      "calculator": {
+        "33 * 7": "231"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0466",
+    "question": "What is 33 multiplied by 8?",
+    "answer": "264",
+    "tool_context": {
+      "calculator": {
+        "33 * 8": "264"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0467",
+    "question": "What is 33 multiplied by 9?",
+    "answer": "297",
+    "tool_context": {
+      "calculator": {
+        "33 * 9": "297"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0468",
+    "question": "What is 33 multiplied by 10?",
+    "answer": "330",
+    "tool_context": {
+      "calculator": {
+        "33 * 10": "330"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0469",
+    "question": "What is 33 multiplied by 11?",
+    "answer": "363",
+    "tool_context": {
+      "calculator": {
+        "33 * 11": "363"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0470",
+    "question": "What is 33 multiplied by 12?",
+    "answer": "396",
+    "tool_context": {
+      "calculator": {
+        "33 * 12": "396"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0471",
+    "question": "What is 34 multiplied by 3?",
+    "answer": "102",
+    "tool_context": {
+      "calculator": {
+        "34 * 3": "102"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0472",
+    "question": "What is 34 multiplied by 4?",
+    "answer": "136",
+    "tool_context": {
+      "calculator": {
+        "34 * 4": "136"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0473",
+    "question": "What is 34 multiplied by 5?",
+    "answer": "170",
+    "tool_context": {
+      "calculator": {
+        "34 * 5": "170"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0474",
+    "question": "What is 34 multiplied by 6?",
+    "answer": "204",
+    "tool_context": {
+      "calculator": {
+        "34 * 6": "204"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0475",
+    "question": "What is 34 multiplied by 7?",
+    "answer": "238",
+    "tool_context": {
+      "calculator": {
+        "34 * 7": "238"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0476",
+    "question": "What is 34 multiplied by 8?",
+    "answer": "272",
+    "tool_context": {
+      "calculator": {
+        "34 * 8": "272"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0477",
+    "question": "What is 34 multiplied by 9?",
+    "answer": "306",
+    "tool_context": {
+      "calculator": {
+        "34 * 9": "306"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0478",
+    "question": "What is 34 multiplied by 10?",
+    "answer": "340",
+    "tool_context": {
+      "calculator": {
+        "34 * 10": "340"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0479",
+    "question": "What is 34 multiplied by 11?",
+    "answer": "374",
+    "tool_context": {
+      "calculator": {
+        "34 * 11": "374"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0480",
+    "question": "What is 34 multiplied by 12?",
+    "answer": "408",
+    "tool_context": {
+      "calculator": {
+        "34 * 12": "408"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0481",
+    "question": "What is 35 multiplied by 3?",
+    "answer": "105",
+    "tool_context": {
+      "calculator": {
+        "35 * 3": "105"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0482",
+    "question": "What is 35 multiplied by 4?",
+    "answer": "140",
+    "tool_context": {
+      "calculator": {
+        "35 * 4": "140"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0483",
+    "question": "What is 35 multiplied by 5?",
+    "answer": "175",
+    "tool_context": {
+      "calculator": {
+        "35 * 5": "175"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0484",
+    "question": "What is 35 multiplied by 6?",
+    "answer": "210",
+    "tool_context": {
+      "calculator": {
+        "35 * 6": "210"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0485",
+    "question": "What is 35 multiplied by 7?",
+    "answer": "245",
+    "tool_context": {
+      "calculator": {
+        "35 * 7": "245"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0486",
+    "question": "What is 35 multiplied by 8?",
+    "answer": "280",
+    "tool_context": {
+      "calculator": {
+        "35 * 8": "280"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0487",
+    "question": "What is 35 multiplied by 9?",
+    "answer": "315",
+    "tool_context": {
+      "calculator": {
+        "35 * 9": "315"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0488",
+    "question": "What is 35 multiplied by 10?",
+    "answer": "350",
+    "tool_context": {
+      "calculator": {
+        "35 * 10": "350"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0489",
+    "question": "What is 35 multiplied by 11?",
+    "answer": "385",
+    "tool_context": {
+      "calculator": {
+        "35 * 11": "385"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0490",
+    "question": "What is 35 multiplied by 12?",
+    "answer": "420",
+    "tool_context": {
+      "calculator": {
+        "35 * 12": "420"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0491",
+    "question": "What is 36 multiplied by 3?",
+    "answer": "108",
+    "tool_context": {
+      "calculator": {
+        "36 * 3": "108"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0492",
+    "question": "What is 36 multiplied by 4?",
+    "answer": "144",
+    "tool_context": {
+      "calculator": {
+        "36 * 4": "144"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0493",
+    "question": "What is 36 multiplied by 5?",
+    "answer": "180",
+    "tool_context": {
+      "calculator": {
+        "36 * 5": "180"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0494",
+    "question": "What is 36 multiplied by 6?",
+    "answer": "216",
+    "tool_context": {
+      "calculator": {
+        "36 * 6": "216"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0495",
+    "question": "What is 36 multiplied by 7?",
+    "answer": "252",
+    "tool_context": {
+      "calculator": {
+        "36 * 7": "252"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0496",
+    "question": "What is 36 multiplied by 8?",
+    "answer": "288",
+    "tool_context": {
+      "calculator": {
+        "36 * 8": "288"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0497",
+    "question": "What is 36 multiplied by 9?",
+    "answer": "324",
+    "tool_context": {
+      "calculator": {
+        "36 * 9": "324"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0498",
+    "question": "What is 36 multiplied by 10?",
+    "answer": "360",
+    "tool_context": {
+      "calculator": {
+        "36 * 10": "360"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0499",
+    "question": "What is 36 multiplied by 11?",
+    "answer": "396",
+    "tool_context": {
+      "calculator": {
+        "36 * 11": "396"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0500",
+    "question": "What is 36 multiplied by 12?",
+    "answer": "432",
+    "tool_context": {
+      "calculator": {
+        "36 * 12": "432"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0501",
+    "question": "What is 37 multiplied by 3?",
+    "answer": "111",
+    "tool_context": {
+      "calculator": {
+        "37 * 3": "111"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0502",
+    "question": "What is 37 multiplied by 4?",
+    "answer": "148",
+    "tool_context": {
+      "calculator": {
+        "37 * 4": "148"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0503",
+    "question": "What is 37 multiplied by 5?",
+    "answer": "185",
+    "tool_context": {
+      "calculator": {
+        "37 * 5": "185"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0504",
+    "question": "What is 37 multiplied by 6?",
+    "answer": "222",
+    "tool_context": {
+      "calculator": {
+        "37 * 6": "222"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0505",
+    "question": "What is 37 multiplied by 7?",
+    "answer": "259",
+    "tool_context": {
+      "calculator": {
+        "37 * 7": "259"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0506",
+    "question": "What is 37 multiplied by 8?",
+    "answer": "296",
+    "tool_context": {
+      "calculator": {
+        "37 * 8": "296"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0507",
+    "question": "What is 37 multiplied by 9?",
+    "answer": "333",
+    "tool_context": {
+      "calculator": {
+        "37 * 9": "333"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0508",
+    "question": "What is 37 multiplied by 10?",
+    "answer": "370",
+    "tool_context": {
+      "calculator": {
+        "37 * 10": "370"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0509",
+    "question": "What is 37 multiplied by 11?",
+    "answer": "407",
+    "tool_context": {
+      "calculator": {
+        "37 * 11": "407"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0510",
+    "question": "What is 37 multiplied by 12?",
+    "answer": "444",
+    "tool_context": {
+      "calculator": {
+        "37 * 12": "444"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0511",
+    "question": "What is 38 multiplied by 3?",
+    "answer": "114",
+    "tool_context": {
+      "calculator": {
+        "38 * 3": "114"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0512",
+    "question": "What is 38 multiplied by 4?",
+    "answer": "152",
+    "tool_context": {
+      "calculator": {
+        "38 * 4": "152"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0513",
+    "question": "What is 38 multiplied by 5?",
+    "answer": "190",
+    "tool_context": {
+      "calculator": {
+        "38 * 5": "190"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0514",
+    "question": "What is 38 multiplied by 6?",
+    "answer": "228",
+    "tool_context": {
+      "calculator": {
+        "38 * 6": "228"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0515",
+    "question": "What is 38 multiplied by 7?",
+    "answer": "266",
+    "tool_context": {
+      "calculator": {
+        "38 * 7": "266"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0516",
+    "question": "What is 38 multiplied by 8?",
+    "answer": "304",
+    "tool_context": {
+      "calculator": {
+        "38 * 8": "304"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0517",
+    "question": "What is 38 multiplied by 9?",
+    "answer": "342",
+    "tool_context": {
+      "calculator": {
+        "38 * 9": "342"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0518",
+    "question": "What is 38 multiplied by 10?",
+    "answer": "380",
+    "tool_context": {
+      "calculator": {
+        "38 * 10": "380"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0519",
+    "question": "What is 38 multiplied by 11?",
+    "answer": "418",
+    "tool_context": {
+      "calculator": {
+        "38 * 11": "418"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0520",
+    "question": "What is 38 multiplied by 12?",
+    "answer": "456",
+    "tool_context": {
+      "calculator": {
+        "38 * 12": "456"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0521",
+    "question": "What is 39 multiplied by 3?",
+    "answer": "117",
+    "tool_context": {
+      "calculator": {
+        "39 * 3": "117"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0522",
+    "question": "What is 39 multiplied by 4?",
+    "answer": "156",
+    "tool_context": {
+      "calculator": {
+        "39 * 4": "156"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0523",
+    "question": "What is 39 multiplied by 5?",
+    "answer": "195",
+    "tool_context": {
+      "calculator": {
+        "39 * 5": "195"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0524",
+    "question": "What is 39 multiplied by 6?",
+    "answer": "234",
+    "tool_context": {
+      "calculator": {
+        "39 * 6": "234"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0525",
+    "question": "What is 39 multiplied by 7?",
+    "answer": "273",
+    "tool_context": {
+      "calculator": {
+        "39 * 7": "273"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0526",
+    "question": "What is 39 multiplied by 8?",
+    "answer": "312",
+    "tool_context": {
+      "calculator": {
+        "39 * 8": "312"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0527",
+    "question": "What is 39 multiplied by 9?",
+    "answer": "351",
+    "tool_context": {
+      "calculator": {
+        "39 * 9": "351"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0528",
+    "question": "What is 39 multiplied by 10?",
+    "answer": "390",
+    "tool_context": {
+      "calculator": {
+        "39 * 10": "390"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0529",
+    "question": "What is 39 multiplied by 11?",
+    "answer": "429",
+    "tool_context": {
+      "calculator": {
+        "39 * 11": "429"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0530",
+    "question": "What is 39 multiplied by 12?",
+    "answer": "468",
+    "tool_context": {
+      "calculator": {
+        "39 * 12": "468"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0531",
+    "question": "What is 40 multiplied by 3?",
+    "answer": "120",
+    "tool_context": {
+      "calculator": {
+        "40 * 3": "120"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0532",
+    "question": "What is 40 multiplied by 4?",
+    "answer": "160",
+    "tool_context": {
+      "calculator": {
+        "40 * 4": "160"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0533",
+    "question": "What is 40 multiplied by 5?",
+    "answer": "200",
+    "tool_context": {
+      "calculator": {
+        "40 * 5": "200"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0534",
+    "question": "What is 40 multiplied by 6?",
+    "answer": "240",
+    "tool_context": {
+      "calculator": {
+        "40 * 6": "240"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0535",
+    "question": "What is 40 multiplied by 7?",
+    "answer": "280",
+    "tool_context": {
+      "calculator": {
+        "40 * 7": "280"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0536",
+    "question": "What is 40 multiplied by 8?",
+    "answer": "320",
+    "tool_context": {
+      "calculator": {
+        "40 * 8": "320"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0537",
+    "question": "What is 40 multiplied by 9?",
+    "answer": "360",
+    "tool_context": {
+      "calculator": {
+        "40 * 9": "360"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0538",
+    "question": "What is 40 multiplied by 10?",
+    "answer": "400",
+    "tool_context": {
+      "calculator": {
+        "40 * 10": "400"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0539",
+    "question": "What is 40 multiplied by 11?",
+    "answer": "440",
+    "tool_context": {
+      "calculator": {
+        "40 * 11": "440"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0540",
+    "question": "What is 40 multiplied by 12?",
+    "answer": "480",
+    "tool_context": {
+      "calculator": {
+        "40 * 12": "480"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0541",
+    "question": "What is 41 multiplied by 3?",
+    "answer": "123",
+    "tool_context": {
+      "calculator": {
+        "41 * 3": "123"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0542",
+    "question": "What is 41 multiplied by 4?",
+    "answer": "164",
+    "tool_context": {
+      "calculator": {
+        "41 * 4": "164"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0543",
+    "question": "What is 41 multiplied by 5?",
+    "answer": "205",
+    "tool_context": {
+      "calculator": {
+        "41 * 5": "205"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0544",
+    "question": "What is 41 multiplied by 6?",
+    "answer": "246",
+    "tool_context": {
+      "calculator": {
+        "41 * 6": "246"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0545",
+    "question": "What is 41 multiplied by 7?",
+    "answer": "287",
+    "tool_context": {
+      "calculator": {
+        "41 * 7": "287"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0546",
+    "question": "What is 41 multiplied by 8?",
+    "answer": "328",
+    "tool_context": {
+      "calculator": {
+        "41 * 8": "328"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0547",
+    "question": "What is 41 multiplied by 9?",
+    "answer": "369",
+    "tool_context": {
+      "calculator": {
+        "41 * 9": "369"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0548",
+    "question": "What is 41 multiplied by 10?",
+    "answer": "410",
+    "tool_context": {
+      "calculator": {
+        "41 * 10": "410"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0549",
+    "question": "What is 41 multiplied by 11?",
+    "answer": "451",
+    "tool_context": {
+      "calculator": {
+        "41 * 11": "451"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0550",
+    "question": "What is 41 multiplied by 12?",
+    "answer": "492",
+    "tool_context": {
+      "calculator": {
+        "41 * 12": "492"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0551",
+    "question": "What is 42 multiplied by 3?",
+    "answer": "126",
+    "tool_context": {
+      "calculator": {
+        "42 * 3": "126"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0552",
+    "question": "What is 42 multiplied by 4?",
+    "answer": "168",
+    "tool_context": {
+      "calculator": {
+        "42 * 4": "168"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0553",
+    "question": "What is 42 multiplied by 5?",
+    "answer": "210",
+    "tool_context": {
+      "calculator": {
+        "42 * 5": "210"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0554",
+    "question": "What is 42 multiplied by 6?",
+    "answer": "252",
+    "tool_context": {
+      "calculator": {
+        "42 * 6": "252"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0555",
+    "question": "What is 42 multiplied by 7?",
+    "answer": "294",
+    "tool_context": {
+      "calculator": {
+        "42 * 7": "294"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0556",
+    "question": "What is 42 multiplied by 8?",
+    "answer": "336",
+    "tool_context": {
+      "calculator": {
+        "42 * 8": "336"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0557",
+    "question": "What is 42 multiplied by 9?",
+    "answer": "378",
+    "tool_context": {
+      "calculator": {
+        "42 * 9": "378"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0558",
+    "question": "What is 42 multiplied by 10?",
+    "answer": "420",
+    "tool_context": {
+      "calculator": {
+        "42 * 10": "420"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0559",
+    "question": "What is 42 multiplied by 11?",
+    "answer": "462",
+    "tool_context": {
+      "calculator": {
+        "42 * 11": "462"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0560",
+    "question": "What is 42 multiplied by 12?",
+    "answer": "504",
+    "tool_context": {
+      "calculator": {
+        "42 * 12": "504"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0561",
+    "question": "What is 43 multiplied by 3?",
+    "answer": "129",
+    "tool_context": {
+      "calculator": {
+        "43 * 3": "129"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0562",
+    "question": "What is 43 multiplied by 4?",
+    "answer": "172",
+    "tool_context": {
+      "calculator": {
+        "43 * 4": "172"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0563",
+    "question": "What is 43 multiplied by 5?",
+    "answer": "215",
+    "tool_context": {
+      "calculator": {
+        "43 * 5": "215"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0564",
+    "question": "What is 43 multiplied by 6?",
+    "answer": "258",
+    "tool_context": {
+      "calculator": {
+        "43 * 6": "258"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0565",
+    "question": "What is 43 multiplied by 7?",
+    "answer": "301",
+    "tool_context": {
+      "calculator": {
+        "43 * 7": "301"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0566",
+    "question": "What is 43 multiplied by 8?",
+    "answer": "344",
+    "tool_context": {
+      "calculator": {
+        "43 * 8": "344"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0567",
+    "question": "What is 43 multiplied by 9?",
+    "answer": "387",
+    "tool_context": {
+      "calculator": {
+        "43 * 9": "387"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0568",
+    "question": "What is 43 multiplied by 10?",
+    "answer": "430",
+    "tool_context": {
+      "calculator": {
+        "43 * 10": "430"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0569",
+    "question": "What is 43 multiplied by 11?",
+    "answer": "473",
+    "tool_context": {
+      "calculator": {
+        "43 * 11": "473"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0570",
+    "question": "What is 43 multiplied by 12?",
+    "answer": "516",
+    "tool_context": {
+      "calculator": {
+        "43 * 12": "516"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0571",
+    "question": "What is 44 multiplied by 3?",
+    "answer": "132",
+    "tool_context": {
+      "calculator": {
+        "44 * 3": "132"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0572",
+    "question": "What is 44 multiplied by 4?",
+    "answer": "176",
+    "tool_context": {
+      "calculator": {
+        "44 * 4": "176"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0573",
+    "question": "What is 44 multiplied by 5?",
+    "answer": "220",
+    "tool_context": {
+      "calculator": {
+        "44 * 5": "220"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0574",
+    "question": "What is 44 multiplied by 6?",
+    "answer": "264",
+    "tool_context": {
+      "calculator": {
+        "44 * 6": "264"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0575",
+    "question": "What is 44 multiplied by 7?",
+    "answer": "308",
+    "tool_context": {
+      "calculator": {
+        "44 * 7": "308"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0576",
+    "question": "What is 44 multiplied by 8?",
+    "answer": "352",
+    "tool_context": {
+      "calculator": {
+        "44 * 8": "352"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0577",
+    "question": "What is 44 multiplied by 9?",
+    "answer": "396",
+    "tool_context": {
+      "calculator": {
+        "44 * 9": "396"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0578",
+    "question": "What is 44 multiplied by 10?",
+    "answer": "440",
+    "tool_context": {
+      "calculator": {
+        "44 * 10": "440"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0579",
+    "question": "What is 44 multiplied by 11?",
+    "answer": "484",
+    "tool_context": {
+      "calculator": {
+        "44 * 11": "484"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0580",
+    "question": "What is 44 multiplied by 12?",
+    "answer": "528",
+    "tool_context": {
+      "calculator": {
+        "44 * 12": "528"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0581",
+    "question": "What is 45 multiplied by 3?",
+    "answer": "135",
+    "tool_context": {
+      "calculator": {
+        "45 * 3": "135"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0582",
+    "question": "What is 45 multiplied by 4?",
+    "answer": "180",
+    "tool_context": {
+      "calculator": {
+        "45 * 4": "180"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0583",
+    "question": "What is 45 multiplied by 5?",
+    "answer": "225",
+    "tool_context": {
+      "calculator": {
+        "45 * 5": "225"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0584",
+    "question": "What is 45 multiplied by 6?",
+    "answer": "270",
+    "tool_context": {
+      "calculator": {
+        "45 * 6": "270"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0585",
+    "question": "What is 45 multiplied by 7?",
+    "answer": "315",
+    "tool_context": {
+      "calculator": {
+        "45 * 7": "315"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0586",
+    "question": "What is 45 multiplied by 8?",
+    "answer": "360",
+    "tool_context": {
+      "calculator": {
+        "45 * 8": "360"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0587",
+    "question": "What is 45 multiplied by 9?",
+    "answer": "405",
+    "tool_context": {
+      "calculator": {
+        "45 * 9": "405"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0588",
+    "question": "What is 45 multiplied by 10?",
+    "answer": "450",
+    "tool_context": {
+      "calculator": {
+        "45 * 10": "450"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0589",
+    "question": "What is 45 multiplied by 11?",
+    "answer": "495",
+    "tool_context": {
+      "calculator": {
+        "45 * 11": "495"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0590",
+    "question": "What is 45 multiplied by 12?",
+    "answer": "540",
+    "tool_context": {
+      "calculator": {
+        "45 * 12": "540"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0591",
+    "question": "What is 46 multiplied by 3?",
+    "answer": "138",
+    "tool_context": {
+      "calculator": {
+        "46 * 3": "138"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0592",
+    "question": "What is 46 multiplied by 4?",
+    "answer": "184",
+    "tool_context": {
+      "calculator": {
+        "46 * 4": "184"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0593",
+    "question": "What is 46 multiplied by 5?",
+    "answer": "230",
+    "tool_context": {
+      "calculator": {
+        "46 * 5": "230"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0594",
+    "question": "What is 46 multiplied by 6?",
+    "answer": "276",
+    "tool_context": {
+      "calculator": {
+        "46 * 6": "276"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0595",
+    "question": "What is 46 multiplied by 7?",
+    "answer": "322",
+    "tool_context": {
+      "calculator": {
+        "46 * 7": "322"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0596",
+    "question": "What is 46 multiplied by 8?",
+    "answer": "368",
+    "tool_context": {
+      "calculator": {
+        "46 * 8": "368"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0597",
+    "question": "What is 46 multiplied by 9?",
+    "answer": "414",
+    "tool_context": {
+      "calculator": {
+        "46 * 9": "414"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0598",
+    "question": "What is 46 multiplied by 10?",
+    "answer": "460",
+    "tool_context": {
+      "calculator": {
+        "46 * 10": "460"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0599",
+    "question": "What is 46 multiplied by 11?",
+    "answer": "506",
+    "tool_context": {
+      "calculator": {
+        "46 * 11": "506"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0600",
+    "question": "What is 46 multiplied by 12?",
+    "answer": "552",
+    "tool_context": {
+      "calculator": {
+        "46 * 12": "552"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0601",
+    "question": "What is 47 multiplied by 3?",
+    "answer": "141",
+    "tool_context": {
+      "calculator": {
+        "47 * 3": "141"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0602",
+    "question": "What is 47 multiplied by 4?",
+    "answer": "188",
+    "tool_context": {
+      "calculator": {
+        "47 * 4": "188"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0603",
+    "question": "What is 47 multiplied by 5?",
+    "answer": "235",
+    "tool_context": {
+      "calculator": {
+        "47 * 5": "235"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0604",
+    "question": "What is 47 multiplied by 6?",
+    "answer": "282",
+    "tool_context": {
+      "calculator": {
+        "47 * 6": "282"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0605",
+    "question": "What is 47 multiplied by 7?",
+    "answer": "329",
+    "tool_context": {
+      "calculator": {
+        "47 * 7": "329"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0606",
+    "question": "What is 47 multiplied by 8?",
+    "answer": "376",
+    "tool_context": {
+      "calculator": {
+        "47 * 8": "376"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0607",
+    "question": "What is 47 multiplied by 9?",
+    "answer": "423",
+    "tool_context": {
+      "calculator": {
+        "47 * 9": "423"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0608",
+    "question": "What is 47 multiplied by 10?",
+    "answer": "470",
+    "tool_context": {
+      "calculator": {
+        "47 * 10": "470"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0609",
+    "question": "What is 47 multiplied by 11?",
+    "answer": "517",
+    "tool_context": {
+      "calculator": {
+        "47 * 11": "517"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0610",
+    "question": "What is 47 multiplied by 12?",
+    "answer": "564",
+    "tool_context": {
+      "calculator": {
+        "47 * 12": "564"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0611",
+    "question": "What is 48 multiplied by 3?",
+    "answer": "144",
+    "tool_context": {
+      "calculator": {
+        "48 * 3": "144"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0612",
+    "question": "What is 48 multiplied by 4?",
+    "answer": "192",
+    "tool_context": {
+      "calculator": {
+        "48 * 4": "192"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0613",
+    "question": "What is 48 multiplied by 5?",
+    "answer": "240",
+    "tool_context": {
+      "calculator": {
+        "48 * 5": "240"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0614",
+    "question": "What is 48 multiplied by 6?",
+    "answer": "288",
+    "tool_context": {
+      "calculator": {
+        "48 * 6": "288"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0615",
+    "question": "What is 48 multiplied by 7?",
+    "answer": "336",
+    "tool_context": {
+      "calculator": {
+        "48 * 7": "336"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0616",
+    "question": "What is 48 multiplied by 8?",
+    "answer": "384",
+    "tool_context": {
+      "calculator": {
+        "48 * 8": "384"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0617",
+    "question": "What is 48 multiplied by 9?",
+    "answer": "432",
+    "tool_context": {
+      "calculator": {
+        "48 * 9": "432"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0618",
+    "question": "What is 48 multiplied by 10?",
+    "answer": "480",
+    "tool_context": {
+      "calculator": {
+        "48 * 10": "480"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0619",
+    "question": "What is 48 multiplied by 11?",
+    "answer": "528",
+    "tool_context": {
+      "calculator": {
+        "48 * 11": "528"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0620",
+    "question": "What is 48 multiplied by 12?",
+    "answer": "576",
+    "tool_context": {
+      "calculator": {
+        "48 * 12": "576"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0621",
+    "question": "What is 49 multiplied by 3?",
+    "answer": "147",
+    "tool_context": {
+      "calculator": {
+        "49 * 3": "147"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0622",
+    "question": "What is 49 multiplied by 4?",
+    "answer": "196",
+    "tool_context": {
+      "calculator": {
+        "49 * 4": "196"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0623",
+    "question": "What is 49 multiplied by 5?",
+    "answer": "245",
+    "tool_context": {
+      "calculator": {
+        "49 * 5": "245"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0624",
+    "question": "What is 49 multiplied by 6?",
+    "answer": "294",
+    "tool_context": {
+      "calculator": {
+        "49 * 6": "294"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0625",
+    "question": "What is 49 multiplied by 7?",
+    "answer": "343",
+    "tool_context": {
+      "calculator": {
+        "49 * 7": "343"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0626",
+    "question": "What is 49 multiplied by 8?",
+    "answer": "392",
+    "tool_context": {
+      "calculator": {
+        "49 * 8": "392"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0627",
+    "question": "What is 49 multiplied by 9?",
+    "answer": "441",
+    "tool_context": {
+      "calculator": {
+        "49 * 9": "441"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0628",
+    "question": "What is 49 multiplied by 10?",
+    "answer": "490",
+    "tool_context": {
+      "calculator": {
+        "49 * 10": "490"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0629",
+    "question": "What is 49 multiplied by 11?",
+    "answer": "539",
+    "tool_context": {
+      "calculator": {
+        "49 * 11": "539"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0630",
+    "question": "What is 49 multiplied by 12?",
+    "answer": "588",
+    "tool_context": {
+      "calculator": {
+        "49 * 12": "588"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0631",
+    "question": "What is 50 multiplied by 3?",
+    "answer": "150",
+    "tool_context": {
+      "calculator": {
+        "50 * 3": "150"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0632",
+    "question": "What is 50 multiplied by 4?",
+    "answer": "200",
+    "tool_context": {
+      "calculator": {
+        "50 * 4": "200"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0633",
+    "question": "What is 50 multiplied by 5?",
+    "answer": "250",
+    "tool_context": {
+      "calculator": {
+        "50 * 5": "250"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0634",
+    "question": "What is 50 multiplied by 6?",
+    "answer": "300",
+    "tool_context": {
+      "calculator": {
+        "50 * 6": "300"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0635",
+    "question": "What is 50 multiplied by 7?",
+    "answer": "350",
+    "tool_context": {
+      "calculator": {
+        "50 * 7": "350"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0636",
+    "question": "What is 50 multiplied by 8?",
+    "answer": "400",
+    "tool_context": {
+      "calculator": {
+        "50 * 8": "400"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0637",
+    "question": "What is 50 multiplied by 9?",
+    "answer": "450",
+    "tool_context": {
+      "calculator": {
+        "50 * 9": "450"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0638",
+    "question": "What is 50 multiplied by 10?",
+    "answer": "500",
+    "tool_context": {
+      "calculator": {
+        "50 * 10": "500"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0639",
+    "question": "What is 50 multiplied by 11?",
+    "answer": "550",
+    "tool_context": {
+      "calculator": {
+        "50 * 11": "550"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0640",
+    "question": "What is 50 multiplied by 12?",
+    "answer": "600",
+    "tool_context": {
+      "calculator": {
+        "50 * 12": "600"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0641",
+    "question": "What is 51 multiplied by 3?",
+    "answer": "153",
+    "tool_context": {
+      "calculator": {
+        "51 * 3": "153"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0642",
+    "question": "What is 51 multiplied by 4?",
+    "answer": "204",
+    "tool_context": {
+      "calculator": {
+        "51 * 4": "204"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0643",
+    "question": "What is 51 multiplied by 5?",
+    "answer": "255",
+    "tool_context": {
+      "calculator": {
+        "51 * 5": "255"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0644",
+    "question": "What is 51 multiplied by 6?",
+    "answer": "306",
+    "tool_context": {
+      "calculator": {
+        "51 * 6": "306"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0645",
+    "question": "What is 51 multiplied by 7?",
+    "answer": "357",
+    "tool_context": {
+      "calculator": {
+        "51 * 7": "357"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0646",
+    "question": "What is 51 multiplied by 8?",
+    "answer": "408",
+    "tool_context": {
+      "calculator": {
+        "51 * 8": "408"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0647",
+    "question": "What is 51 multiplied by 9?",
+    "answer": "459",
+    "tool_context": {
+      "calculator": {
+        "51 * 9": "459"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0648",
+    "question": "What is 51 multiplied by 10?",
+    "answer": "510",
+    "tool_context": {
+      "calculator": {
+        "51 * 10": "510"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0649",
+    "question": "What is 51 multiplied by 11?",
+    "answer": "561",
+    "tool_context": {
+      "calculator": {
+        "51 * 11": "561"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0650",
+    "question": "What is 51 multiplied by 12?",
+    "answer": "612",
+    "tool_context": {
+      "calculator": {
+        "51 * 12": "612"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0651",
+    "question": "What is 52 multiplied by 3?",
+    "answer": "156",
+    "tool_context": {
+      "calculator": {
+        "52 * 3": "156"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0652",
+    "question": "What is 52 multiplied by 4?",
+    "answer": "208",
+    "tool_context": {
+      "calculator": {
+        "52 * 4": "208"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0653",
+    "question": "What is 52 multiplied by 5?",
+    "answer": "260",
+    "tool_context": {
+      "calculator": {
+        "52 * 5": "260"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0654",
+    "question": "What is 52 multiplied by 6?",
+    "answer": "312",
+    "tool_context": {
+      "calculator": {
+        "52 * 6": "312"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0655",
+    "question": "What is 52 multiplied by 7?",
+    "answer": "364",
+    "tool_context": {
+      "calculator": {
+        "52 * 7": "364"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0656",
+    "question": "What is 52 multiplied by 8?",
+    "answer": "416",
+    "tool_context": {
+      "calculator": {
+        "52 * 8": "416"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0657",
+    "question": "What is 52 multiplied by 9?",
+    "answer": "468",
+    "tool_context": {
+      "calculator": {
+        "52 * 9": "468"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0658",
+    "question": "What is 52 multiplied by 10?",
+    "answer": "520",
+    "tool_context": {
+      "calculator": {
+        "52 * 10": "520"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0659",
+    "question": "What is 52 multiplied by 11?",
+    "answer": "572",
+    "tool_context": {
+      "calculator": {
+        "52 * 11": "572"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0660",
+    "question": "What is 52 multiplied by 12?",
+    "answer": "624",
+    "tool_context": {
+      "calculator": {
+        "52 * 12": "624"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0661",
+    "question": "What is 53 multiplied by 3?",
+    "answer": "159",
+    "tool_context": {
+      "calculator": {
+        "53 * 3": "159"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0662",
+    "question": "What is 53 multiplied by 4?",
+    "answer": "212",
+    "tool_context": {
+      "calculator": {
+        "53 * 4": "212"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0663",
+    "question": "What is 53 multiplied by 5?",
+    "answer": "265",
+    "tool_context": {
+      "calculator": {
+        "53 * 5": "265"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0664",
+    "question": "What is 53 multiplied by 6?",
+    "answer": "318",
+    "tool_context": {
+      "calculator": {
+        "53 * 6": "318"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0665",
+    "question": "What is 53 multiplied by 7?",
+    "answer": "371",
+    "tool_context": {
+      "calculator": {
+        "53 * 7": "371"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0666",
+    "question": "What is 53 multiplied by 8?",
+    "answer": "424",
+    "tool_context": {
+      "calculator": {
+        "53 * 8": "424"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0667",
+    "question": "What is 53 multiplied by 9?",
+    "answer": "477",
+    "tool_context": {
+      "calculator": {
+        "53 * 9": "477"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0668",
+    "question": "What is 53 multiplied by 10?",
+    "answer": "530",
+    "tool_context": {
+      "calculator": {
+        "53 * 10": "530"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0669",
+    "question": "What is 53 multiplied by 11?",
+    "answer": "583",
+    "tool_context": {
+      "calculator": {
+        "53 * 11": "583"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0670",
+    "question": "What is 53 multiplied by 12?",
+    "answer": "636",
+    "tool_context": {
+      "calculator": {
+        "53 * 12": "636"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0671",
+    "question": "What is 54 multiplied by 3?",
+    "answer": "162",
+    "tool_context": {
+      "calculator": {
+        "54 * 3": "162"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0672",
+    "question": "What is 54 multiplied by 4?",
+    "answer": "216",
+    "tool_context": {
+      "calculator": {
+        "54 * 4": "216"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0673",
+    "question": "What is 54 multiplied by 5?",
+    "answer": "270",
+    "tool_context": {
+      "calculator": {
+        "54 * 5": "270"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0674",
+    "question": "What is 54 multiplied by 6?",
+    "answer": "324",
+    "tool_context": {
+      "calculator": {
+        "54 * 6": "324"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0675",
+    "question": "What is 54 multiplied by 7?",
+    "answer": "378",
+    "tool_context": {
+      "calculator": {
+        "54 * 7": "378"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0676",
+    "question": "What is 54 multiplied by 8?",
+    "answer": "432",
+    "tool_context": {
+      "calculator": {
+        "54 * 8": "432"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0677",
+    "question": "What is 54 multiplied by 9?",
+    "answer": "486",
+    "tool_context": {
+      "calculator": {
+        "54 * 9": "486"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0678",
+    "question": "What is 54 multiplied by 10?",
+    "answer": "540",
+    "tool_context": {
+      "calculator": {
+        "54 * 10": "540"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0679",
+    "question": "What is 54 multiplied by 11?",
+    "answer": "594",
+    "tool_context": {
+      "calculator": {
+        "54 * 11": "594"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0680",
+    "question": "What is 54 multiplied by 12?",
+    "answer": "648",
+    "tool_context": {
+      "calculator": {
+        "54 * 12": "648"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0681",
+    "question": "What is 55 multiplied by 3?",
+    "answer": "165",
+    "tool_context": {
+      "calculator": {
+        "55 * 3": "165"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0682",
+    "question": "What is 55 multiplied by 4?",
+    "answer": "220",
+    "tool_context": {
+      "calculator": {
+        "55 * 4": "220"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0683",
+    "question": "What is 55 multiplied by 5?",
+    "answer": "275",
+    "tool_context": {
+      "calculator": {
+        "55 * 5": "275"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0684",
+    "question": "What is 55 multiplied by 6?",
+    "answer": "330",
+    "tool_context": {
+      "calculator": {
+        "55 * 6": "330"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0685",
+    "question": "What is 55 multiplied by 7?",
+    "answer": "385",
+    "tool_context": {
+      "calculator": {
+        "55 * 7": "385"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0686",
+    "question": "What is 55 multiplied by 8?",
+    "answer": "440",
+    "tool_context": {
+      "calculator": {
+        "55 * 8": "440"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0687",
+    "question": "What is 55 multiplied by 9?",
+    "answer": "495",
+    "tool_context": {
+      "calculator": {
+        "55 * 9": "495"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0688",
+    "question": "What is 55 multiplied by 10?",
+    "answer": "550",
+    "tool_context": {
+      "calculator": {
+        "55 * 10": "550"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0689",
+    "question": "What is 55 multiplied by 11?",
+    "answer": "605",
+    "tool_context": {
+      "calculator": {
+        "55 * 11": "605"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0690",
+    "question": "What is 55 multiplied by 12?",
+    "answer": "660",
+    "tool_context": {
+      "calculator": {
+        "55 * 12": "660"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0691",
+    "question": "What is 56 multiplied by 3?",
+    "answer": "168",
+    "tool_context": {
+      "calculator": {
+        "56 * 3": "168"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0692",
+    "question": "What is 56 multiplied by 4?",
+    "answer": "224",
+    "tool_context": {
+      "calculator": {
+        "56 * 4": "224"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0693",
+    "question": "What is 56 multiplied by 5?",
+    "answer": "280",
+    "tool_context": {
+      "calculator": {
+        "56 * 5": "280"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0694",
+    "question": "What is 56 multiplied by 6?",
+    "answer": "336",
+    "tool_context": {
+      "calculator": {
+        "56 * 6": "336"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0695",
+    "question": "What is 56 multiplied by 7?",
+    "answer": "392",
+    "tool_context": {
+      "calculator": {
+        "56 * 7": "392"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0696",
+    "question": "What is 56 multiplied by 8?",
+    "answer": "448",
+    "tool_context": {
+      "calculator": {
+        "56 * 8": "448"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0697",
+    "question": "What is 56 multiplied by 9?",
+    "answer": "504",
+    "tool_context": {
+      "calculator": {
+        "56 * 9": "504"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0698",
+    "question": "What is 56 multiplied by 10?",
+    "answer": "560",
+    "tool_context": {
+      "calculator": {
+        "56 * 10": "560"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0699",
+    "question": "What is 56 multiplied by 11?",
+    "answer": "616",
+    "tool_context": {
+      "calculator": {
+        "56 * 11": "616"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0700",
+    "question": "What is 56 multiplied by 12?",
+    "answer": "672",
+    "tool_context": {
+      "calculator": {
+        "56 * 12": "672"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0701",
+    "question": "What is 57 multiplied by 3?",
+    "answer": "171",
+    "tool_context": {
+      "calculator": {
+        "57 * 3": "171"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0702",
+    "question": "What is 57 multiplied by 4?",
+    "answer": "228",
+    "tool_context": {
+      "calculator": {
+        "57 * 4": "228"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0703",
+    "question": "What is 57 multiplied by 5?",
+    "answer": "285",
+    "tool_context": {
+      "calculator": {
+        "57 * 5": "285"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0704",
+    "question": "What is 57 multiplied by 6?",
+    "answer": "342",
+    "tool_context": {
+      "calculator": {
+        "57 * 6": "342"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0705",
+    "question": "What is 57 multiplied by 7?",
+    "answer": "399",
+    "tool_context": {
+      "calculator": {
+        "57 * 7": "399"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0706",
+    "question": "What is 57 multiplied by 8?",
+    "answer": "456",
+    "tool_context": {
+      "calculator": {
+        "57 * 8": "456"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0707",
+    "question": "What is 57 multiplied by 9?",
+    "answer": "513",
+    "tool_context": {
+      "calculator": {
+        "57 * 9": "513"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0708",
+    "question": "What is 57 multiplied by 10?",
+    "answer": "570",
+    "tool_context": {
+      "calculator": {
+        "57 * 10": "570"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0709",
+    "question": "What is 57 multiplied by 11?",
+    "answer": "627",
+    "tool_context": {
+      "calculator": {
+        "57 * 11": "627"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0710",
+    "question": "What is 57 multiplied by 12?",
+    "answer": "684",
+    "tool_context": {
+      "calculator": {
+        "57 * 12": "684"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0711",
+    "question": "What is 58 multiplied by 3?",
+    "answer": "174",
+    "tool_context": {
+      "calculator": {
+        "58 * 3": "174"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0712",
+    "question": "What is 58 multiplied by 4?",
+    "answer": "232",
+    "tool_context": {
+      "calculator": {
+        "58 * 4": "232"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0713",
+    "question": "What is 58 multiplied by 5?",
+    "answer": "290",
+    "tool_context": {
+      "calculator": {
+        "58 * 5": "290"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0714",
+    "question": "What is 58 multiplied by 6?",
+    "answer": "348",
+    "tool_context": {
+      "calculator": {
+        "58 * 6": "348"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0715",
+    "question": "What is 58 multiplied by 7?",
+    "answer": "406",
+    "tool_context": {
+      "calculator": {
+        "58 * 7": "406"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0716",
+    "question": "What is 58 multiplied by 8?",
+    "answer": "464",
+    "tool_context": {
+      "calculator": {
+        "58 * 8": "464"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0717",
+    "question": "What is 58 multiplied by 9?",
+    "answer": "522",
+    "tool_context": {
+      "calculator": {
+        "58 * 9": "522"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0718",
+    "question": "What is 58 multiplied by 10?",
+    "answer": "580",
+    "tool_context": {
+      "calculator": {
+        "58 * 10": "580"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0719",
+    "question": "What is 58 multiplied by 11?",
+    "answer": "638",
+    "tool_context": {
+      "calculator": {
+        "58 * 11": "638"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0720",
+    "question": "What is 58 multiplied by 12?",
+    "answer": "696",
+    "tool_context": {
+      "calculator": {
+        "58 * 12": "696"
+      }
+    }
+  }
+]

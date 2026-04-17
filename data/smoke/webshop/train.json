@@ -1,0 +1,74 @@
+[
+  {
+    "task_id": "ws_0001",
+    "goal": "Find a ergonomic wireless mouse and finish the order.",
+    "query": "wireless mouse",
+    "target_item": "ergonomic wireless mouse",
+    "catalog": [
+      "portable mechanical keyboard",
+      "ergonomic wireless mouse",
+      "foldable monitor arm",
+      "noise reducing yoga mat"
+    ]
+  },
+  {
+    "task_id": "ws_0002",
+    "goal": "Find a ergonomic mechanical keyboard and finish the order.",
+    "query": "mechanical keyboard",
+    "target_item": "ergonomic mechanical keyboard",
+    "catalog": [
+      "compact water bottle",
+      "ergonomic mechanical keyboard",
+      "smart noise cancelling headphones",
+      "fast charging laptop sleeve"
+    ]
+  },
+  {
+    "task_id": "ws_0003",
+    "goal": "Find a ergonomic water bottle and finish the order.",
+    "query": "water bottle",
+    "target_item": "ergonomic water bottle",
+    "catalog": [
+      "lightweight running shoes",
+      "ergonomic water bottle",
+      "adjustable air purifier",
+      "travel friendly desk lamp"
+    ]
+  },
+  {
+    "task_id": "ws_0004",
+    "goal": "Find a ergonomic running shoes and finish the order.",
+    "query": "running shoes",
+    "target_item": "ergonomic running shoes",
+    "catalog": [
+      "premium coffee grinder",
+      "ergonomic running shoes",
+      "insulated office chair",
+      "aluminum webcam"
+    ]
+  },
+  {
+    "task_id": "ws_0005",
+    "goal": "Find a ergonomic coffee grinder and finish the order.",
+    "query": "coffee grinder",
+    "target_item": "ergonomic coffee grinder",
+    "catalog": [
+      "foldable monitor arm",
+      "ergonomic coffee grinder",
+      "wireless tablet stand",
+      "dual screen usb microphone"
+    ]
+  },
+  {
+    "task_id": "ws_0006",
+    "goal": "Find a ergonomic monitor arm and finish the order.",
+    "query": "monitor arm",
+    "target_item": "ergonomic monitor arm",
+    "catalog": [
+      "smart noise cancelling headphones",
+      "ergonomic monitor arm",
+      "stainless steel travel adapter",
+      "minimalist hiking backpack"
+    ]
+  }
+]

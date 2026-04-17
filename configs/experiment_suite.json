@@ -1,0 +1,10 @@
+{
+  "experiments": [
+    "configs/baseline_webshop.json",
+    "configs/full_webshop.json",
+    "configs/ablation_no_reflection_webshop.json",
+    "configs/ablation_low_alignment_webshop.json",
+    "configs/baseline_gaia.json",
+    "configs/full_gaia.json"
+  ]
+}

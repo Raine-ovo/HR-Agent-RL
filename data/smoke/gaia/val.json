@@ -1,0 +1,22 @@
+[
+  {
+    "task_id": "gaia_0007",
+    "question": "What is the capital of France?",
+    "answer": "Paris",
+    "tool_context": {
+      "search": {
+        "capital of france": "Paris is the capital of France."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0008",
+    "question": "Name the capital city of France.",
+    "answer": "Paris",
+    "tool_context": {
+      "search": {
+        "capital of france": "Paris is the capital of France."
+      }
+    }
+  }
+]

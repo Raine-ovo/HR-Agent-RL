@@ -1,0 +1,54 @@
+[
+  {
+    "task_id": "gaia_hard_0007",
+    "question": "Find the capital of Japan, then search for its letter count. After that, use the calculator to multiply the count by 2 and add 14. Return only the final number.",
+    "answer": "24",
+    "tool_context": {
+      "search": {
+        "capital of japan": "Tokyo is the capital of Japan.",
+        "letters in tokyo": "Tokyo has 5 letters when spaces are ignored.",
+        "bonus value for japan": "The bonus fact for Japan is 14, which will be applied after multiplication.",
+        "largest city in japan": "The largest city of Japan is unrelated to this question."
+      },
+      "calculator": {
+        "(5 * 2) + 14": "24"
+      }
+    },
+    "required_tool_calls": 4,
+    "required_tool_types": [
+      "search",
+      "calculator"
+    ],
+    "tool_sequence": [
+      "tool:search:{\"query\": \"capital of japan\"}",
+      "tool:search:{\"query\": \"letters in tokyo\"}",
+      "tool:search:{\"query\": \"bonus value for japan\"}",
+      "tool:calculator:{\"expression\": \"(5 * 2) + 14\"}"
+    ]
+  },
+  {
+    "task_id": "gaia_hard_0008",
+    "question": "Find the capital of Japan. Then find how many letters that capital has (ignoring spaces) and add 17. What number do you get?",
+    "answer": "22",
+    "tool_context": {
+      "search": {
+        "capital of japan": "Tokyo is the capital of Japan.",
+        "letters in tokyo": "Tokyo has 5 letters when spaces are ignored.",
+        "population of japan": "Japan is not being asked about population here."
+      },
+      "calculator": {
+        "5 + 17": "22"
+      }
+    },
+    "required_tool_calls": 3,
+    "required_tool_types": [
+      "search",
+      "calculator"
+    ],
+    "tool_sequence": [
+      "tool:search:{\"query\": \"capital of japan\"}",
+      "tool:search:{\"query\": \"letters in tokyo\"}",
+      "tool:calculator:{\"expression\": \"5 + 17\"}"
+    ]
+  }
+]

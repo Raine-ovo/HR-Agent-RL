@@ -1,0 +1,26 @@
+[
+  {
+    "task_id": "ws_0009",
+    "goal": "Find a ergonomic office chair and finish the order.",
+    "query": "office chair",
+    "target_item": "ergonomic office chair",
+    "catalog": [
+      "wireless tablet stand",
+      "ergonomic office chair",
+      "travel friendly desk lamp",
+      "waterproof air fryer"
+    ]
+  },
+  {
+    "task_id": "ws_0010",
+    "goal": "Find a ergonomic tablet stand and finish the order.",
+    "query": "tablet stand",
+    "target_item": "ergonomic tablet stand",
+    "catalog": [
+      "stainless steel travel adapter",
+      "ergonomic tablet stand",
+      "aluminum webcam",
+      "breathable rice cooker"
+    ]
+  }
+]

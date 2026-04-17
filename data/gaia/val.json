@@ -1,0 +1,602 @@
+[
+  {
+    "task_id": "gaia_0361",
+    "question": "What is 23 multiplied by 3?",
+    "answer": "69",
+    "tool_context": {
+      "calculator": {
+        "23 * 3": "69"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0362",
+    "question": "What is 23 multiplied by 4?",
+    "answer": "92",
+    "tool_context": {
+      "calculator": {
+        "23 * 4": "92"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0363",
+    "question": "What is 23 multiplied by 5?",
+    "answer": "115",
+    "tool_context": {
+      "calculator": {
+        "23 * 5": "115"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0364",
+    "question": "What is 23 multiplied by 6?",
+    "answer": "138",
+    "tool_context": {
+      "calculator": {
+        "23 * 6": "138"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0365",
+    "question": "What is 23 multiplied by 7?",
+    "answer": "161",
+    "tool_context": {
+      "calculator": {
+        "23 * 7": "161"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0366",
+    "question": "What is 23 multiplied by 8?",
+    "answer": "184",
+    "tool_context": {
+      "calculator": {
+        "23 * 8": "184"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0367",
+    "question": "What is 23 multiplied by 9?",
+    "answer": "207",
+    "tool_context": {
+      "calculator": {
+        "23 * 9": "207"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0368",
+    "question": "What is 23 multiplied by 10?",
+    "answer": "230",
+    "tool_context": {
+      "calculator": {
+        "23 * 10": "230"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0369",
+    "question": "What is 23 multiplied by 11?",
+    "answer": "253",
+    "tool_context": {
+      "calculator": {
+        "23 * 11": "253"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0370",
+    "question": "What is 23 multiplied by 12?",
+    "answer": "276",
+    "tool_context": {
+      "calculator": {
+        "23 * 12": "276"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0371",
+    "question": "What is 24 multiplied by 3?",
+    "answer": "72",
+    "tool_context": {
+      "calculator": {
+        "24 * 3": "72"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0372",
+    "question": "What is 24 multiplied by 4?",
+    "answer": "96",
+    "tool_context": {
+      "calculator": {
+        "24 * 4": "96"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0373",
+    "question": "What is 24 multiplied by 5?",
+    "answer": "120",
+    "tool_context": {
+      "calculator": {
+        "24 * 5": "120"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0374",
+    "question": "What is 24 multiplied by 6?",
+    "answer": "144",
+    "tool_context": {
+      "calculator": {
+        "24 * 6": "144"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0375",
+    "question": "What is 24 multiplied by 7?",
+    "answer": "168",
+    "tool_context": {
+      "calculator": {
+        "24 * 7": "168"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0376",
+    "question": "What is 24 multiplied by 8?",
+    "answer": "192",
+    "tool_context": {
+      "calculator": {
+        "24 * 8": "192"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0377",
+    "question": "What is 24 multiplied by 9?",
+    "answer": "216",
+    "tool_context": {
+      "calculator": {
+        "24 * 9": "216"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0378",
+    "question": "What is 24 multiplied by 10?",
+    "answer": "240",
+    "tool_context": {
+      "calculator": {
+        "24 * 10": "240"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0379",
+    "question": "What is 24 multiplied by 11?",
+    "answer": "264",
+    "tool_context": {
+      "calculator": {
+        "24 * 11": "264"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0380",
+    "question": "What is 24 multiplied by 12?",
+    "answer": "288",
+    "tool_context": {
+      "calculator": {
+        "24 * 12": "288"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0381",
+    "question": "What is 25 multiplied by 3?",
+    "answer": "75",
+    "tool_context": {
+      "calculator": {
+        "25 * 3": "75"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0382",
+    "question": "What is 25 multiplied by 4?",
+    "answer": "100",
+    "tool_context": {
+      "calculator": {
+        "25 * 4": "100"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0383",
+    "question": "What is 25 multiplied by 5?",
+    "answer": "125",
+    "tool_context": {
+      "calculator": {
+        "25 * 5": "125"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0384",
+    "question": "What is 25 multiplied by 6?",
+    "answer": "150",
+    "tool_context": {
+      "calculator": {
+        "25 * 6": "150"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0385",
+    "question": "What is 25 multiplied by 7?",
+    "answer": "175",
+    "tool_context": {
+      "calculator": {
+        "25 * 7": "175"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0386",
+    "question": "What is 25 multiplied by 8?",
+    "answer": "200",
+    "tool_context": {
+      "calculator": {
+        "25 * 8": "200"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0387",
+    "question": "What is 25 multiplied by 9?",
+    "answer": "225",
+    "tool_context": {
+      "calculator": {
+        "25 * 9": "225"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0388",
+    "question": "What is 25 multiplied by 10?",
+    "answer": "250",
+    "tool_context": {
+      "calculator": {
+        "25 * 10": "250"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0389",
+    "question": "What is 25 multiplied by 11?",
+    "answer": "275",
+    "tool_context": {
+      "calculator": {
+        "25 * 11": "275"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0390",
+    "question": "What is 25 multiplied by 12?",
+    "answer": "300",
+    "tool_context": {
+      "calculator": {
+        "25 * 12": "300"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0391",
+    "question": "What is 26 multiplied by 3?",
+    "answer": "78",
+    "tool_context": {
+      "calculator": {
+        "26 * 3": "78"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0392",
+    "question": "What is 26 multiplied by 4?",
+    "answer": "104",
+    "tool_context": {
+      "calculator": {
+        "26 * 4": "104"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0393",
+    "question": "What is 26 multiplied by 5?",
+    "answer": "130",
+    "tool_context": {
+      "calculator": {
+        "26 * 5": "130"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0394",
+    "question": "What is 26 multiplied by 6?",
+    "answer": "156",
+    "tool_context": {
+      "calculator": {
+        "26 * 6": "156"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0395",
+    "question": "What is 26 multiplied by 7?",
+    "answer": "182",
+    "tool_context": {
+      "calculator": {
+        "26 * 7": "182"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0396",
+    "question": "What is 26 multiplied by 8?",
+    "answer": "208",
+    "tool_context": {
+      "calculator": {
+        "26 * 8": "208"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0397",
+    "question": "What is 26 multiplied by 9?",
+    "answer": "234",
+    "tool_context": {
+      "calculator": {
+        "26 * 9": "234"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0398",
+    "question": "What is 26 multiplied by 10?",
+    "answer": "260",
+    "tool_context": {
+      "calculator": {
+        "26 * 10": "260"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0399",
+    "question": "What is 26 multiplied by 11?",
+    "answer": "286",
+    "tool_context": {
+      "calculator": {
+        "26 * 11": "286"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0400",
+    "question": "What is 26 multiplied by 12?",
+    "answer": "312",
+    "tool_context": {
+      "calculator": {
+        "26 * 12": "312"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0401",
+    "question": "What is 27 multiplied by 3?",
+    "answer": "81",
+    "tool_context": {
+      "calculator": {
+        "27 * 3": "81"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0402",
+    "question": "What is 27 multiplied by 4?",
+    "answer": "108",
+    "tool_context": {
+      "calculator": {
+        "27 * 4": "108"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0403",
+    "question": "What is 27 multiplied by 5?",
+    "answer": "135",
+    "tool_context": {
+      "calculator": {
+        "27 * 5": "135"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0404",
+    "question": "What is 27 multiplied by 6?",
+    "answer": "162",
+    "tool_context": {
+      "calculator": {
+        "27 * 6": "162"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0405",
+    "question": "What is 27 multiplied by 7?",
+    "answer": "189",
+    "tool_context": {
+      "calculator": {
+        "27 * 7": "189"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0406",
+    "question": "What is 27 multiplied by 8?",
+    "answer": "216",
+    "tool_context": {
+      "calculator": {
+        "27 * 8": "216"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0407",
+    "question": "What is 27 multiplied by 9?",
+    "answer": "243",
+    "tool_context": {
+      "calculator": {
+        "27 * 9": "243"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0408",
+    "question": "What is 27 multiplied by 10?",
+    "answer": "270",
+    "tool_context": {
+      "calculator": {
+        "27 * 10": "270"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0409",
+    "question": "What is 27 multiplied by 11?",
+    "answer": "297",
+    "tool_context": {
+      "calculator": {
+        "27 * 11": "297"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0410",
+    "question": "What is 27 multiplied by 12?",
+    "answer": "324",
+    "tool_context": {
+      "calculator": {
+        "27 * 12": "324"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0411",
+    "question": "What is 28 multiplied by 3?",
+    "answer": "84",
+    "tool_context": {
+      "calculator": {
+        "28 * 3": "84"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0412",
+    "question": "What is 28 multiplied by 4?",
+    "answer": "112",
+    "tool_context": {
+      "calculator": {
+        "28 * 4": "112"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0413",
+    "question": "What is 28 multiplied by 5?",
+    "answer": "140",
+    "tool_context": {
+      "calculator": {
+        "28 * 5": "140"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0414",
+    "question": "What is 28 multiplied by 6?",
+    "answer": "168",
+    "tool_context": {
+      "calculator": {
+        "28 * 6": "168"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0415",
+    "question": "What is 28 multiplied by 7?",
+    "answer": "196",
+    "tool_context": {
+      "calculator": {
+        "28 * 7": "196"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0416",
+    "question": "What is 28 multiplied by 8?",
+    "answer": "224",
+    "tool_context": {
+      "calculator": {
+        "28 * 8": "224"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0417",
+    "question": "What is 28 multiplied by 9?",
+    "answer": "252",
+    "tool_context": {
+      "calculator": {
+        "28 * 9": "252"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0418",
+    "question": "What is 28 multiplied by 10?",
+    "answer": "280",
+    "tool_context": {
+      "calculator": {
+        "28 * 10": "280"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0419",
+    "question": "What is 28 multiplied by 11?",
+    "answer": "308",
+    "tool_context": {
+      "calculator": {
+        "28 * 11": "308"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0420",
+    "question": "What is 28 multiplied by 12?",
+    "answer": "336",
+    "tool_context": {
+      "calculator": {
+        "28 * 12": "336"
+      }
+    }
+  }
+]

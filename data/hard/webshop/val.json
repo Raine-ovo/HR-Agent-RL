@@ -1,0 +1,6242 @@
+[
+  {
+    "task_id": "ws_hard_0361",
+    "goal": "Buy a wireless mouse for a demanding customer. It must be blue, stay within $65, have rating >= 4.1, arrive within 2 days, and must not be refurbished. Search, inspect the candidate details, add the correct item to cart, and only then finish the order.",
+    "query": "wireless mouse",
+    "target_item": "Foundry dual screen blue wireless mouse",
+    "search_queries": [
+      "wireless mouse",
+      "blue wireless mouse",
+      "Foundry blue wireless mouse",
+      "dual screen blue wireless mouse"
+    ],
+    "constraints": {
+      "required_color": "blue",
+      "required_brand": "Foundry",
+      "max_price": 65,
+      "min_rating": 4.1,
+      "max_shipping_days": 2,
+      "forbidden_condition": "refurbished"
+    },
+    "catalog": [
+      {
+        "title": "Foundry dual screen blue wireless mouse pro",
+        "brand": "Foundry",
+        "color": "blue",
+        "price": 86,
+        "rating": 4.5,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "foldable arm",
+          "premium shell"
+        ]
+      },
+      {
+        "title": "Foundry dual screen green wireless mouse",
+        "brand": "Foundry",
+        "color": "green",
+        "price": 59,
+        "rating": 4.3,
+        "shipping_days": 5,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "long battery",
+          "bundle kit"
+        ]
+      },
+      {
+        "title": "Foundry dual screen blue wireless mouse",
+        "brand": "Foundry",
+        "color": "blue",
+        "price": 61,
+        "rating": 4.4,
+        "shipping_days": 1,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "foldable arm",
+          "long battery"
+        ]
+      },
+      {
+        "title": "Northstar dual screen blue wireless mouse refurbished",
+        "brand": "Northstar",
+        "color": "blue",
+        "price": 55,
+        "rating": 4.3,
+        "shipping_days": 2,
+        "condition": "refurbished",
+        "features": [
+          "dual screen",
+          "foldable arm",
+          "warehouse return"
+        ]
+      },
+      {
+        "title": "Northstar dual screen blue monitor arm",
+        "brand": "Northstar",
+        "color": "blue",
+        "price": 62,
+        "rating": 4.6,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "foldable arm",
+          "bundle discount"
+        ]
+      },
+      {
+        "title": "Foundry dual screen blue wireless mouse budget",
+        "brand": "Foundry",
+        "color": "blue",
+        "price": 53,
+        "rating": 3.8,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "budget shell"
+        ]
+      }
+    ]
+  },
+  {
+    "task_id": "ws_hard_0362",
+    "goal": "Buy a mechanical keyboard for a demanding customer. It must be red, stay within $66, have rating >= 4.2, arrive within 3 days, and must not be refurbished. Search, inspect the candidate details, add the correct item to cart, and only then finish the order.",
+    "query": "mechanical keyboard",
+    "target_item": "Apex dual screen red mechanical keyboard",
+    "search_queries": [
+      "mechanical keyboard",
+      "red mechanical keyboard",
+      "Apex red mechanical keyboard",
+      "dual screen red mechanical keyboard"
+    ],
+    "constraints": {
+      "required_color": "red",
+      "required_brand": "Apex",
+      "max_price": 66,
+      "min_rating": 4.2,
+      "max_shipping_days": 3,
+      "forbidden_condition": "refurbished"
+    },
+    "catalog": [
+      {
+        "title": "Apex dual screen red mechanical keyboard pro",
+        "brand": "Apex",
+        "color": "red",
+        "price": 88,
+        "rating": 4.6,
+        "shipping_days": 3,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "spill resistant",
+          "premium shell"
+        ]
+      },
+      {
+        "title": "Apex dual screen red mechanical keyboard",
+        "brand": "Apex",
+        "color": "red",
+        "price": 60,
+        "rating": 4.4,
+        "shipping_days": 6,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "carbon filter",
+          "bundle kit"
+        ]
+      },
+      {
+        "title": "Apex dual screen red mechanical keyboard",
+        "brand": "Apex",
+        "color": "red",
+        "price": 62,
+        "rating": 4.5,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "spill resistant",
+          "carbon filter"
+        ]
+      },
+      {
+        "title": "Summit dual screen red mechanical keyboard refurbished",
+        "brand": "Summit",
+        "color": "red",
+        "price": 56,
+        "rating": 4.4,
+        "shipping_days": 3,
+        "condition": "refurbished",
+        "features": [
+          "dual screen",
+          "spill resistant",
+          "warehouse return"
+        ]
+      },
+      {
+        "title": "Summit dual screen red noise cancelling headphones",
+        "brand": "Summit",
+        "color": "red",
+        "price": 63,
+        "rating": 4.7,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "spill resistant",
+          "bundle discount"
+        ]
+      },
+      {
+        "title": "Apex dual screen red mechanical keyboard budget",
+        "brand": "Apex",
+        "color": "red",
+        "price": 54,
+        "rating": 3.8,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "budget shell"
+        ]
+      }
+    ]
+  },
+  {
+    "task_id": "ws_hard_0363",
+    "goal": "Buy a water bottle for a demanding customer. It must be white, stay within $67, have rating >= 4.3, arrive within 4 days, and must not be refurbished. Search, inspect the candidate details, add the correct item to cart, and only then finish the order.",
+    "query": "water bottle",
+    "target_item": "Northstar dual screen white water bottle",
+    "search_queries": [
+      "water bottle",
+      "white water bottle",
+      "Northstar white water bottle",
+      "dual screen white water bottle"
+    ],
+    "constraints": {
+      "required_color": "white",
+      "required_brand": "Northstar",
+      "max_price": 67,
+      "min_rating": 4.3,
+      "max_shipping_days": 4,
+      "forbidden_condition": "refurbished"
+    },
+    "catalog": [
+      {
+        "title": "Northstar dual screen white water bottle pro",
+        "brand": "Northstar",
+        "color": "white",
+        "price": 90,
+        "rating": 4.7,
+        "shipping_days": 4,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "easy clean",
+          "premium shell"
+        ]
+      },
+      {
+        "title": "Northstar dual screen black water bottle",
+        "brand": "Northstar",
+        "color": "black",
+        "price": 61,
+        "rating": 4.5,
+        "shipping_days": 7,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "mesh back",
+          "bundle kit"
+        ]
+      },
+      {
+        "title": "Northstar dual screen white water bottle",
+        "brand": "Northstar",
+        "color": "white",
+        "price": 63,
+        "rating": 4.6,
+        "shipping_days": 3,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "easy clean",
+          "mesh back"
+        ]
+      },
+      {
+        "title": "Bluebird dual screen white water bottle refurbished",
+        "brand": "Bluebird",
+        "color": "white",
+        "price": 57,
+        "rating": 4.5,
+        "shipping_days": 4,
+        "condition": "refurbished",
+        "features": [
+          "dual screen",
+          "easy clean",
+          "warehouse return"
+        ]
+      },
+      {
+        "title": "Bluebird dual screen white air purifier",
+        "brand": "Bluebird",
+        "color": "white",
+        "price": 64,
+        "rating": 4.8,
+        "shipping_days": 3,
+        "condition": "new",
+        "features": [
+          "easy clean",
+          "bundle discount"
+        ]
+      },
+      {
+        "title": "Northstar dual screen white water bottle budget",
+        "brand": "Northstar",
+        "color": "white",
+        "price": 55,
+        "rating": 3.8,
+        "shipping_days": 3,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "budget shell"
+        ]
+      }
+    ]
+  },
+  {
+    "task_id": "ws_hard_0364",
+    "goal": "Buy a running shoes for a demanding customer. It must be blue, stay within $68, have rating >= 4.4, arrive within 2 days, and must not be refurbished. Search, inspect the candidate details, add the correct item to cart, and only then finish the order.",
+    "query": "running shoes",
+    "target_item": "Summit dual screen blue running shoes",
+    "search_queries": [
+      "running shoes",
+      "blue running shoes",
+      "Summit blue running shoes",
+      "dual screen blue running shoes"
+    ],
+    "constraints": {
+      "required_color": "blue",
+      "required_brand": "Summit",
+      "max_price": 68,
+      "min_rating": 4.4,
+      "max_shipping_days": 2,
+      "forbidden_condition": "refurbished"
+    },
+    "catalog": [
+      {
+        "title": "Summit dual screen blue running shoes pro",
+        "brand": "Summit",
+        "color": "blue",
+        "price": 92,
+        "rating": 4.8,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "dual mode",
+          "premium shell"
+        ]
+      },
+      {
+        "title": "Summit dual screen white running shoes",
+        "brand": "Summit",
+        "color": "white",
+        "price": 62,
+        "rating": 4.6,
+        "shipping_days": 5,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "quick release",
+          "bundle kit"
+        ]
+      },
+      {
+        "title": "Summit dual screen blue running shoes",
+        "brand": "Summit",
+        "color": "blue",
+        "price": 64,
+        "rating": 4.7,
+        "shipping_days": 1,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "dual mode",
+          "quick release"
+        ]
+      },
+      {
+        "title": "Orbit dual screen blue running shoes refurbished",
+        "brand": "Orbit",
+        "color": "blue",
+        "price": 58,
+        "rating": 4.6,
+        "shipping_days": 2,
+        "condition": "refurbished",
+        "features": [
+          "dual screen",
+          "dual mode",
+          "warehouse return"
+        ]
+      },
+      {
+        "title": "Orbit dual screen blue office chair",
+        "brand": "Orbit",
+        "color": "blue",
+        "price": 65,
+        "rating": 4.9,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "dual mode",
+          "bundle discount"
+        ]
+      },
+      {
+        "title": "Summit dual screen blue running shoes budget",
+        "brand": "Summit",
+        "color": "blue",
+        "price": 56,
+        "rating": 4.1,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "budget shell"
+        ]
+      }
+    ]
+  },
+  {
+    "task_id": "ws_hard_0365",
+    "goal": "Buy a coffee grinder for a demanding customer. It must be red, stay within $69, have rating >= 4.5, arrive within 3 days, and must not be refurbished. Search, inspect the candidate details, add the correct item to cart, and only then finish the order.",
+    "query": "coffee grinder",
+    "target_item": "Bluebird dual screen red coffee grinder",
+    "search_queries": [
+      "coffee grinder",
+      "red coffee grinder",
+      "Bluebird red coffee grinder",
+      "dual screen red coffee grinder"
+    ],
+    "constraints": {
+      "required_color": "red",
+      "required_brand": "Bluebird",
+      "max_price": 69,
+      "min_rating": 4.5,
+      "max_shipping_days": 3,
+      "forbidden_condition": "refurbished"
+    },
+    "catalog": [
+      {
+        "title": "Bluebird dual screen red coffee grinder pro",
+        "brand": "Bluebird",
+        "color": "red",
+        "price": 94,
+        "rating": 4.9,
+        "shipping_days": 3,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "long battery",
+          "premium shell"
+        ]
+      },
+      {
+        "title": "Bluebird dual screen silver coffee grinder",
+        "brand": "Bluebird",
+        "color": "silver",
+        "price": 63,
+        "rating": 4.7,
+        "shipping_days": 6,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "portable handle",
+          "bundle kit"
+        ]
+      },
+      {
+        "title": "Bluebird dual screen red coffee grinder",
+        "brand": "Bluebird",
+        "color": "red",
+        "price": 65,
+        "rating": 4.8,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "long battery",
+          "portable handle"
+        ]
+      },
+      {
+        "title": "Vertex dual screen red coffee grinder refurbished",
+        "brand": "Vertex",
+        "color": "red",
+        "price": 59,
+        "rating": 4.7,
+        "shipping_days": 3,
+        "condition": "refurbished",
+        "features": [
+          "dual screen",
+          "long battery",
+          "warehouse return"
+        ]
+      },
+      {
+        "title": "Vertex dual screen red tablet stand",
+        "brand": "Vertex",
+        "color": "red",
+        "price": 66,
+        "rating": 5.0,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "long battery",
+          "bundle discount"
+        ]
+      },
+      {
+        "title": "Bluebird dual screen red coffee grinder budget",
+        "brand": "Bluebird",
+        "color": "red",
+        "price": 57,
+        "rating": 4.1,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "budget shell"
+        ]
+      }
+    ]
+  },
+  {
+    "task_id": "ws_hard_0366",
+    "goal": "Buy a monitor arm for a demanding customer. It must be white, stay within $70, have rating >= 4.1, arrive within 4 days, and must not be refurbished. Search, inspect the candidate details, add the correct item to cart, and only then finish the order.",
+    "query": "monitor arm",
+    "target_item": "Orbit dual screen white monitor arm",
+    "search_queries": [
+      "monitor arm",
+      "white monitor arm",
+      "Orbit white monitor arm",
+      "dual screen white monitor arm"
+    ],
+    "constraints": {
+      "required_color": "white",
+      "required_brand": "Orbit",
+      "max_price": 70,
+      "min_rating": 4.1,
+      "max_shipping_days": 4,
+      "forbidden_condition": "refurbished"
+    },
+    "catalog": [
+      {
+        "title": "Orbit dual screen white monitor arm pro",
+        "brand": "Orbit",
+        "color": "white",
+        "price": 96,
+        "rating": 4.5,
+        "shipping_days": 4,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "carbon filter",
+          "premium shell"
+        ]
+      },
+      {
+        "title": "Orbit dual screen blue monitor arm",
+        "brand": "Orbit",
+        "color": "blue",
+        "price": 64,
+        "rating": 4.3,
+        "shipping_days": 7,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "usb-c",
+          "bundle kit"
+        ]
+      },
+      {
+        "title": "Orbit dual screen white monitor arm",
+        "brand": "Orbit",
+        "color": "white",
+        "price": 66,
+        "rating": 4.4,
+        "shipping_days": 3,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "carbon filter",
+          "usb-c"
+        ]
+      },
+      {
+        "title": "Nimbus dual screen white monitor arm refurbished",
+        "brand": "Nimbus",
+        "color": "white",
+        "price": 60,
+        "rating": 4.3,
+        "shipping_days": 4,
+        "condition": "refurbished",
+        "features": [
+          "dual screen",
+          "carbon filter",
+          "warehouse return"
+        ]
+      },
+      {
+        "title": "Nimbus dual screen white travel adapter",
+        "brand": "Nimbus",
+        "color": "white",
+        "price": 67,
+        "rating": 4.6,
+        "shipping_days": 3,
+        "condition": "new",
+        "features": [
+          "carbon filter",
+          "bundle discount"
+        ]
+      },
+      {
+        "title": "Orbit dual screen white monitor arm budget",
+        "brand": "Orbit",
+        "color": "white",
+        "price": 58,
+        "rating": 3.6,
+        "shipping_days": 3,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "budget shell"
+        ]
+      }
+    ]
+  },
+  {
+    "task_id": "ws_hard_0367",
+    "goal": "Buy a noise cancelling headphones for a demanding customer. It must be blue, stay within $71, have rating >= 4.2, arrive within 2 days, and must not be refurbished. Search, inspect the candidate details, add the correct item to cart, and only then finish the order.",
+    "query": "noise cancelling headphones",
+    "target_item": "Vertex dual screen blue noise cancelling headphones",
+    "search_queries": [
+      "noise cancelling headphones",
+      "blue noise cancelling headphones",
+      "Vertex blue noise cancelling headphones",
+      "dual screen blue noise cancelling headphones"
+    ],
+    "constraints": {
+      "required_color": "blue",
+      "required_brand": "Vertex",
+      "max_price": 71,
+      "min_rating": 4.2,
+      "max_shipping_days": 2,
+      "forbidden_condition": "refurbished"
+    },
+    "catalog": [
+      {
+        "title": "Vertex dual screen blue noise cancelling headphones pro",
+        "brand": "Vertex",
+        "color": "blue",
+        "price": 98,
+        "rating": 4.6,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "mesh back",
+          "premium shell"
+        ]
+      },
+      {
+        "title": "Vertex dual screen green noise cancelling headphones",
+        "brand": "Vertex",
+        "color": "green",
+        "price": 65,
+        "rating": 4.4,
+        "shipping_days": 5,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "silent click",
+          "bundle kit"
+        ]
+      },
+      {
+        "title": "Vertex dual screen blue noise cancelling headphones",
+        "brand": "Vertex",
+        "color": "blue",
+        "price": 67,
+        "rating": 4.5,
+        "shipping_days": 1,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "mesh back",
+          "silent click"
+        ]
+      },
+      {
+        "title": "Foundry dual screen blue noise cancelling headphones refurbished",
+        "brand": "Foundry",
+        "color": "blue",
+        "price": 61,
+        "rating": 4.4,
+        "shipping_days": 2,
+        "condition": "refurbished",
+        "features": [
+          "dual screen",
+          "mesh back",
+          "warehouse return"
+        ]
+      },
+      {
+        "title": "Foundry dual screen blue yoga mat",
+        "brand": "Foundry",
+        "color": "blue",
+        "price": 68,
+        "rating": 4.7,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "mesh back",
+          "bundle discount"
+        ]
+      },
+      {
+        "title": "Vertex dual screen blue noise cancelling headphones budget",
+        "brand": "Vertex",
+        "color": "blue",
+        "price": 59,
+        "rating": 3.9,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "budget shell"
+        ]
+      }
+    ]
+  },
+  {
+    "task_id": "ws_hard_0368",
+    "goal": "Buy a air purifier for a demanding customer. It must be red, stay within $72, have rating >= 4.3, arrive within 3 days, and must not be refurbished. Search, inspect the candidate details, add the correct item to cart, and only then finish the order.",
+    "query": "air purifier",
+    "target_item": "Nimbus dual screen red air purifier",
+    "search_queries": [
+      "air purifier",
+      "red air purifier",
+      "Nimbus red air purifier",
+      "dual screen red air purifier"
+    ],
+    "constraints": {
+      "required_color": "red",
+      "required_brand": "Nimbus",
+      "max_price": 72,
+      "min_rating": 4.3,
+      "max_shipping_days": 3,
+      "forbidden_condition": "refurbished"
+    },
+    "catalog": [
+      {
+        "title": "Nimbus dual screen red air purifier pro",
+        "brand": "Nimbus",
+        "color": "red",
+        "price": 100,
+        "rating": 4.7,
+        "shipping_days": 3,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "quick release",
+          "premium shell"
+        ]
+      },
+      {
+        "title": "Nimbus dual screen red air purifier",
+        "brand": "Nimbus",
+        "color": "red",
+        "price": 66,
+        "rating": 4.5,
+        "shipping_days": 6,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "travel case",
+          "bundle kit"
+        ]
+      },
+      {
+        "title": "Nimbus dual screen red air purifier",
+        "brand": "Nimbus",
+        "color": "red",
+        "price": 68,
+        "rating": 4.6,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "quick release",
+          "travel case"
+        ]
+      },
+      {
+        "title": "Apex dual screen red air purifier refurbished",
+        "brand": "Apex",
+        "color": "red",
+        "price": 62,
+        "rating": 4.5,
+        "shipping_days": 3,
+        "condition": "refurbished",
+        "features": [
+          "dual screen",
+          "quick release",
+          "warehouse return"
+        ]
+      },
+      {
+        "title": "Apex dual screen red laptop sleeve",
+        "brand": "Apex",
+        "color": "red",
+        "price": 69,
+        "rating": 4.8,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "quick release",
+          "bundle discount"
+        ]
+      },
+      {
+        "title": "Nimbus dual screen red air purifier budget",
+        "brand": "Nimbus",
+        "color": "red",
+        "price": 60,
+        "rating": 3.9,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "budget shell"
+        ]
+      }
+    ]
+  },
+  {
+    "task_id": "ws_hard_0369",
+    "goal": "Buy a office chair for a demanding customer. It must be white, stay within $73, have rating >= 4.4, arrive within 4 days, and must not be refurbished. Search, inspect the candidate details, add the correct item to cart, and only then finish the order.",
+    "query": "office chair",
+    "target_item": "Foundry dual screen white office chair",
+    "search_queries": [
+      "office chair",
+      "white office chair",
+      "Foundry white office chair",
+      "dual screen white office chair"
+    ],
+    "constraints": {
+      "required_color": "white",
+      "required_brand": "Foundry",
+      "max_price": 73,
+      "min_rating": 4.4,
+      "max_shipping_days": 4,
+      "forbidden_condition": "refurbished"
+    },
+    "catalog": [
+      {
+        "title": "Foundry dual screen white office chair pro",
+        "brand": "Foundry",
+        "color": "white",
+        "price": 102,
+        "rating": 4.8,
+        "shipping_days": 4,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "portable handle",
+          "premium shell"
+        ]
+      },
+      {
+        "title": "Foundry dual screen black office chair",
+        "brand": "Foundry",
+        "color": "black",
+        "price": 67,
+        "rating": 4.6,
+        "shipping_days": 7,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "foldable arm",
+          "bundle kit"
+        ]
+      },
+      {
+        "title": "Foundry dual screen white office chair",
+        "brand": "Foundry",
+        "color": "white",
+        "price": 69,
+        "rating": 4.7,
+        "shipping_days": 3,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "portable handle",
+          "foldable arm"
+        ]
+      },
+      {
+        "title": "Northstar dual screen white office chair refurbished",
+        "brand": "Northstar",
+        "color": "white",
+        "price": 63,
+        "rating": 4.6,
+        "shipping_days": 4,
+        "condition": "refurbished",
+        "features": [
+          "dual screen",
+          "portable handle",
+          "warehouse return"
+        ]
+      },
+      {
+        "title": "Northstar dual screen white desk lamp",
+        "brand": "Northstar",
+        "color": "white",
+        "price": 70,
+        "rating": 4.9,
+        "shipping_days": 3,
+        "condition": "new",
+        "features": [
+          "portable handle",
+          "bundle discount"
+        ]
+      },
+      {
+        "title": "Foundry dual screen white office chair budget",
+        "brand": "Foundry",
+        "color": "white",
+        "price": 61,
+        "rating": 3.9,
+        "shipping_days": 3,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "budget shell"
+        ]
+      }
+    ]
+  },
+  {
+    "task_id": "ws_hard_0370",
+    "goal": "Buy a tablet stand for a demanding customer. It must be blue, stay within $74, have rating >= 4.5, arrive within 2 days, and must not be refurbished. Search, inspect the candidate details, add the correct item to cart, and only then finish the order.",
+    "query": "tablet stand",
+    "target_item": "Apex dual screen blue tablet stand",
+    "search_queries": [
+      "tablet stand",
+      "blue tablet stand",
+      "Apex blue tablet stand",
+      "dual screen blue tablet stand"
+    ],
+    "constraints": {
+      "required_color": "blue",
+      "required_brand": "Apex",
+      "max_price": 74,
+      "min_rating": 4.5,
+      "max_shipping_days": 2,
+      "forbidden_condition": "refurbished"
+    },
+    "catalog": [
+      {
+        "title": "Apex dual screen blue tablet stand pro",
+        "brand": "Apex",
+        "color": "blue",
+        "price": 92,
+        "rating": 4.9,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "usb-c",
+          "premium shell"
+        ]
+      },
+      {
+        "title": "Apex dual screen white tablet stand",
+        "brand": "Apex",
+        "color": "white",
+        "price": 68,
+        "rating": 4.7,
+        "shipping_days": 5,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "spill resistant",
+          "bundle kit"
+        ]
+      },
+      {
+        "title": "Apex dual screen blue tablet stand",
+        "brand": "Apex",
+        "color": "blue",
+        "price": 70,
+        "rating": 4.8,
+        "shipping_days": 1,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "usb-c",
+          "spill resistant"
+        ]
+      },
+      {
+        "title": "Summit dual screen blue tablet stand refurbished",
+        "brand": "Summit",
+        "color": "blue",
+        "price": 64,
+        "rating": 4.7,
+        "shipping_days": 2,
+        "condition": "refurbished",
+        "features": [
+          "dual screen",
+          "usb-c",
+          "warehouse return"
+        ]
+      },
+      {
+        "title": "Summit dual screen blue webcam",
+        "brand": "Summit",
+        "color": "blue",
+        "price": 71,
+        "rating": 5.0,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "usb-c",
+          "bundle discount"
+        ]
+      },
+      {
+        "title": "Apex dual screen blue tablet stand budget",
+        "brand": "Apex",
+        "color": "blue",
+        "price": 62,
+        "rating": 4.2,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "budget shell"
+        ]
+      }
+    ]
+  },
+  {
+    "task_id": "ws_hard_0371",
+    "goal": "Buy a travel adapter for a demanding customer. It must be red, stay within $75, have rating >= 4.1, arrive within 3 days, and must not be refurbished. Search, inspect the candidate details, add the correct item to cart, and only then finish the order.",
+    "query": "travel adapter",
+    "target_item": "Northstar dual screen red travel adapter",
+    "search_queries": [
+      "travel adapter",
+      "red travel adapter",
+      "Northstar red travel adapter",
+      "dual screen red travel adapter"
+    ],
+    "constraints": {
+      "required_color": "red",
+      "required_brand": "Northstar",
+      "max_price": 75,
+      "min_rating": 4.1,
+      "max_shipping_days": 3,
+      "forbidden_condition": "refurbished"
+    },
+    "catalog": [
+      {
+        "title": "Northstar dual screen red travel adapter pro",
+        "brand": "Northstar",
+        "color": "red",
+        "price": 94,
+        "rating": 4.5,
+        "shipping_days": 3,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "silent click",
+          "premium shell"
+        ]
+      },
+      {
+        "title": "Northstar dual screen silver travel adapter",
+        "brand": "Northstar",
+        "color": "silver",
+        "price": 69,
+        "rating": 4.3,
+        "shipping_days": 6,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "easy clean",
+          "bundle kit"
+        ]
+      },
+      {
+        "title": "Northstar dual screen red travel adapter",
+        "brand": "Northstar",
+        "color": "red",
+        "price": 71,
+        "rating": 4.4,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "silent click",
+          "easy clean"
+        ]
+      },
+      {
+        "title": "Bluebird dual screen red travel adapter refurbished",
+        "brand": "Bluebird",
+        "color": "red",
+        "price": 65,
+        "rating": 4.3,
+        "shipping_days": 3,
+        "condition": "refurbished",
+        "features": [
+          "dual screen",
+          "silent click",
+          "warehouse return"
+        ]
+      },
+      {
+        "title": "Bluebird dual screen red usb microphone",
+        "brand": "Bluebird",
+        "color": "red",
+        "price": 72,
+        "rating": 4.6,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "silent click",
+          "bundle discount"
+        ]
+      },
+      {
+        "title": "Northstar dual screen red travel adapter budget",
+        "brand": "Northstar",
+        "color": "red",
+        "price": 63,
+        "rating": 3.7,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "budget shell"
+        ]
+      }
+    ]
+  },
+  {
+    "task_id": "ws_hard_0372",
+    "goal": "Buy a yoga mat for a demanding customer. It must be white, stay within $76, have rating >= 4.2, arrive within 4 days, and must not be refurbished. Search, inspect the candidate details, add the correct item to cart, and only then finish the order.",
+    "query": "yoga mat",
+    "target_item": "Summit dual screen white yoga mat",
+    "search_queries": [
+      "yoga mat",
+      "white yoga mat",
+      "Summit white yoga mat",
+      "dual screen white yoga mat"
+    ],
+    "constraints": {
+      "required_color": "white",
+      "required_brand": "Summit",
+      "max_price": 76,
+      "min_rating": 4.2,
+      "max_shipping_days": 4,
+      "forbidden_condition": "refurbished"
+    },
+    "catalog": [
+      {
+        "title": "Summit dual screen white yoga mat pro",
+        "brand": "Summit",
+        "color": "white",
+        "price": 96,
+        "rating": 4.6,
+        "shipping_days": 4,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "travel case",
+          "premium shell"
+        ]
+      },
+      {
+        "title": "Summit dual screen blue yoga mat",
+        "brand": "Summit",
+        "color": "blue",
+        "price": 70,
+        "rating": 4.4,
+        "shipping_days": 7,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "dual mode",
+          "bundle kit"
+        ]
+      },
+      {
+        "title": "Summit dual screen white yoga mat",
+        "brand": "Summit",
+        "color": "white",
+        "price": 72,
+        "rating": 4.5,
+        "shipping_days": 3,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "travel case",
+          "dual mode"
+        ]
+      },
+      {
+        "title": "Orbit dual screen white yoga mat refurbished",
+        "brand": "Orbit",
+        "color": "white",
+        "price": 66,
+        "rating": 4.4,
+        "shipping_days": 4,
+        "condition": "refurbished",
+        "features": [
+          "dual screen",
+          "travel case",
+          "warehouse return"
+        ]
+      },
+      {
+        "title": "Orbit dual screen white hiking backpack",
+        "brand": "Orbit",
+        "color": "white",
+        "price": 73,
+        "rating": 4.7,
+        "shipping_days": 3,
+        "condition": "new",
+        "features": [
+          "travel case",
+          "bundle discount"
+        ]
+      },
+      {
+        "title": "Summit dual screen white yoga mat budget",
+        "brand": "Summit",
+        "color": "white",
+        "price": 64,
+        "rating": 3.7,
+        "shipping_days": 3,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "budget shell"
+        ]
+      }
+    ]
+  },
+  {
+    "task_id": "ws_hard_0373",
+    "goal": "Buy a laptop sleeve for a demanding customer. It must be blue, stay within $77, have rating >= 4.3, arrive within 2 days, and must not be refurbished. Search, inspect the candidate details, add the correct item to cart, and only then finish the order.",
+    "query": "laptop sleeve",
+    "target_item": "Bluebird dual screen blue laptop sleeve",
+    "search_queries": [
+      "laptop sleeve",
+      "blue laptop sleeve",
+      "Bluebird blue laptop sleeve",
+      "dual screen blue laptop sleeve"
+    ],
+    "constraints": {
+      "required_color": "blue",
+      "required_brand": "Bluebird",
+      "max_price": 77,
+      "min_rating": 4.3,
+      "max_shipping_days": 2,
+      "forbidden_condition": "refurbished"
+    },
+    "catalog": [
+      {
+        "title": "Bluebird dual screen blue laptop sleeve pro",
+        "brand": "Bluebird",
+        "color": "blue",
+        "price": 98,
+        "rating": 4.7,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "foldable arm",
+          "premium shell"
+        ]
+      },
+      {
+        "title": "Bluebird dual screen green laptop sleeve",
+        "brand": "Bluebird",
+        "color": "green",
+        "price": 71,
+        "rating": 4.5,
+        "shipping_days": 5,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "long battery",
+          "bundle kit"
+        ]
+      },
+      {
+        "title": "Bluebird dual screen blue laptop sleeve",
+        "brand": "Bluebird",
+        "color": "blue",
+        "price": 73,
+        "rating": 4.6,
+        "shipping_days": 1,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "foldable arm",
+          "long battery"
+        ]
+      },
+      {
+        "title": "Vertex dual screen blue laptop sleeve refurbished",
+        "brand": "Vertex",
+        "color": "blue",
+        "price": 67,
+        "rating": 4.5,
+        "shipping_days": 2,
+        "condition": "refurbished",
+        "features": [
+          "dual screen",
+          "foldable arm",
+          "warehouse return"
+        ]
+      },
+      {
+        "title": "Vertex dual screen blue daily planner",
+        "brand": "Vertex",
+        "color": "blue",
+        "price": 74,
+        "rating": 4.8,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "foldable arm",
+          "bundle discount"
+        ]
+      },
+      {
+        "title": "Bluebird dual screen blue laptop sleeve budget",
+        "brand": "Bluebird",
+        "color": "blue",
+        "price": 65,
+        "rating": 4.0,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "budget shell"
+        ]
+      }
+    ]
+  },
+  {
+    "task_id": "ws_hard_0374",
+    "goal": "Buy a desk lamp for a demanding customer. It must be red, stay within $78, have rating >= 4.4, arrive within 3 days, and must not be refurbished. Search, inspect the candidate details, add the correct item to cart, and only then finish the order.",
+    "query": "desk lamp",
+    "target_item": "Orbit dual screen red desk lamp",
+    "search_queries": [
+      "desk lamp",
+      "red desk lamp",
+      "Orbit red desk lamp",
+      "dual screen red desk lamp"
+    ],
+    "constraints": {
+      "required_color": "red",
+      "required_brand": "Orbit",
+      "max_price": 78,
+      "min_rating": 4.4,
+      "max_shipping_days": 3,
+      "forbidden_condition": "refurbished"
+    },
+    "catalog": [
+      {
+        "title": "Orbit dual screen red desk lamp pro",
+        "brand": "Orbit",
+        "color": "red",
+        "price": 100,
+        "rating": 4.8,
+        "shipping_days": 3,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "spill resistant",
+          "premium shell"
+        ]
+      },
+      {
+        "title": "Orbit dual screen red desk lamp",
+        "brand": "Orbit",
+        "color": "red",
+        "price": 72,
+        "rating": 4.6,
+        "shipping_days": 6,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "carbon filter",
+          "bundle kit"
+        ]
+      },
+      {
+        "title": "Orbit dual screen red desk lamp",
+        "brand": "Orbit",
+        "color": "red",
+        "price": 74,
+        "rating": 4.7,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "spill resistant",
+          "carbon filter"
+        ]
+      },
+      {
+        "title": "Nimbus dual screen red desk lamp refurbished",
+        "brand": "Nimbus",
+        "color": "red",
+        "price": 68,
+        "rating": 4.6,
+        "shipping_days": 3,
+        "condition": "refurbished",
+        "features": [
+          "dual screen",
+          "spill resistant",
+          "warehouse return"
+        ]
+      },
+      {
+        "title": "Nimbus dual screen red blender",
+        "brand": "Nimbus",
+        "color": "red",
+        "price": 75,
+        "rating": 4.9,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "spill resistant",
+          "bundle discount"
+        ]
+      },
+      {
+        "title": "Orbit dual screen red desk lamp budget",
+        "brand": "Orbit",
+        "color": "red",
+        "price": 66,
+        "rating": 4.0,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "budget shell"
+        ]
+      }
+    ]
+  },
+  {
+    "task_id": "ws_hard_0375",
+    "goal": "Buy a webcam for a demanding customer. It must be white, stay within $79, have rating >= 4.5, arrive within 4 days, and must not be refurbished. Search, inspect the candidate details, add the correct item to cart, and only then finish the order.",
+    "query": "webcam",
+    "target_item": "Vertex dual screen white webcam",
+    "search_queries": [
+      "webcam",
+      "white webcam",
+      "Vertex white webcam",
+      "dual screen white webcam"
+    ],
+    "constraints": {
+      "required_color": "white",
+      "required_brand": "Vertex",
+      "max_price": 79,
+      "min_rating": 4.5,
+      "max_shipping_days": 4,
+      "forbidden_condition": "refurbished"
+    },
+    "catalog": [
+      {
+        "title": "Vertex dual screen white webcam pro",
+        "brand": "Vertex",
+        "color": "white",
+        "price": 102,
+        "rating": 4.9,
+        "shipping_days": 4,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "easy clean",
+          "premium shell"
+        ]
+      },
+      {
+        "title": "Vertex dual screen black webcam",
+        "brand": "Vertex",
+        "color": "black",
+        "price": 73,
+        "rating": 4.7,
+        "shipping_days": 7,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "mesh back",
+          "bundle kit"
+        ]
+      },
+      {
+        "title": "Vertex dual screen white webcam",
+        "brand": "Vertex",
+        "color": "white",
+        "price": 75,
+        "rating": 4.8,
+        "shipping_days": 3,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "easy clean",
+          "mesh back"
+        ]
+      },
+      {
+        "title": "Foundry dual screen white webcam refurbished",
+        "brand": "Foundry",
+        "color": "white",
+        "price": 69,
+        "rating": 4.7,
+        "shipping_days": 4,
+        "condition": "refurbished",
+        "features": [
+          "dual screen",
+          "easy clean",
+          "warehouse return"
+        ]
+      },
+      {
+        "title": "Foundry dual screen white air fryer",
+        "brand": "Foundry",
+        "color": "white",
+        "price": 76,
+        "rating": 5.0,
+        "shipping_days": 3,
+        "condition": "new",
+        "features": [
+          "easy clean",
+          "bundle discount"
+        ]
+      },
+      {
+        "title": "Vertex dual screen white webcam budget",
+        "brand": "Vertex",
+        "color": "white",
+        "price": 67,
+        "rating": 4.0,
+        "shipping_days": 3,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "budget shell"
+        ]
+      }
+    ]
+  },
+  {
+    "task_id": "ws_hard_0376",
+    "goal": "Buy a usb microphone for a demanding customer. It must be blue, stay within $80, have rating >= 4.1, arrive within 2 days, and must not be refurbished. Search, inspect the candidate details, add the correct item to cart, and only then finish the order.",
+    "query": "usb microphone",
+    "target_item": "Nimbus dual screen blue usb microphone",
+    "search_queries": [
+      "usb microphone",
+      "blue usb microphone",
+      "Nimbus blue usb microphone",
+      "dual screen blue usb microphone"
+    ],
+    "constraints": {
+      "required_color": "blue",
+      "required_brand": "Nimbus",
+      "max_price": 80,
+      "min_rating": 4.1,
+      "max_shipping_days": 2,
+      "forbidden_condition": "refurbished"
+    },
+    "catalog": [
+      {
+        "title": "Nimbus dual screen blue usb microphone pro",
+        "brand": "Nimbus",
+        "color": "blue",
+        "price": 104,
+        "rating": 4.5,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "dual mode",
+          "premium shell"
+        ]
+      },
+      {
+        "title": "Nimbus dual screen white usb microphone",
+        "brand": "Nimbus",
+        "color": "white",
+        "price": 74,
+        "rating": 4.3,
+        "shipping_days": 5,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "quick release",
+          "bundle kit"
+        ]
+      },
+      {
+        "title": "Nimbus dual screen blue usb microphone",
+        "brand": "Nimbus",
+        "color": "blue",
+        "price": 76,
+        "rating": 4.4,
+        "shipping_days": 1,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "dual mode",
+          "quick release"
+        ]
+      },
+      {
+        "title": "Apex dual screen blue usb microphone refurbished",
+        "brand": "Apex",
+        "color": "blue",
+        "price": 70,
+        "rating": 4.3,
+        "shipping_days": 2,
+        "condition": "refurbished",
+        "features": [
+          "dual screen",
+          "dual mode",
+          "warehouse return"
+        ]
+      },
+      {
+        "title": "Apex dual screen blue rice cooker",
+        "brand": "Apex",
+        "color": "blue",
+        "price": 77,
+        "rating": 4.6,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "dual mode",
+          "bundle discount"
+        ]
+      },
+      {
+        "title": "Nimbus dual screen blue usb microphone budget",
+        "brand": "Nimbus",
+        "color": "blue",
+        "price": 68,
+        "rating": 3.8,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "budget shell"
+        ]
+      }
+    ]
+  },
+  {
+    "task_id": "ws_hard_0377",
+    "goal": "Buy a hiking backpack for a demanding customer. It must be red, stay within $81, have rating >= 4.2, arrive within 3 days, and must not be refurbished. Search, inspect the candidate details, add the correct item to cart, and only then finish the order.",
+    "query": "hiking backpack",
+    "target_item": "Foundry dual screen red hiking backpack",
+    "search_queries": [
+      "hiking backpack",
+      "red hiking backpack",
+      "Foundry red hiking backpack",
+      "dual screen red hiking backpack"
+    ],
+    "constraints": {
+      "required_color": "red",
+      "required_brand": "Foundry",
+      "max_price": 81,
+      "min_rating": 4.2,
+      "max_shipping_days": 3,
+      "forbidden_condition": "refurbished"
+    },
+    "catalog": [
+      {
+        "title": "Foundry dual screen red hiking backpack pro",
+        "brand": "Foundry",
+        "color": "red",
+        "price": 106,
+        "rating": 4.6,
+        "shipping_days": 3,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "long battery",
+          "premium shell"
+        ]
+      },
+      {
+        "title": "Foundry dual screen silver hiking backpack",
+        "brand": "Foundry",
+        "color": "silver",
+        "price": 75,
+        "rating": 4.4,
+        "shipping_days": 6,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "portable handle",
+          "bundle kit"
+        ]
+      },
+      {
+        "title": "Foundry dual screen red hiking backpack",
+        "brand": "Foundry",
+        "color": "red",
+        "price": 77,
+        "rating": 4.5,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "long battery",
+          "portable handle"
+        ]
+      },
+      {
+        "title": "Northstar dual screen red hiking backpack refurbished",
+        "brand": "Northstar",
+        "color": "red",
+        "price": 71,
+        "rating": 4.4,
+        "shipping_days": 3,
+        "condition": "refurbished",
+        "features": [
+          "dual screen",
+          "long battery",
+          "warehouse return"
+        ]
+      },
+      {
+        "title": "Northstar dual screen red power bank",
+        "brand": "Northstar",
+        "color": "red",
+        "price": 78,
+        "rating": 4.7,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "long battery",
+          "bundle discount"
+        ]
+      },
+      {
+        "title": "Foundry dual screen red hiking backpack budget",
+        "brand": "Foundry",
+        "color": "red",
+        "price": 69,
+        "rating": 3.8,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "budget shell"
+        ]
+      }
+    ]
+  },
+  {
+    "task_id": "ws_hard_0378",
+    "goal": "Buy a daily planner for a demanding customer. It must be white, stay within $82, have rating >= 4.3, arrive within 4 days, and must not be refurbished. Search, inspect the candidate details, add the correct item to cart, and only then finish the order.",
+    "query": "daily planner",
+    "target_item": "Apex dual screen white daily planner",
+    "search_queries": [
+      "daily planner",
+      "white daily planner",
+      "Apex white daily planner",
+      "dual screen white daily planner"
+    ],
+    "constraints": {
+      "required_color": "white",
+      "required_brand": "Apex",
+      "max_price": 82,
+      "min_rating": 4.3,
+      "max_shipping_days": 4,
+      "forbidden_condition": "refurbished"
+    },
+    "catalog": [
+      {
+        "title": "Apex dual screen white daily planner pro",
+        "brand": "Apex",
+        "color": "white",
+        "price": 108,
+        "rating": 4.7,
+        "shipping_days": 4,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "carbon filter",
+          "premium shell"
+        ]
+      },
+      {
+        "title": "Apex dual screen blue daily planner",
+        "brand": "Apex",
+        "color": "blue",
+        "price": 76,
+        "rating": 4.5,
+        "shipping_days": 7,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "usb-c",
+          "bundle kit"
+        ]
+      },
+      {
+        "title": "Apex dual screen white daily planner",
+        "brand": "Apex",
+        "color": "white",
+        "price": 78,
+        "rating": 4.6,
+        "shipping_days": 3,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "carbon filter",
+          "usb-c"
+        ]
+      },
+      {
+        "title": "Summit dual screen white daily planner refurbished",
+        "brand": "Summit",
+        "color": "white",
+        "price": 72,
+        "rating": 4.5,
+        "shipping_days": 4,
+        "condition": "refurbished",
+        "features": [
+          "dual screen",
+          "carbon filter",
+          "warehouse return"
+        ]
+      },
+      {
+        "title": "Summit dual screen white phone stand",
+        "brand": "Summit",
+        "color": "white",
+        "price": 79,
+        "rating": 4.8,
+        "shipping_days": 3,
+        "condition": "new",
+        "features": [
+          "carbon filter",
+          "bundle discount"
+        ]
+      },
+      {
+        "title": "Apex dual screen white daily planner budget",
+        "brand": "Apex",
+        "color": "white",
+        "price": 70,
+        "rating": 3.8,
+        "shipping_days": 3,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "budget shell"
+        ]
+      }
+    ]
+  },
+  {
+    "task_id": "ws_hard_0379",
+    "goal": "Buy a blender for a demanding customer. It must be blue, stay within $83, have rating >= 4.4, arrive within 2 days, and must not be refurbished. Search, inspect the candidate details, add the correct item to cart, and only then finish the order.",
+    "query": "blender",
+    "target_item": "Northstar dual screen blue blender",
+    "search_queries": [
+      "blender",
+      "blue blender",
+      "Northstar blue blender",
+      "dual screen blue blender"
+    ],
+    "constraints": {
+      "required_color": "blue",
+      "required_brand": "Northstar",
+      "max_price": 83,
+      "min_rating": 4.4,
+      "max_shipping_days": 2,
+      "forbidden_condition": "refurbished"
+    },
+    "catalog": [
+      {
+        "title": "Northstar dual screen blue blender pro",
+        "brand": "Northstar",
+        "color": "blue",
+        "price": 110,
+        "rating": 4.8,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "mesh back",
+          "premium shell"
+        ]
+      },
+      {
+        "title": "Northstar dual screen green blender",
+        "brand": "Northstar",
+        "color": "green",
+        "price": 77,
+        "rating": 4.6,
+        "shipping_days": 5,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "silent click",
+          "bundle kit"
+        ]
+      },
+      {
+        "title": "Northstar dual screen blue blender",
+        "brand": "Northstar",
+        "color": "blue",
+        "price": 79,
+        "rating": 4.7,
+        "shipping_days": 1,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "mesh back",
+          "silent click"
+        ]
+      },
+      {
+        "title": "Bluebird dual screen blue blender refurbished",
+        "brand": "Bluebird",
+        "color": "blue",
+        "price": 73,
+        "rating": 4.6,
+        "shipping_days": 2,
+        "condition": "refurbished",
+        "features": [
+          "dual screen",
+          "mesh back",
+          "warehouse return"
+        ]
+      },
+      {
+        "title": "Bluebird dual screen blue mesh router",
+        "brand": "Bluebird",
+        "color": "blue",
+        "price": 80,
+        "rating": 4.9,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "mesh back",
+          "bundle discount"
+        ]
+      },
+      {
+        "title": "Northstar dual screen blue blender budget",
+        "brand": "Northstar",
+        "color": "blue",
+        "price": 71,
+        "rating": 4.1,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "budget shell"
+        ]
+      }
+    ]
+  },
+  {
+    "task_id": "ws_hard_0380",
+    "goal": "Buy a air fryer for a demanding customer. It must be red, stay within $84, have rating >= 4.5, arrive within 3 days, and must not be refurbished. Search, inspect the candidate details, add the correct item to cart, and only then finish the order.",
+    "query": "air fryer",
+    "target_item": "Summit dual screen red air fryer",
+    "search_queries": [
+      "air fryer",
+      "red air fryer",
+      "Summit red air fryer",
+      "dual screen red air fryer"
+    ],
+    "constraints": {
+      "required_color": "red",
+      "required_brand": "Summit",
+      "max_price": 84,
+      "min_rating": 4.5,
+      "max_shipping_days": 3,
+      "forbidden_condition": "refurbished"
+    },
+    "catalog": [
+      {
+        "title": "Summit dual screen red air fryer pro",
+        "brand": "Summit",
+        "color": "red",
+        "price": 112,
+        "rating": 4.9,
+        "shipping_days": 3,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "quick release",
+          "premium shell"
+        ]
+      },
+      {
+        "title": "Summit dual screen red air fryer",
+        "brand": "Summit",
+        "color": "red",
+        "price": 78,
+        "rating": 4.7,
+        "shipping_days": 6,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "travel case",
+          "bundle kit"
+        ]
+      },
+      {
+        "title": "Summit dual screen red air fryer",
+        "brand": "Summit",
+        "color": "red",
+        "price": 80,
+        "rating": 4.8,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "quick release",
+          "travel case"
+        ]
+      },
+      {
+        "title": "Orbit dual screen red air fryer refurbished",
+        "brand": "Orbit",
+        "color": "red",
+        "price": 74,
+        "rating": 4.7,
+        "shipping_days": 3,
+        "condition": "refurbished",
+        "features": [
+          "dual screen",
+          "quick release",
+          "warehouse return"
+        ]
+      },
+      {
+        "title": "Orbit dual screen red wireless mouse",
+        "brand": "Orbit",
+        "color": "red",
+        "price": 81,
+        "rating": 5.0,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "quick release",
+          "bundle discount"
+        ]
+      },
+      {
+        "title": "Summit dual screen red air fryer budget",
+        "brand": "Summit",
+        "color": "red",
+        "price": 72,
+        "rating": 4.1,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "budget shell"
+        ]
+      }
+    ]
+  },
+  {
+    "task_id": "ws_hard_0381",
+    "goal": "Buy a rice cooker for a demanding customer. It must be white, stay within $85, have rating >= 4.1, arrive within 4 days, and must not be refurbished. Search, inspect the candidate details, add the correct item to cart, and only then finish the order.",
+    "query": "rice cooker",
+    "target_item": "Bluebird dual screen white rice cooker",
+    "search_queries": [
+      "rice cooker",
+      "white rice cooker",
+      "Bluebird white rice cooker",
+      "dual screen white rice cooker"
+    ],
+    "constraints": {
+      "required_color": "white",
+      "required_brand": "Bluebird",
+      "max_price": 85,
+      "min_rating": 4.1,
+      "max_shipping_days": 4,
+      "forbidden_condition": "refurbished"
+    },
+    "catalog": [
+      {
+        "title": "Bluebird dual screen white rice cooker pro",
+        "brand": "Bluebird",
+        "color": "white",
+        "price": 114,
+        "rating": 4.5,
+        "shipping_days": 4,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "portable handle",
+          "premium shell"
+        ]
+      },
+      {
+        "title": "Bluebird dual screen black rice cooker",
+        "brand": "Bluebird",
+        "color": "black",
+        "price": 79,
+        "rating": 4.3,
+        "shipping_days": 7,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "foldable arm",
+          "bundle kit"
+        ]
+      },
+      {
+        "title": "Bluebird dual screen white rice cooker",
+        "brand": "Bluebird",
+        "color": "white",
+        "price": 81,
+        "rating": 4.4,
+        "shipping_days": 3,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "portable handle",
+          "foldable arm"
+        ]
+      },
+      {
+        "title": "Vertex dual screen white rice cooker refurbished",
+        "brand": "Vertex",
+        "color": "white",
+        "price": 75,
+        "rating": 4.3,
+        "shipping_days": 4,
+        "condition": "refurbished",
+        "features": [
+          "dual screen",
+          "portable handle",
+          "warehouse return"
+        ]
+      },
+      {
+        "title": "Vertex dual screen white mechanical keyboard",
+        "brand": "Vertex",
+        "color": "white",
+        "price": 82,
+        "rating": 4.6,
+        "shipping_days": 3,
+        "condition": "new",
+        "features": [
+          "portable handle",
+          "bundle discount"
+        ]
+      },
+      {
+        "title": "Bluebird dual screen white rice cooker budget",
+        "brand": "Bluebird",
+        "color": "white",
+        "price": 73,
+        "rating": 3.6,
+        "shipping_days": 3,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "budget shell"
+        ]
+      }
+    ]
+  },
+  {
+    "task_id": "ws_hard_0382",
+    "goal": "Buy a power bank for a demanding customer. It must be blue, stay within $86, have rating >= 4.2, arrive within 2 days, and must not be refurbished. Search, inspect the candidate details, add the correct item to cart, and only then finish the order.",
+    "query": "power bank",
+    "target_item": "Orbit dual screen blue power bank",
+    "search_queries": [
+      "power bank",
+      "blue power bank",
+      "Orbit blue power bank",
+      "dual screen blue power bank"
+    ],
+    "constraints": {
+      "required_color": "blue",
+      "required_brand": "Orbit",
+      "max_price": 86,
+      "min_rating": 4.2,
+      "max_shipping_days": 2,
+      "forbidden_condition": "refurbished"
+    },
+    "catalog": [
+      {
+        "title": "Orbit dual screen blue power bank pro",
+        "brand": "Orbit",
+        "color": "blue",
+        "price": 104,
+        "rating": 4.6,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "usb-c",
+          "premium shell"
+        ]
+      },
+      {
+        "title": "Orbit dual screen white power bank",
+        "brand": "Orbit",
+        "color": "white",
+        "price": 80,
+        "rating": 4.4,
+        "shipping_days": 5,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "spill resistant",
+          "bundle kit"
+        ]
+      },
+      {
+        "title": "Orbit dual screen blue power bank",
+        "brand": "Orbit",
+        "color": "blue",
+        "price": 82,
+        "rating": 4.5,
+        "shipping_days": 1,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "usb-c",
+          "spill resistant"
+        ]
+      },
+      {
+        "title": "Nimbus dual screen blue power bank refurbished",
+        "brand": "Nimbus",
+        "color": "blue",
+        "price": 76,
+        "rating": 4.4,
+        "shipping_days": 2,
+        "condition": "refurbished",
+        "features": [
+          "dual screen",
+          "usb-c",
+          "warehouse return"
+        ]
+      },
+      {
+        "title": "Nimbus dual screen blue water bottle",
+        "brand": "Nimbus",
+        "color": "blue",
+        "price": 83,
+        "rating": 4.7,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "usb-c",
+          "bundle discount"
+        ]
+      },
+      {
+        "title": "Orbit dual screen blue power bank budget",
+        "brand": "Orbit",
+        "color": "blue",
+        "price": 74,
+        "rating": 3.9,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "budget shell"
+        ]
+      }
+    ]
+  },
+  {
+    "task_id": "ws_hard_0383",
+    "goal": "Buy a phone stand for a demanding customer. It must be red, stay within $87, have rating >= 4.3, arrive within 3 days, and must not be refurbished. Search, inspect the candidate details, add the correct item to cart, and only then finish the order.",
+    "query": "phone stand",
+    "target_item": "Vertex dual screen red phone stand",
+    "search_queries": [
+      "phone stand",
+      "red phone stand",
+      "Vertex red phone stand",
+      "dual screen red phone stand"
+    ],
+    "constraints": {
+      "required_color": "red",
+      "required_brand": "Vertex",
+      "max_price": 87,
+      "min_rating": 4.3,
+      "max_shipping_days": 3,
+      "forbidden_condition": "refurbished"
+    },
+    "catalog": [
+      {
+        "title": "Vertex dual screen red phone stand pro",
+        "brand": "Vertex",
+        "color": "red",
+        "price": 106,
+        "rating": 4.7,
+        "shipping_days": 3,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "silent click",
+          "premium shell"
+        ]
+      },
+      {
+        "title": "Vertex dual screen silver phone stand",
+        "brand": "Vertex",
+        "color": "silver",
+        "price": 81,
+        "rating": 4.5,
+        "shipping_days": 6,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "easy clean",
+          "bundle kit"
+        ]
+      },
+      {
+        "title": "Vertex dual screen red phone stand",
+        "brand": "Vertex",
+        "color": "red",
+        "price": 83,
+        "rating": 4.6,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "silent click",
+          "easy clean"
+        ]
+      },
+      {
+        "title": "Foundry dual screen red phone stand refurbished",
+        "brand": "Foundry",
+        "color": "red",
+        "price": 77,
+        "rating": 4.5,
+        "shipping_days": 3,
+        "condition": "refurbished",
+        "features": [
+          "dual screen",
+          "silent click",
+          "warehouse return"
+        ]
+      },
+      {
+        "title": "Foundry dual screen red running shoes",
+        "brand": "Foundry",
+        "color": "red",
+        "price": 84,
+        "rating": 4.8,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "silent click",
+          "bundle discount"
+        ]
+      },
+      {
+        "title": "Vertex dual screen red phone stand budget",
+        "brand": "Vertex",
+        "color": "red",
+        "price": 75,
+        "rating": 3.9,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "budget shell"
+        ]
+      }
+    ]
+  },
+  {
+    "task_id": "ws_hard_0384",
+    "goal": "Buy a mesh router for a demanding customer. It must be white, stay within $88, have rating >= 4.4, arrive within 4 days, and must not be refurbished. Search, inspect the candidate details, add the correct item to cart, and only then finish the order.",
+    "query": "mesh router",
+    "target_item": "Nimbus dual screen white mesh router",
+    "search_queries": [
+      "mesh router",
+      "white mesh router",
+      "Nimbus white mesh router",
+      "dual screen white mesh router"
+    ],
+    "constraints": {
+      "required_color": "white",
+      "required_brand": "Nimbus",
+      "max_price": 88,
+      "min_rating": 4.4,
+      "max_shipping_days": 4,
+      "forbidden_condition": "refurbished"
+    },
+    "catalog": [
+      {
+        "title": "Nimbus dual screen white mesh router pro",
+        "brand": "Nimbus",
+        "color": "white",
+        "price": 108,
+        "rating": 4.8,
+        "shipping_days": 4,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "travel case",
+          "premium shell"
+        ]
+      },
+      {
+        "title": "Nimbus dual screen blue mesh router",
+        "brand": "Nimbus",
+        "color": "blue",
+        "price": 82,
+        "rating": 4.6,
+        "shipping_days": 7,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "dual mode",
+          "bundle kit"
+        ]
+      },
+      {
+        "title": "Nimbus dual screen white mesh router",
+        "brand": "Nimbus",
+        "color": "white",
+        "price": 84,
+        "rating": 4.7,
+        "shipping_days": 3,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "travel case",
+          "dual mode"
+        ]
+      },
+      {
+        "title": "Apex dual screen white mesh router refurbished",
+        "brand": "Apex",
+        "color": "white",
+        "price": 78,
+        "rating": 4.6,
+        "shipping_days": 4,
+        "condition": "refurbished",
+        "features": [
+          "dual screen",
+          "travel case",
+          "warehouse return"
+        ]
+      },
+      {
+        "title": "Apex dual screen white coffee grinder",
+        "brand": "Apex",
+        "color": "white",
+        "price": 85,
+        "rating": 4.9,
+        "shipping_days": 3,
+        "condition": "new",
+        "features": [
+          "travel case",
+          "bundle discount"
+        ]
+      },
+      {
+        "title": "Nimbus dual screen white mesh router budget",
+        "brand": "Nimbus",
+        "color": "white",
+        "price": 76,
+        "rating": 3.9,
+        "shipping_days": 3,
+        "condition": "new",
+        "features": [
+          "dual screen",
+          "budget shell"
+        ]
+      }
+    ]
+  },
+  {
+    "task_id": "ws_hard_0385",
+    "goal": "Buy a wireless mouse for a demanding customer. It must be green, stay within $68, have rating >= 4.2, arrive within 3 days, and must not be refurbished. Search, inspect the candidate details, add the correct item to cart, and only then finish the order.",
+    "query": "wireless mouse",
+    "target_item": "Apex minimalist green wireless mouse",
+    "search_queries": [
+      "wireless mouse",
+      "green wireless mouse",
+      "Apex green wireless mouse",
+      "minimalist green wireless mouse"
+    ],
+    "constraints": {
+      "required_color": "green",
+      "required_brand": "Apex",
+      "max_price": 68,
+      "min_rating": 4.2,
+      "max_shipping_days": 3,
+      "forbidden_condition": "refurbished"
+    },
+    "catalog": [
+      {
+        "title": "Apex minimalist green wireless mouse pro",
+        "brand": "Apex",
+        "color": "green",
+        "price": 90,
+        "rating": 4.6,
+        "shipping_days": 3,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "spill resistant",
+          "premium shell"
+        ]
+      },
+      {
+        "title": "Apex minimalist red wireless mouse",
+        "brand": "Apex",
+        "color": "red",
+        "price": 62,
+        "rating": 4.4,
+        "shipping_days": 6,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "carbon filter",
+          "bundle kit"
+        ]
+      },
+      {
+        "title": "Apex minimalist green wireless mouse",
+        "brand": "Apex",
+        "color": "green",
+        "price": 64,
+        "rating": 4.5,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "spill resistant",
+          "carbon filter"
+        ]
+      },
+      {
+        "title": "Summit minimalist green wireless mouse refurbished",
+        "brand": "Summit",
+        "color": "green",
+        "price": 58,
+        "rating": 4.4,
+        "shipping_days": 3,
+        "condition": "refurbished",
+        "features": [
+          "minimalist",
+          "spill resistant",
+          "warehouse return"
+        ]
+      },
+      {
+        "title": "Summit minimalist green monitor arm",
+        "brand": "Summit",
+        "color": "green",
+        "price": 65,
+        "rating": 4.7,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "spill resistant",
+          "bundle discount"
+        ]
+      },
+      {
+        "title": "Apex minimalist green wireless mouse budget",
+        "brand": "Apex",
+        "color": "green",
+        "price": 56,
+        "rating": 3.8,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "budget shell"
+        ]
+      }
+    ]
+  },
+  {
+    "task_id": "ws_hard_0386",
+    "goal": "Buy a mechanical keyboard for a demanding customer. It must be black, stay within $69, have rating >= 4.3, arrive within 4 days, and must not be refurbished. Search, inspect the candidate details, add the correct item to cart, and only then finish the order.",
+    "query": "mechanical keyboard",
+    "target_item": "Northstar minimalist black mechanical keyboard",
+    "search_queries": [
+      "mechanical keyboard",
+      "black mechanical keyboard",
+      "Northstar black mechanical keyboard",
+      "minimalist black mechanical keyboard"
+    ],
+    "constraints": {
+      "required_color": "black",
+      "required_brand": "Northstar",
+      "max_price": 69,
+      "min_rating": 4.3,
+      "max_shipping_days": 4,
+      "forbidden_condition": "refurbished"
+    },
+    "catalog": [
+      {
+        "title": "Northstar minimalist black mechanical keyboard pro",
+        "brand": "Northstar",
+        "color": "black",
+        "price": 92,
+        "rating": 4.7,
+        "shipping_days": 4,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "easy clean",
+          "premium shell"
+        ]
+      },
+      {
+        "title": "Northstar minimalist black mechanical keyboard",
+        "brand": "Northstar",
+        "color": "black",
+        "price": 63,
+        "rating": 4.5,
+        "shipping_days": 7,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "mesh back",
+          "bundle kit"
+        ]
+      },
+      {
+        "title": "Northstar minimalist black mechanical keyboard",
+        "brand": "Northstar",
+        "color": "black",
+        "price": 65,
+        "rating": 4.6,
+        "shipping_days": 3,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "easy clean",
+          "mesh back"
+        ]
+      },
+      {
+        "title": "Bluebird minimalist black mechanical keyboard refurbished",
+        "brand": "Bluebird",
+        "color": "black",
+        "price": 59,
+        "rating": 4.5,
+        "shipping_days": 4,
+        "condition": "refurbished",
+        "features": [
+          "minimalist",
+          "easy clean",
+          "warehouse return"
+        ]
+      },
+      {
+        "title": "Bluebird minimalist black noise cancelling headphones",
+        "brand": "Bluebird",
+        "color": "black",
+        "price": 66,
+        "rating": 4.8,
+        "shipping_days": 3,
+        "condition": "new",
+        "features": [
+          "easy clean",
+          "bundle discount"
+        ]
+      },
+      {
+        "title": "Northstar minimalist black mechanical keyboard budget",
+        "brand": "Northstar",
+        "color": "black",
+        "price": 57,
+        "rating": 3.8,
+        "shipping_days": 3,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "budget shell"
+        ]
+      }
+    ]
+  },
+  {
+    "task_id": "ws_hard_0387",
+    "goal": "Buy a water bottle for a demanding customer. It must be silver, stay within $70, have rating >= 4.4, arrive within 2 days, and must not be refurbished. Search, inspect the candidate details, add the correct item to cart, and only then finish the order.",
+    "query": "water bottle",
+    "target_item": "Summit minimalist silver water bottle",
+    "search_queries": [
+      "water bottle",
+      "silver water bottle",
+      "Summit silver water bottle",
+      "minimalist silver water bottle"
+    ],
+    "constraints": {
+      "required_color": "silver",
+      "required_brand": "Summit",
+      "max_price": 70,
+      "min_rating": 4.4,
+      "max_shipping_days": 2,
+      "forbidden_condition": "refurbished"
+    },
+    "catalog": [
+      {
+        "title": "Summit minimalist silver water bottle pro",
+        "brand": "Summit",
+        "color": "silver",
+        "price": 94,
+        "rating": 4.8,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "dual mode",
+          "premium shell"
+        ]
+      },
+      {
+        "title": "Summit minimalist white water bottle",
+        "brand": "Summit",
+        "color": "white",
+        "price": 64,
+        "rating": 4.6,
+        "shipping_days": 5,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "quick release",
+          "bundle kit"
+        ]
+      },
+      {
+        "title": "Summit minimalist silver water bottle",
+        "brand": "Summit",
+        "color": "silver",
+        "price": 66,
+        "rating": 4.7,
+        "shipping_days": 1,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "dual mode",
+          "quick release"
+        ]
+      },
+      {
+        "title": "Orbit minimalist silver water bottle refurbished",
+        "brand": "Orbit",
+        "color": "silver",
+        "price": 60,
+        "rating": 4.6,
+        "shipping_days": 2,
+        "condition": "refurbished",
+        "features": [
+          "minimalist",
+          "dual mode",
+          "warehouse return"
+        ]
+      },
+      {
+        "title": "Orbit minimalist silver air purifier",
+        "brand": "Orbit",
+        "color": "silver",
+        "price": 67,
+        "rating": 4.9,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "dual mode",
+          "bundle discount"
+        ]
+      },
+      {
+        "title": "Summit minimalist silver water bottle budget",
+        "brand": "Summit",
+        "color": "silver",
+        "price": 58,
+        "rating": 4.1,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "budget shell"
+        ]
+      }
+    ]
+  },
+  {
+    "task_id": "ws_hard_0388",
+    "goal": "Buy a running shoes for a demanding customer. It must be green, stay within $71, have rating >= 4.5, arrive within 3 days, and must not be refurbished. Search, inspect the candidate details, add the correct item to cart, and only then finish the order.",
+    "query": "running shoes",
+    "target_item": "Bluebird minimalist green running shoes",
+    "search_queries": [
+      "running shoes",
+      "green running shoes",
+      "Bluebird green running shoes",
+      "minimalist green running shoes"
+    ],
+    "constraints": {
+      "required_color": "green",
+      "required_brand": "Bluebird",
+      "max_price": 71,
+      "min_rating": 4.5,
+      "max_shipping_days": 3,
+      "forbidden_condition": "refurbished"
+    },
+    "catalog": [
+      {
+        "title": "Bluebird minimalist green running shoes pro",
+        "brand": "Bluebird",
+        "color": "green",
+        "price": 96,
+        "rating": 4.9,
+        "shipping_days": 3,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "long battery",
+          "premium shell"
+        ]
+      },
+      {
+        "title": "Bluebird minimalist silver running shoes",
+        "brand": "Bluebird",
+        "color": "silver",
+        "price": 65,
+        "rating": 4.7,
+        "shipping_days": 6,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "portable handle",
+          "bundle kit"
+        ]
+      },
+      {
+        "title": "Bluebird minimalist green running shoes",
+        "brand": "Bluebird",
+        "color": "green",
+        "price": 67,
+        "rating": 4.8,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "long battery",
+          "portable handle"
+        ]
+      },
+      {
+        "title": "Vertex minimalist green running shoes refurbished",
+        "brand": "Vertex",
+        "color": "green",
+        "price": 61,
+        "rating": 4.7,
+        "shipping_days": 3,
+        "condition": "refurbished",
+        "features": [
+          "minimalist",
+          "long battery",
+          "warehouse return"
+        ]
+      },
+      {
+        "title": "Vertex minimalist green office chair",
+        "brand": "Vertex",
+        "color": "green",
+        "price": 68,
+        "rating": 5.0,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "long battery",
+          "bundle discount"
+        ]
+      },
+      {
+        "title": "Bluebird minimalist green running shoes budget",
+        "brand": "Bluebird",
+        "color": "green",
+        "price": 59,
+        "rating": 4.1,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "budget shell"
+        ]
+      }
+    ]
+  },
+  {
+    "task_id": "ws_hard_0389",
+    "goal": "Buy a coffee grinder for a demanding customer. It must be black, stay within $72, have rating >= 4.1, arrive within 4 days, and must not be refurbished. Search, inspect the candidate details, add the correct item to cart, and only then finish the order.",
+    "query": "coffee grinder",
+    "target_item": "Orbit minimalist black coffee grinder",
+    "search_queries": [
+      "coffee grinder",
+      "black coffee grinder",
+      "Orbit black coffee grinder",
+      "minimalist black coffee grinder"
+    ],
+    "constraints": {
+      "required_color": "black",
+      "required_brand": "Orbit",
+      "max_price": 72,
+      "min_rating": 4.1,
+      "max_shipping_days": 4,
+      "forbidden_condition": "refurbished"
+    },
+    "catalog": [
+      {
+        "title": "Orbit minimalist black coffee grinder pro",
+        "brand": "Orbit",
+        "color": "black",
+        "price": 98,
+        "rating": 4.5,
+        "shipping_days": 4,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "carbon filter",
+          "premium shell"
+        ]
+      },
+      {
+        "title": "Orbit minimalist blue coffee grinder",
+        "brand": "Orbit",
+        "color": "blue",
+        "price": 66,
+        "rating": 4.3,
+        "shipping_days": 7,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "usb-c",
+          "bundle kit"
+        ]
+      },
+      {
+        "title": "Orbit minimalist black coffee grinder",
+        "brand": "Orbit",
+        "color": "black",
+        "price": 68,
+        "rating": 4.4,
+        "shipping_days": 3,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "carbon filter",
+          "usb-c"
+        ]
+      },
+      {
+        "title": "Nimbus minimalist black coffee grinder refurbished",
+        "brand": "Nimbus",
+        "color": "black",
+        "price": 62,
+        "rating": 4.3,
+        "shipping_days": 4,
+        "condition": "refurbished",
+        "features": [
+          "minimalist",
+          "carbon filter",
+          "warehouse return"
+        ]
+      },
+      {
+        "title": "Nimbus minimalist black tablet stand",
+        "brand": "Nimbus",
+        "color": "black",
+        "price": 69,
+        "rating": 4.6,
+        "shipping_days": 3,
+        "condition": "new",
+        "features": [
+          "carbon filter",
+          "bundle discount"
+        ]
+      },
+      {
+        "title": "Orbit minimalist black coffee grinder budget",
+        "brand": "Orbit",
+        "color": "black",
+        "price": 60,
+        "rating": 3.6,
+        "shipping_days": 3,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "budget shell"
+        ]
+      }
+    ]
+  },
+  {
+    "task_id": "ws_hard_0390",
+    "goal": "Buy a monitor arm for a demanding customer. It must be silver, stay within $73, have rating >= 4.2, arrive within 2 days, and must not be refurbished. Search, inspect the candidate details, add the correct item to cart, and only then finish the order.",
+    "query": "monitor arm",
+    "target_item": "Vertex minimalist silver monitor arm",
+    "search_queries": [
+      "monitor arm",
+      "silver monitor arm",
+      "Vertex silver monitor arm",
+      "minimalist silver monitor arm"
+    ],
+    "constraints": {
+      "required_color": "silver",
+      "required_brand": "Vertex",
+      "max_price": 73,
+      "min_rating": 4.2,
+      "max_shipping_days": 2,
+      "forbidden_condition": "refurbished"
+    },
+    "catalog": [
+      {
+        "title": "Vertex minimalist silver monitor arm pro",
+        "brand": "Vertex",
+        "color": "silver",
+        "price": 100,
+        "rating": 4.6,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "mesh back",
+          "premium shell"
+        ]
+      },
+      {
+        "title": "Vertex minimalist green monitor arm",
+        "brand": "Vertex",
+        "color": "green",
+        "price": 67,
+        "rating": 4.4,
+        "shipping_days": 5,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "silent click",
+          "bundle kit"
+        ]
+      },
+      {
+        "title": "Vertex minimalist silver monitor arm",
+        "brand": "Vertex",
+        "color": "silver",
+        "price": 69,
+        "rating": 4.5,
+        "shipping_days": 1,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "mesh back",
+          "silent click"
+        ]
+      },
+      {
+        "title": "Foundry minimalist silver monitor arm refurbished",
+        "brand": "Foundry",
+        "color": "silver",
+        "price": 63,
+        "rating": 4.4,
+        "shipping_days": 2,
+        "condition": "refurbished",
+        "features": [
+          "minimalist",
+          "mesh back",
+          "warehouse return"
+        ]
+      },
+      {
+        "title": "Foundry minimalist silver travel adapter",
+        "brand": "Foundry",
+        "color": "silver",
+        "price": 70,
+        "rating": 4.7,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "mesh back",
+          "bundle discount"
+        ]
+      },
+      {
+        "title": "Vertex minimalist silver monitor arm budget",
+        "brand": "Vertex",
+        "color": "silver",
+        "price": 61,
+        "rating": 3.9,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "budget shell"
+        ]
+      }
+    ]
+  },
+  {
+    "task_id": "ws_hard_0391",
+    "goal": "Buy a noise cancelling headphones for a demanding customer. It must be green, stay within $74, have rating >= 4.3, arrive within 3 days, and must not be refurbished. Search, inspect the candidate details, add the correct item to cart, and only then finish the order.",
+    "query": "noise cancelling headphones",
+    "target_item": "Nimbus minimalist green noise cancelling headphones",
+    "search_queries": [
+      "noise cancelling headphones",
+      "green noise cancelling headphones",
+      "Nimbus green noise cancelling headphones",
+      "minimalist green noise cancelling headphones"
+    ],
+    "constraints": {
+      "required_color": "green",
+      "required_brand": "Nimbus",
+      "max_price": 74,
+      "min_rating": 4.3,
+      "max_shipping_days": 3,
+      "forbidden_condition": "refurbished"
+    },
+    "catalog": [
+      {
+        "title": "Nimbus minimalist green noise cancelling headphones pro",
+        "brand": "Nimbus",
+        "color": "green",
+        "price": 102,
+        "rating": 4.7,
+        "shipping_days": 3,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "quick release",
+          "premium shell"
+        ]
+      },
+      {
+        "title": "Nimbus minimalist red noise cancelling headphones",
+        "brand": "Nimbus",
+        "color": "red",
+        "price": 68,
+        "rating": 4.5,
+        "shipping_days": 6,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "travel case",
+          "bundle kit"
+        ]
+      },
+      {
+        "title": "Nimbus minimalist green noise cancelling headphones",
+        "brand": "Nimbus",
+        "color": "green",
+        "price": 70,
+        "rating": 4.6,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "quick release",
+          "travel case"
+        ]
+      },
+      {
+        "title": "Apex minimalist green noise cancelling headphones refurbished",
+        "brand": "Apex",
+        "color": "green",
+        "price": 64,
+        "rating": 4.5,
+        "shipping_days": 3,
+        "condition": "refurbished",
+        "features": [
+          "minimalist",
+          "quick release",
+          "warehouse return"
+        ]
+      },
+      {
+        "title": "Apex minimalist green yoga mat",
+        "brand": "Apex",
+        "color": "green",
+        "price": 71,
+        "rating": 4.8,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "quick release",
+          "bundle discount"
+        ]
+      },
+      {
+        "title": "Nimbus minimalist green noise cancelling headphones budget",
+        "brand": "Nimbus",
+        "color": "green",
+        "price": 62,
+        "rating": 3.9,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "budget shell"
+        ]
+      }
+    ]
+  },
+  {
+    "task_id": "ws_hard_0392",
+    "goal": "Buy a air purifier for a demanding customer. It must be black, stay within $75, have rating >= 4.4, arrive within 4 days, and must not be refurbished. Search, inspect the candidate details, add the correct item to cart, and only then finish the order.",
+    "query": "air purifier",
+    "target_item": "Foundry minimalist black air purifier",
+    "search_queries": [
+      "air purifier",
+      "black air purifier",
+      "Foundry black air purifier",
+      "minimalist black air purifier"
+    ],
+    "constraints": {
+      "required_color": "black",
+      "required_brand": "Foundry",
+      "max_price": 75,
+      "min_rating": 4.4,
+      "max_shipping_days": 4,
+      "forbidden_condition": "refurbished"
+    },
+    "catalog": [
+      {
+        "title": "Foundry minimalist black air purifier pro",
+        "brand": "Foundry",
+        "color": "black",
+        "price": 104,
+        "rating": 4.8,
+        "shipping_days": 4,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "portable handle",
+          "premium shell"
+        ]
+      },
+      {
+        "title": "Foundry minimalist black air purifier",
+        "brand": "Foundry",
+        "color": "black",
+        "price": 69,
+        "rating": 4.6,
+        "shipping_days": 7,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "foldable arm",
+          "bundle kit"
+        ]
+      },
+      {
+        "title": "Foundry minimalist black air purifier",
+        "brand": "Foundry",
+        "color": "black",
+        "price": 71,
+        "rating": 4.7,
+        "shipping_days": 3,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "portable handle",
+          "foldable arm"
+        ]
+      },
+      {
+        "title": "Northstar minimalist black air purifier refurbished",
+        "brand": "Northstar",
+        "color": "black",
+        "price": 65,
+        "rating": 4.6,
+        "shipping_days": 4,
+        "condition": "refurbished",
+        "features": [
+          "minimalist",
+          "portable handle",
+          "warehouse return"
+        ]
+      },
+      {
+        "title": "Northstar minimalist black laptop sleeve",
+        "brand": "Northstar",
+        "color": "black",
+        "price": 72,
+        "rating": 4.9,
+        "shipping_days": 3,
+        "condition": "new",
+        "features": [
+          "portable handle",
+          "bundle discount"
+        ]
+      },
+      {
+        "title": "Foundry minimalist black air purifier budget",
+        "brand": "Foundry",
+        "color": "black",
+        "price": 63,
+        "rating": 3.9,
+        "shipping_days": 3,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "budget shell"
+        ]
+      }
+    ]
+  },
+  {
+    "task_id": "ws_hard_0393",
+    "goal": "Buy a office chair for a demanding customer. It must be silver, stay within $76, have rating >= 4.5, arrive within 2 days, and must not be refurbished. Search, inspect the candidate details, add the correct item to cart, and only then finish the order.",
+    "query": "office chair",
+    "target_item": "Apex minimalist silver office chair",
+    "search_queries": [
+      "office chair",
+      "silver office chair",
+      "Apex silver office chair",
+      "minimalist silver office chair"
+    ],
+    "constraints": {
+      "required_color": "silver",
+      "required_brand": "Apex",
+      "max_price": 76,
+      "min_rating": 4.5,
+      "max_shipping_days": 2,
+      "forbidden_condition": "refurbished"
+    },
+    "catalog": [
+      {
+        "title": "Apex minimalist silver office chair pro",
+        "brand": "Apex",
+        "color": "silver",
+        "price": 94,
+        "rating": 4.9,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "usb-c",
+          "premium shell"
+        ]
+      },
+      {
+        "title": "Apex minimalist white office chair",
+        "brand": "Apex",
+        "color": "white",
+        "price": 70,
+        "rating": 4.7,
+        "shipping_days": 5,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "spill resistant",
+          "bundle kit"
+        ]
+      },
+      {
+        "title": "Apex minimalist silver office chair",
+        "brand": "Apex",
+        "color": "silver",
+        "price": 72,
+        "rating": 4.8,
+        "shipping_days": 1,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "usb-c",
+          "spill resistant"
+        ]
+      },
+      {
+        "title": "Summit minimalist silver office chair refurbished",
+        "brand": "Summit",
+        "color": "silver",
+        "price": 66,
+        "rating": 4.7,
+        "shipping_days": 2,
+        "condition": "refurbished",
+        "features": [
+          "minimalist",
+          "usb-c",
+          "warehouse return"
+        ]
+      },
+      {
+        "title": "Summit minimalist silver desk lamp",
+        "brand": "Summit",
+        "color": "silver",
+        "price": 73,
+        "rating": 5.0,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "usb-c",
+          "bundle discount"
+        ]
+      },
+      {
+        "title": "Apex minimalist silver office chair budget",
+        "brand": "Apex",
+        "color": "silver",
+        "price": 64,
+        "rating": 4.2,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "budget shell"
+        ]
+      }
+    ]
+  },
+  {
+    "task_id": "ws_hard_0394",
+    "goal": "Buy a tablet stand for a demanding customer. It must be green, stay within $77, have rating >= 4.1, arrive within 3 days, and must not be refurbished. Search, inspect the candidate details, add the correct item to cart, and only then finish the order.",
+    "query": "tablet stand",
+    "target_item": "Northstar minimalist green tablet stand",
+    "search_queries": [
+      "tablet stand",
+      "green tablet stand",
+      "Northstar green tablet stand",
+      "minimalist green tablet stand"
+    ],
+    "constraints": {
+      "required_color": "green",
+      "required_brand": "Northstar",
+      "max_price": 77,
+      "min_rating": 4.1,
+      "max_shipping_days": 3,
+      "forbidden_condition": "refurbished"
+    },
+    "catalog": [
+      {
+        "title": "Northstar minimalist green tablet stand pro",
+        "brand": "Northstar",
+        "color": "green",
+        "price": 96,
+        "rating": 4.5,
+        "shipping_days": 3,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "silent click",
+          "premium shell"
+        ]
+      },
+      {
+        "title": "Northstar minimalist silver tablet stand",
+        "brand": "Northstar",
+        "color": "silver",
+        "price": 71,
+        "rating": 4.3,
+        "shipping_days": 6,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "easy clean",
+          "bundle kit"
+        ]
+      },
+      {
+        "title": "Northstar minimalist green tablet stand",
+        "brand": "Northstar",
+        "color": "green",
+        "price": 73,
+        "rating": 4.4,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "silent click",
+          "easy clean"
+        ]
+      },
+      {
+        "title": "Bluebird minimalist green tablet stand refurbished",
+        "brand": "Bluebird",
+        "color": "green",
+        "price": 67,
+        "rating": 4.3,
+        "shipping_days": 3,
+        "condition": "refurbished",
+        "features": [
+          "minimalist",
+          "silent click",
+          "warehouse return"
+        ]
+      },
+      {
+        "title": "Bluebird minimalist green webcam",
+        "brand": "Bluebird",
+        "color": "green",
+        "price": 74,
+        "rating": 4.6,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "silent click",
+          "bundle discount"
+        ]
+      },
+      {
+        "title": "Northstar minimalist green tablet stand budget",
+        "brand": "Northstar",
+        "color": "green",
+        "price": 65,
+        "rating": 3.7,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "budget shell"
+        ]
+      }
+    ]
+  },
+  {
+    "task_id": "ws_hard_0395",
+    "goal": "Buy a travel adapter for a demanding customer. It must be black, stay within $78, have rating >= 4.2, arrive within 4 days, and must not be refurbished. Search, inspect the candidate details, add the correct item to cart, and only then finish the order.",
+    "query": "travel adapter",
+    "target_item": "Summit minimalist black travel adapter",
+    "search_queries": [
+      "travel adapter",
+      "black travel adapter",
+      "Summit black travel adapter",
+      "minimalist black travel adapter"
+    ],
+    "constraints": {
+      "required_color": "black",
+      "required_brand": "Summit",
+      "max_price": 78,
+      "min_rating": 4.2,
+      "max_shipping_days": 4,
+      "forbidden_condition": "refurbished"
+    },
+    "catalog": [
+      {
+        "title": "Summit minimalist black travel adapter pro",
+        "brand": "Summit",
+        "color": "black",
+        "price": 98,
+        "rating": 4.6,
+        "shipping_days": 4,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "travel case",
+          "premium shell"
+        ]
+      },
+      {
+        "title": "Summit minimalist blue travel adapter",
+        "brand": "Summit",
+        "color": "blue",
+        "price": 72,
+        "rating": 4.4,
+        "shipping_days": 7,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "dual mode",
+          "bundle kit"
+        ]
+      },
+      {
+        "title": "Summit minimalist black travel adapter",
+        "brand": "Summit",
+        "color": "black",
+        "price": 74,
+        "rating": 4.5,
+        "shipping_days": 3,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "travel case",
+          "dual mode"
+        ]
+      },
+      {
+        "title": "Orbit minimalist black travel adapter refurbished",
+        "brand": "Orbit",
+        "color": "black",
+        "price": 68,
+        "rating": 4.4,
+        "shipping_days": 4,
+        "condition": "refurbished",
+        "features": [
+          "minimalist",
+          "travel case",
+          "warehouse return"
+        ]
+      },
+      {
+        "title": "Orbit minimalist black usb microphone",
+        "brand": "Orbit",
+        "color": "black",
+        "price": 75,
+        "rating": 4.7,
+        "shipping_days": 3,
+        "condition": "new",
+        "features": [
+          "travel case",
+          "bundle discount"
+        ]
+      },
+      {
+        "title": "Summit minimalist black travel adapter budget",
+        "brand": "Summit",
+        "color": "black",
+        "price": 66,
+        "rating": 3.7,
+        "shipping_days": 3,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "budget shell"
+        ]
+      }
+    ]
+  },
+  {
+    "task_id": "ws_hard_0396",
+    "goal": "Buy a yoga mat for a demanding customer. It must be silver, stay within $79, have rating >= 4.3, arrive within 2 days, and must not be refurbished. Search, inspect the candidate details, add the correct item to cart, and only then finish the order.",
+    "query": "yoga mat",
+    "target_item": "Bluebird minimalist silver yoga mat",
+    "search_queries": [
+      "yoga mat",
+      "silver yoga mat",
+      "Bluebird silver yoga mat",
+      "minimalist silver yoga mat"
+    ],
+    "constraints": {
+      "required_color": "silver",
+      "required_brand": "Bluebird",
+      "max_price": 79,
+      "min_rating": 4.3,
+      "max_shipping_days": 2,
+      "forbidden_condition": "refurbished"
+    },
+    "catalog": [
+      {
+        "title": "Bluebird minimalist silver yoga mat pro",
+        "brand": "Bluebird",
+        "color": "silver",
+        "price": 100,
+        "rating": 4.7,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "foldable arm",
+          "premium shell"
+        ]
+      },
+      {
+        "title": "Bluebird minimalist green yoga mat",
+        "brand": "Bluebird",
+        "color": "green",
+        "price": 73,
+        "rating": 4.5,
+        "shipping_days": 5,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "long battery",
+          "bundle kit"
+        ]
+      },
+      {
+        "title": "Bluebird minimalist silver yoga mat",
+        "brand": "Bluebird",
+        "color": "silver",
+        "price": 75,
+        "rating": 4.6,
+        "shipping_days": 1,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "foldable arm",
+          "long battery"
+        ]
+      },
+      {
+        "title": "Vertex minimalist silver yoga mat refurbished",
+        "brand": "Vertex",
+        "color": "silver",
+        "price": 69,
+        "rating": 4.5,
+        "shipping_days": 2,
+        "condition": "refurbished",
+        "features": [
+          "minimalist",
+          "foldable arm",
+          "warehouse return"
+        ]
+      },
+      {
+        "title": "Vertex minimalist silver hiking backpack",
+        "brand": "Vertex",
+        "color": "silver",
+        "price": 76,
+        "rating": 4.8,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "foldable arm",
+          "bundle discount"
+        ]
+      },
+      {
+        "title": "Bluebird minimalist silver yoga mat budget",
+        "brand": "Bluebird",
+        "color": "silver",
+        "price": 67,
+        "rating": 4.0,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "budget shell"
+        ]
+      }
+    ]
+  },
+  {
+    "task_id": "ws_hard_0397",
+    "goal": "Buy a laptop sleeve for a demanding customer. It must be green, stay within $80, have rating >= 4.4, arrive within 3 days, and must not be refurbished. Search, inspect the candidate details, add the correct item to cart, and only then finish the order.",
+    "query": "laptop sleeve",
+    "target_item": "Orbit minimalist green laptop sleeve",
+    "search_queries": [
+      "laptop sleeve",
+      "green laptop sleeve",
+      "Orbit green laptop sleeve",
+      "minimalist green laptop sleeve"
+    ],
+    "constraints": {
+      "required_color": "green",
+      "required_brand": "Orbit",
+      "max_price": 80,
+      "min_rating": 4.4,
+      "max_shipping_days": 3,
+      "forbidden_condition": "refurbished"
+    },
+    "catalog": [
+      {
+        "title": "Orbit minimalist green laptop sleeve pro",
+        "brand": "Orbit",
+        "color": "green",
+        "price": 102,
+        "rating": 4.8,
+        "shipping_days": 3,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "spill resistant",
+          "premium shell"
+        ]
+      },
+      {
+        "title": "Orbit minimalist red laptop sleeve",
+        "brand": "Orbit",
+        "color": "red",
+        "price": 74,
+        "rating": 4.6,
+        "shipping_days": 6,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "carbon filter",
+          "bundle kit"
+        ]
+      },
+      {
+        "title": "Orbit minimalist green laptop sleeve",
+        "brand": "Orbit",
+        "color": "green",
+        "price": 76,
+        "rating": 4.7,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "spill resistant",
+          "carbon filter"
+        ]
+      },
+      {
+        "title": "Nimbus minimalist green laptop sleeve refurbished",
+        "brand": "Nimbus",
+        "color": "green",
+        "price": 70,
+        "rating": 4.6,
+        "shipping_days": 3,
+        "condition": "refurbished",
+        "features": [
+          "minimalist",
+          "spill resistant",
+          "warehouse return"
+        ]
+      },
+      {
+        "title": "Nimbus minimalist green daily planner",
+        "brand": "Nimbus",
+        "color": "green",
+        "price": 77,
+        "rating": 4.9,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "spill resistant",
+          "bundle discount"
+        ]
+      },
+      {
+        "title": "Orbit minimalist green laptop sleeve budget",
+        "brand": "Orbit",
+        "color": "green",
+        "price": 68,
+        "rating": 4.0,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "budget shell"
+        ]
+      }
+    ]
+  },
+  {
+    "task_id": "ws_hard_0398",
+    "goal": "Buy a desk lamp for a demanding customer. It must be black, stay within $81, have rating >= 4.5, arrive within 4 days, and must not be refurbished. Search, inspect the candidate details, add the correct item to cart, and only then finish the order.",
+    "query": "desk lamp",
+    "target_item": "Vertex minimalist black desk lamp",
+    "search_queries": [
+      "desk lamp",
+      "black desk lamp",
+      "Vertex black desk lamp",
+      "minimalist black desk lamp"
+    ],
+    "constraints": {
+      "required_color": "black",
+      "required_brand": "Vertex",
+      "max_price": 81,
+      "min_rating": 4.5,
+      "max_shipping_days": 4,
+      "forbidden_condition": "refurbished"
+    },
+    "catalog": [
+      {
+        "title": "Vertex minimalist black desk lamp pro",
+        "brand": "Vertex",
+        "color": "black",
+        "price": 104,
+        "rating": 4.9,
+        "shipping_days": 4,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "easy clean",
+          "premium shell"
+        ]
+      },
+      {
+        "title": "Vertex minimalist black desk lamp",
+        "brand": "Vertex",
+        "color": "black",
+        "price": 75,
+        "rating": 4.7,
+        "shipping_days": 7,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "mesh back",
+          "bundle kit"
+        ]
+      },
+      {
+        "title": "Vertex minimalist black desk lamp",
+        "brand": "Vertex",
+        "color": "black",
+        "price": 77,
+        "rating": 4.8,
+        "shipping_days": 3,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "easy clean",
+          "mesh back"
+        ]
+      },
+      {
+        "title": "Foundry minimalist black desk lamp refurbished",
+        "brand": "Foundry",
+        "color": "black",
+        "price": 71,
+        "rating": 4.7,
+        "shipping_days": 4,
+        "condition": "refurbished",
+        "features": [
+          "minimalist",
+          "easy clean",
+          "warehouse return"
+        ]
+      },
+      {
+        "title": "Foundry minimalist black blender",
+        "brand": "Foundry",
+        "color": "black",
+        "price": 78,
+        "rating": 5.0,
+        "shipping_days": 3,
+        "condition": "new",
+        "features": [
+          "easy clean",
+          "bundle discount"
+        ]
+      },
+      {
+        "title": "Vertex minimalist black desk lamp budget",
+        "brand": "Vertex",
+        "color": "black",
+        "price": 69,
+        "rating": 4.0,
+        "shipping_days": 3,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "budget shell"
+        ]
+      }
+    ]
+  },
+  {
+    "task_id": "ws_hard_0399",
+    "goal": "Buy a webcam for a demanding customer. It must be silver, stay within $82, have rating >= 4.1, arrive within 2 days, and must not be refurbished. Search, inspect the candidate details, add the correct item to cart, and only then finish the order.",
+    "query": "webcam",
+    "target_item": "Nimbus minimalist silver webcam",
+    "search_queries": [
+      "webcam",
+      "silver webcam",
+      "Nimbus silver webcam",
+      "minimalist silver webcam"
+    ],
+    "constraints": {
+      "required_color": "silver",
+      "required_brand": "Nimbus",
+      "max_price": 82,
+      "min_rating": 4.1,
+      "max_shipping_days": 2,
+      "forbidden_condition": "refurbished"
+    },
+    "catalog": [
+      {
+        "title": "Nimbus minimalist silver webcam pro",
+        "brand": "Nimbus",
+        "color": "silver",
+        "price": 106,
+        "rating": 4.5,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "dual mode",
+          "premium shell"
+        ]
+      },
+      {
+        "title": "Nimbus minimalist white webcam",
+        "brand": "Nimbus",
+        "color": "white",
+        "price": 76,
+        "rating": 4.3,
+        "shipping_days": 5,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "quick release",
+          "bundle kit"
+        ]
+      },
+      {
+        "title": "Nimbus minimalist silver webcam",
+        "brand": "Nimbus",
+        "color": "silver",
+        "price": 78,
+        "rating": 4.4,
+        "shipping_days": 1,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "dual mode",
+          "quick release"
+        ]
+      },
+      {
+        "title": "Apex minimalist silver webcam refurbished",
+        "brand": "Apex",
+        "color": "silver",
+        "price": 72,
+        "rating": 4.3,
+        "shipping_days": 2,
+        "condition": "refurbished",
+        "features": [
+          "minimalist",
+          "dual mode",
+          "warehouse return"
+        ]
+      },
+      {
+        "title": "Apex minimalist silver air fryer",
+        "brand": "Apex",
+        "color": "silver",
+        "price": 79,
+        "rating": 4.6,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "dual mode",
+          "bundle discount"
+        ]
+      },
+      {
+        "title": "Nimbus minimalist silver webcam budget",
+        "brand": "Nimbus",
+        "color": "silver",
+        "price": 70,
+        "rating": 3.8,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "budget shell"
+        ]
+      }
+    ]
+  },
+  {
+    "task_id": "ws_hard_0400",
+    "goal": "Buy a usb microphone for a demanding customer. It must be green, stay within $83, have rating >= 4.2, arrive within 3 days, and must not be refurbished. Search, inspect the candidate details, add the correct item to cart, and only then finish the order.",
+    "query": "usb microphone",
+    "target_item": "Foundry minimalist green usb microphone",
+    "search_queries": [
+      "usb microphone",
+      "green usb microphone",
+      "Foundry green usb microphone",
+      "minimalist green usb microphone"
+    ],
+    "constraints": {
+      "required_color": "green",
+      "required_brand": "Foundry",
+      "max_price": 83,
+      "min_rating": 4.2,
+      "max_shipping_days": 3,
+      "forbidden_condition": "refurbished"
+    },
+    "catalog": [
+      {
+        "title": "Foundry minimalist green usb microphone pro",
+        "brand": "Foundry",
+        "color": "green",
+        "price": 108,
+        "rating": 4.6,
+        "shipping_days": 3,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "long battery",
+          "premium shell"
+        ]
+      },
+      {
+        "title": "Foundry minimalist silver usb microphone",
+        "brand": "Foundry",
+        "color": "silver",
+        "price": 77,
+        "rating": 4.4,
+        "shipping_days": 6,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "portable handle",
+          "bundle kit"
+        ]
+      },
+      {
+        "title": "Foundry minimalist green usb microphone",
+        "brand": "Foundry",
+        "color": "green",
+        "price": 79,
+        "rating": 4.5,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "long battery",
+          "portable handle"
+        ]
+      },
+      {
+        "title": "Northstar minimalist green usb microphone refurbished",
+        "brand": "Northstar",
+        "color": "green",
+        "price": 73,
+        "rating": 4.4,
+        "shipping_days": 3,
+        "condition": "refurbished",
+        "features": [
+          "minimalist",
+          "long battery",
+          "warehouse return"
+        ]
+      },
+      {
+        "title": "Northstar minimalist green rice cooker",
+        "brand": "Northstar",
+        "color": "green",
+        "price": 80,
+        "rating": 4.7,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "long battery",
+          "bundle discount"
+        ]
+      },
+      {
+        "title": "Foundry minimalist green usb microphone budget",
+        "brand": "Foundry",
+        "color": "green",
+        "price": 71,
+        "rating": 3.8,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "budget shell"
+        ]
+      }
+    ]
+  },
+  {
+    "task_id": "ws_hard_0401",
+    "goal": "Buy a hiking backpack for a demanding customer. It must be black, stay within $84, have rating >= 4.3, arrive within 4 days, and must not be refurbished. Search, inspect the candidate details, add the correct item to cart, and only then finish the order.",
+    "query": "hiking backpack",
+    "target_item": "Apex minimalist black hiking backpack",
+    "search_queries": [
+      "hiking backpack",
+      "black hiking backpack",
+      "Apex black hiking backpack",
+      "minimalist black hiking backpack"
+    ],
+    "constraints": {
+      "required_color": "black",
+      "required_brand": "Apex",
+      "max_price": 84,
+      "min_rating": 4.3,
+      "max_shipping_days": 4,
+      "forbidden_condition": "refurbished"
+    },
+    "catalog": [
+      {
+        "title": "Apex minimalist black hiking backpack pro",
+        "brand": "Apex",
+        "color": "black",
+        "price": 110,
+        "rating": 4.7,
+        "shipping_days": 4,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "carbon filter",
+          "premium shell"
+        ]
+      },
+      {
+        "title": "Apex minimalist blue hiking backpack",
+        "brand": "Apex",
+        "color": "blue",
+        "price": 78,
+        "rating": 4.5,
+        "shipping_days": 7,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "usb-c",
+          "bundle kit"
+        ]
+      },
+      {
+        "title": "Apex minimalist black hiking backpack",
+        "brand": "Apex",
+        "color": "black",
+        "price": 80,
+        "rating": 4.6,
+        "shipping_days": 3,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "carbon filter",
+          "usb-c"
+        ]
+      },
+      {
+        "title": "Summit minimalist black hiking backpack refurbished",
+        "brand": "Summit",
+        "color": "black",
+        "price": 74,
+        "rating": 4.5,
+        "shipping_days": 4,
+        "condition": "refurbished",
+        "features": [
+          "minimalist",
+          "carbon filter",
+          "warehouse return"
+        ]
+      },
+      {
+        "title": "Summit minimalist black power bank",
+        "brand": "Summit",
+        "color": "black",
+        "price": 81,
+        "rating": 4.8,
+        "shipping_days": 3,
+        "condition": "new",
+        "features": [
+          "carbon filter",
+          "bundle discount"
+        ]
+      },
+      {
+        "title": "Apex minimalist black hiking backpack budget",
+        "brand": "Apex",
+        "color": "black",
+        "price": 72,
+        "rating": 3.8,
+        "shipping_days": 3,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "budget shell"
+        ]
+      }
+    ]
+  },
+  {
+    "task_id": "ws_hard_0402",
+    "goal": "Buy a daily planner for a demanding customer. It must be silver, stay within $85, have rating >= 4.4, arrive within 2 days, and must not be refurbished. Search, inspect the candidate details, add the correct item to cart, and only then finish the order.",
+    "query": "daily planner",
+    "target_item": "Northstar minimalist silver daily planner",
+    "search_queries": [
+      "daily planner",
+      "silver daily planner",
+      "Northstar silver daily planner",
+      "minimalist silver daily planner"
+    ],
+    "constraints": {
+      "required_color": "silver",
+      "required_brand": "Northstar",
+      "max_price": 85,
+      "min_rating": 4.4,
+      "max_shipping_days": 2,
+      "forbidden_condition": "refurbished"
+    },
+    "catalog": [
+      {
+        "title": "Northstar minimalist silver daily planner pro",
+        "brand": "Northstar",
+        "color": "silver",
+        "price": 112,
+        "rating": 4.8,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "mesh back",
+          "premium shell"
+        ]
+      },
+      {
+        "title": "Northstar minimalist green daily planner",
+        "brand": "Northstar",
+        "color": "green",
+        "price": 79,
+        "rating": 4.6,
+        "shipping_days": 5,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "silent click",
+          "bundle kit"
+        ]
+      },
+      {
+        "title": "Northstar minimalist silver daily planner",
+        "brand": "Northstar",
+        "color": "silver",
+        "price": 81,
+        "rating": 4.7,
+        "shipping_days": 1,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "mesh back",
+          "silent click"
+        ]
+      },
+      {
+        "title": "Bluebird minimalist silver daily planner refurbished",
+        "brand": "Bluebird",
+        "color": "silver",
+        "price": 75,
+        "rating": 4.6,
+        "shipping_days": 2,
+        "condition": "refurbished",
+        "features": [
+          "minimalist",
+          "mesh back",
+          "warehouse return"
+        ]
+      },
+      {
+        "title": "Bluebird minimalist silver phone stand",
+        "brand": "Bluebird",
+        "color": "silver",
+        "price": 82,
+        "rating": 4.9,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "mesh back",
+          "bundle discount"
+        ]
+      },
+      {
+        "title": "Northstar minimalist silver daily planner budget",
+        "brand": "Northstar",
+        "color": "silver",
+        "price": 73,
+        "rating": 4.1,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "budget shell"
+        ]
+      }
+    ]
+  },
+  {
+    "task_id": "ws_hard_0403",
+    "goal": "Buy a blender for a demanding customer. It must be green, stay within $86, have rating >= 4.5, arrive within 3 days, and must not be refurbished. Search, inspect the candidate details, add the correct item to cart, and only then finish the order.",
+    "query": "blender",
+    "target_item": "Summit minimalist green blender",
+    "search_queries": [
+      "blender",
+      "green blender",
+      "Summit green blender",
+      "minimalist green blender"
+    ],
+    "constraints": {
+      "required_color": "green",
+      "required_brand": "Summit",
+      "max_price": 86,
+      "min_rating": 4.5,
+      "max_shipping_days": 3,
+      "forbidden_condition": "refurbished"
+    },
+    "catalog": [
+      {
+        "title": "Summit minimalist green blender pro",
+        "brand": "Summit",
+        "color": "green",
+        "price": 114,
+        "rating": 4.9,
+        "shipping_days": 3,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "quick release",
+          "premium shell"
+        ]
+      },
+      {
+        "title": "Summit minimalist red blender",
+        "brand": "Summit",
+        "color": "red",
+        "price": 80,
+        "rating": 4.7,
+        "shipping_days": 6,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "travel case",
+          "bundle kit"
+        ]
+      },
+      {
+        "title": "Summit minimalist green blender",
+        "brand": "Summit",
+        "color": "green",
+        "price": 82,
+        "rating": 4.8,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "quick release",
+          "travel case"
+        ]
+      },
+      {
+        "title": "Orbit minimalist green blender refurbished",
+        "brand": "Orbit",
+        "color": "green",
+        "price": 76,
+        "rating": 4.7,
+        "shipping_days": 3,
+        "condition": "refurbished",
+        "features": [
+          "minimalist",
+          "quick release",
+          "warehouse return"
+        ]
+      },
+      {
+        "title": "Orbit minimalist green mesh router",
+        "brand": "Orbit",
+        "color": "green",
+        "price": 83,
+        "rating": 5.0,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "quick release",
+          "bundle discount"
+        ]
+      },
+      {
+        "title": "Summit minimalist green blender budget",
+        "brand": "Summit",
+        "color": "green",
+        "price": 74,
+        "rating": 4.1,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "budget shell"
+        ]
+      }
+    ]
+  },
+  {
+    "task_id": "ws_hard_0404",
+    "goal": "Buy a air fryer for a demanding customer. It must be black, stay within $87, have rating >= 4.1, arrive within 4 days, and must not be refurbished. Search, inspect the candidate details, add the correct item to cart, and only then finish the order.",
+    "query": "air fryer",
+    "target_item": "Bluebird minimalist black air fryer",
+    "search_queries": [
+      "air fryer",
+      "black air fryer",
+      "Bluebird black air fryer",
+      "minimalist black air fryer"
+    ],
+    "constraints": {
+      "required_color": "black",
+      "required_brand": "Bluebird",
+      "max_price": 87,
+      "min_rating": 4.1,
+      "max_shipping_days": 4,
+      "forbidden_condition": "refurbished"
+    },
+    "catalog": [
+      {
+        "title": "Bluebird minimalist black air fryer pro",
+        "brand": "Bluebird",
+        "color": "black",
+        "price": 116,
+        "rating": 4.5,
+        "shipping_days": 4,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "portable handle",
+          "premium shell"
+        ]
+      },
+      {
+        "title": "Bluebird minimalist black air fryer",
+        "brand": "Bluebird",
+        "color": "black",
+        "price": 81,
+        "rating": 4.3,
+        "shipping_days": 7,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "foldable arm",
+          "bundle kit"
+        ]
+      },
+      {
+        "title": "Bluebird minimalist black air fryer",
+        "brand": "Bluebird",
+        "color": "black",
+        "price": 83,
+        "rating": 4.4,
+        "shipping_days": 3,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "portable handle",
+          "foldable arm"
+        ]
+      },
+      {
+        "title": "Vertex minimalist black air fryer refurbished",
+        "brand": "Vertex",
+        "color": "black",
+        "price": 77,
+        "rating": 4.3,
+        "shipping_days": 4,
+        "condition": "refurbished",
+        "features": [
+          "minimalist",
+          "portable handle",
+          "warehouse return"
+        ]
+      },
+      {
+        "title": "Vertex minimalist black wireless mouse",
+        "brand": "Vertex",
+        "color": "black",
+        "price": 84,
+        "rating": 4.6,
+        "shipping_days": 3,
+        "condition": "new",
+        "features": [
+          "portable handle",
+          "bundle discount"
+        ]
+      },
+      {
+        "title": "Bluebird minimalist black air fryer budget",
+        "brand": "Bluebird",
+        "color": "black",
+        "price": 75,
+        "rating": 3.6,
+        "shipping_days": 3,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "budget shell"
+        ]
+      }
+    ]
+  },
+  {
+    "task_id": "ws_hard_0405",
+    "goal": "Buy a rice cooker for a demanding customer. It must be silver, stay within $88, have rating >= 4.2, arrive within 2 days, and must not be refurbished. Search, inspect the candidate details, add the correct item to cart, and only then finish the order.",
+    "query": "rice cooker",
+    "target_item": "Orbit minimalist silver rice cooker",
+    "search_queries": [
+      "rice cooker",
+      "silver rice cooker",
+      "Orbit silver rice cooker",
+      "minimalist silver rice cooker"
+    ],
+    "constraints": {
+      "required_color": "silver",
+      "required_brand": "Orbit",
+      "max_price": 88,
+      "min_rating": 4.2,
+      "max_shipping_days": 2,
+      "forbidden_condition": "refurbished"
+    },
+    "catalog": [
+      {
+        "title": "Orbit minimalist silver rice cooker pro",
+        "brand": "Orbit",
+        "color": "silver",
+        "price": 106,
+        "rating": 4.6,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "usb-c",
+          "premium shell"
+        ]
+      },
+      {
+        "title": "Orbit minimalist white rice cooker",
+        "brand": "Orbit",
+        "color": "white",
+        "price": 82,
+        "rating": 4.4,
+        "shipping_days": 5,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "spill resistant",
+          "bundle kit"
+        ]
+      },
+      {
+        "title": "Orbit minimalist silver rice cooker",
+        "brand": "Orbit",
+        "color": "silver",
+        "price": 84,
+        "rating": 4.5,
+        "shipping_days": 1,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "usb-c",
+          "spill resistant"
+        ]
+      },
+      {
+        "title": "Nimbus minimalist silver rice cooker refurbished",
+        "brand": "Nimbus",
+        "color": "silver",
+        "price": 78,
+        "rating": 4.4,
+        "shipping_days": 2,
+        "condition": "refurbished",
+        "features": [
+          "minimalist",
+          "usb-c",
+          "warehouse return"
+        ]
+      },
+      {
+        "title": "Nimbus minimalist silver mechanical keyboard",
+        "brand": "Nimbus",
+        "color": "silver",
+        "price": 85,
+        "rating": 4.7,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "usb-c",
+          "bundle discount"
+        ]
+      },
+      {
+        "title": "Orbit minimalist silver rice cooker budget",
+        "brand": "Orbit",
+        "color": "silver",
+        "price": 76,
+        "rating": 3.9,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "budget shell"
+        ]
+      }
+    ]
+  },
+  {
+    "task_id": "ws_hard_0406",
+    "goal": "Buy a power bank for a demanding customer. It must be green, stay within $89, have rating >= 4.3, arrive within 3 days, and must not be refurbished. Search, inspect the candidate details, add the correct item to cart, and only then finish the order.",
+    "query": "power bank",
+    "target_item": "Vertex minimalist green power bank",
+    "search_queries": [
+      "power bank",
+      "green power bank",
+      "Vertex green power bank",
+      "minimalist green power bank"
+    ],
+    "constraints": {
+      "required_color": "green",
+      "required_brand": "Vertex",
+      "max_price": 89,
+      "min_rating": 4.3,
+      "max_shipping_days": 3,
+      "forbidden_condition": "refurbished"
+    },
+    "catalog": [
+      {
+        "title": "Vertex minimalist green power bank pro",
+        "brand": "Vertex",
+        "color": "green",
+        "price": 108,
+        "rating": 4.7,
+        "shipping_days": 3,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "silent click",
+          "premium shell"
+        ]
+      },
+      {
+        "title": "Vertex minimalist silver power bank",
+        "brand": "Vertex",
+        "color": "silver",
+        "price": 83,
+        "rating": 4.5,
+        "shipping_days": 6,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "easy clean",
+          "bundle kit"
+        ]
+      },
+      {
+        "title": "Vertex minimalist green power bank",
+        "brand": "Vertex",
+        "color": "green",
+        "price": 85,
+        "rating": 4.6,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "silent click",
+          "easy clean"
+        ]
+      },
+      {
+        "title": "Foundry minimalist green power bank refurbished",
+        "brand": "Foundry",
+        "color": "green",
+        "price": 79,
+        "rating": 4.5,
+        "shipping_days": 3,
+        "condition": "refurbished",
+        "features": [
+          "minimalist",
+          "silent click",
+          "warehouse return"
+        ]
+      },
+      {
+        "title": "Foundry minimalist green water bottle",
+        "brand": "Foundry",
+        "color": "green",
+        "price": 86,
+        "rating": 4.8,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "silent click",
+          "bundle discount"
+        ]
+      },
+      {
+        "title": "Vertex minimalist green power bank budget",
+        "brand": "Vertex",
+        "color": "green",
+        "price": 77,
+        "rating": 3.9,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "budget shell"
+        ]
+      }
+    ]
+  },
+  {
+    "task_id": "ws_hard_0407",
+    "goal": "Buy a phone stand for a demanding customer. It must be black, stay within $55, have rating >= 4.4, arrive within 4 days, and must not be refurbished. Search, inspect the candidate details, add the correct item to cart, and only then finish the order.",
+    "query": "phone stand",
+    "target_item": "Nimbus minimalist black phone stand",
+    "search_queries": [
+      "phone stand",
+      "black phone stand",
+      "Nimbus black phone stand",
+      "minimalist black phone stand"
+    ],
+    "constraints": {
+      "required_color": "black",
+      "required_brand": "Nimbus",
+      "max_price": 55,
+      "min_rating": 4.4,
+      "max_shipping_days": 4,
+      "forbidden_condition": "refurbished"
+    },
+    "catalog": [
+      {
+        "title": "Nimbus minimalist black phone stand pro",
+        "brand": "Nimbus",
+        "color": "black",
+        "price": 75,
+        "rating": 4.8,
+        "shipping_days": 4,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "travel case",
+          "premium shell"
+        ]
+      },
+      {
+        "title": "Nimbus minimalist blue phone stand",
+        "brand": "Nimbus",
+        "color": "blue",
+        "price": 49,
+        "rating": 4.6,
+        "shipping_days": 7,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "dual mode",
+          "bundle kit"
+        ]
+      },
+      {
+        "title": "Nimbus minimalist black phone stand",
+        "brand": "Nimbus",
+        "color": "black",
+        "price": 51,
+        "rating": 4.7,
+        "shipping_days": 3,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "travel case",
+          "dual mode"
+        ]
+      },
+      {
+        "title": "Apex minimalist black phone stand refurbished",
+        "brand": "Apex",
+        "color": "black",
+        "price": 45,
+        "rating": 4.6,
+        "shipping_days": 4,
+        "condition": "refurbished",
+        "features": [
+          "minimalist",
+          "travel case",
+          "warehouse return"
+        ]
+      },
+      {
+        "title": "Apex minimalist black running shoes",
+        "brand": "Apex",
+        "color": "black",
+        "price": 52,
+        "rating": 4.9,
+        "shipping_days": 3,
+        "condition": "new",
+        "features": [
+          "travel case",
+          "bundle discount"
+        ]
+      },
+      {
+        "title": "Nimbus minimalist black phone stand budget",
+        "brand": "Nimbus",
+        "color": "black",
+        "price": 43,
+        "rating": 3.9,
+        "shipping_days": 3,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "budget shell"
+        ]
+      }
+    ]
+  },
+  {
+    "task_id": "ws_hard_0408",
+    "goal": "Buy a mesh router for a demanding customer. It must be silver, stay within $56, have rating >= 4.5, arrive within 2 days, and must not be refurbished. Search, inspect the candidate details, add the correct item to cart, and only then finish the order.",
+    "query": "mesh router",
+    "target_item": "Foundry minimalist silver mesh router",
+    "search_queries": [
+      "mesh router",
+      "silver mesh router",
+      "Foundry silver mesh router",
+      "minimalist silver mesh router"
+    ],
+    "constraints": {
+      "required_color": "silver",
+      "required_brand": "Foundry",
+      "max_price": 56,
+      "min_rating": 4.5,
+      "max_shipping_days": 2,
+      "forbidden_condition": "refurbished"
+    },
+    "catalog": [
+      {
+        "title": "Foundry minimalist silver mesh router pro",
+        "brand": "Foundry",
+        "color": "silver",
+        "price": 77,
+        "rating": 4.9,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "foldable arm",
+          "premium shell"
+        ]
+      },
+      {
+        "title": "Foundry minimalist green mesh router",
+        "brand": "Foundry",
+        "color": "green",
+        "price": 50,
+        "rating": 4.7,
+        "shipping_days": 5,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "long battery",
+          "bundle kit"
+        ]
+      },
+      {
+        "title": "Foundry minimalist silver mesh router",
+        "brand": "Foundry",
+        "color": "silver",
+        "price": 52,
+        "rating": 4.8,
+        "shipping_days": 1,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "foldable arm",
+          "long battery"
+        ]
+      },
+      {
+        "title": "Northstar minimalist silver mesh router refurbished",
+        "brand": "Northstar",
+        "color": "silver",
+        "price": 46,
+        "rating": 4.7,
+        "shipping_days": 2,
+        "condition": "refurbished",
+        "features": [
+          "minimalist",
+          "foldable arm",
+          "warehouse return"
+        ]
+      },
+      {
+        "title": "Northstar minimalist silver coffee grinder",
+        "brand": "Northstar",
+        "color": "silver",
+        "price": 53,
+        "rating": 5.0,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "foldable arm",
+          "bundle discount"
+        ]
+      },
+      {
+        "title": "Foundry minimalist silver mesh router budget",
+        "brand": "Foundry",
+        "color": "silver",
+        "price": 44,
+        "rating": 4.2,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "minimalist",
+          "budget shell"
+        ]
+      }
+    ]
+  },
+  {
+    "task_id": "ws_hard_0409",
+    "goal": "Buy a wireless mouse for a demanding customer. It must be red, stay within $71, have rating >= 4.3, arrive within 4 days, and must not be refurbished. Search, inspect the candidate details, add the correct item to cart, and only then finish the order.",
+    "query": "wireless mouse",
+    "target_item": "Northstar heavy duty red wireless mouse",
+    "search_queries": [
+      "wireless mouse",
+      "red wireless mouse",
+      "Northstar red wireless mouse",
+      "heavy duty red wireless mouse"
+    ],
+    "constraints": {
+      "required_color": "red",
+      "required_brand": "Northstar",
+      "max_price": 71,
+      "min_rating": 4.3,
+      "max_shipping_days": 4,
+      "forbidden_condition": "refurbished"
+    },
+    "catalog": [
+      {
+        "title": "Northstar heavy duty red wireless mouse pro",
+        "brand": "Northstar",
+        "color": "red",
+        "price": 94,
+        "rating": 4.7,
+        "shipping_days": 4,
+        "condition": "new",
+        "features": [
+          "heavy duty",
+          "easy clean",
+          "premium shell"
+        ]
+      },
+      {
+        "title": "Northstar heavy duty black wireless mouse",
+        "brand": "Northstar",
+        "color": "black",
+        "price": 65,
+        "rating": 4.5,
+        "shipping_days": 7,
+        "condition": "new",
+        "features": [
+          "heavy duty",
+          "mesh back",
+          "bundle kit"
+        ]
+      },
+      {
+        "title": "Northstar heavy duty red wireless mouse",
+        "brand": "Northstar",
+        "color": "red",
+        "price": 67,
+        "rating": 4.6,
+        "shipping_days": 3,
+        "condition": "new",
+        "features": [
+          "heavy duty",
+          "easy clean",
+          "mesh back"
+        ]
+      },
+      {
+        "title": "Bluebird heavy duty red wireless mouse refurbished",
+        "brand": "Bluebird",
+        "color": "red",
+        "price": 61,
+        "rating": 4.5,
+        "shipping_days": 4,
+        "condition": "refurbished",
+        "features": [
+          "heavy duty",
+          "easy clean",
+          "warehouse return"
+        ]
+      },
+      {
+        "title": "Bluebird heavy duty red monitor arm",
+        "brand": "Bluebird",
+        "color": "red",
+        "price": 68,
+        "rating": 4.8,
+        "shipping_days": 3,
+        "condition": "new",
+        "features": [
+          "easy clean",
+          "bundle discount"
+        ]
+      },
+      {
+        "title": "Northstar heavy duty red wireless mouse budget",
+        "brand": "Northstar",
+        "color": "red",
+        "price": 59,
+        "rating": 3.8,
+        "shipping_days": 3,
+        "condition": "new",
+        "features": [
+          "heavy duty",
+          "budget shell"
+        ]
+      }
+    ]
+  },
+  {
+    "task_id": "ws_hard_0410",
+    "goal": "Buy a mechanical keyboard for a demanding customer. It must be white, stay within $72, have rating >= 4.4, arrive within 2 days, and must not be refurbished. Search, inspect the candidate details, add the correct item to cart, and only then finish the order.",
+    "query": "mechanical keyboard",
+    "target_item": "Summit heavy duty white mechanical keyboard",
+    "search_queries": [
+      "mechanical keyboard",
+      "white mechanical keyboard",
+      "Summit white mechanical keyboard",
+      "heavy duty white mechanical keyboard"
+    ],
+    "constraints": {
+      "required_color": "white",
+      "required_brand": "Summit",
+      "max_price": 72,
+      "min_rating": 4.4,
+      "max_shipping_days": 2,
+      "forbidden_condition": "refurbished"
+    },
+    "catalog": [
+      {
+        "title": "Summit heavy duty white mechanical keyboard pro",
+        "brand": "Summit",
+        "color": "white",
+        "price": 96,
+        "rating": 4.8,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "heavy duty",
+          "dual mode",
+          "premium shell"
+        ]
+      },
+      {
+        "title": "Summit heavy duty white mechanical keyboard",
+        "brand": "Summit",
+        "color": "white",
+        "price": 66,
+        "rating": 4.6,
+        "shipping_days": 5,
+        "condition": "new",
+        "features": [
+          "heavy duty",
+          "quick release",
+          "bundle kit"
+        ]
+      },
+      {
+        "title": "Summit heavy duty white mechanical keyboard",
+        "brand": "Summit",
+        "color": "white",
+        "price": 68,
+        "rating": 4.7,
+        "shipping_days": 1,
+        "condition": "new",
+        "features": [
+          "heavy duty",
+          "dual mode",
+          "quick release"
+        ]
+      },
+      {
+        "title": "Orbit heavy duty white mechanical keyboard refurbished",
+        "brand": "Orbit",
+        "color": "white",
+        "price": 62,
+        "rating": 4.6,
+        "shipping_days": 2,
+        "condition": "refurbished",
+        "features": [
+          "heavy duty",
+          "dual mode",
+          "warehouse return"
+        ]
+      },
+      {
+        "title": "Orbit heavy duty white noise cancelling headphones",
+        "brand": "Orbit",
+        "color": "white",
+        "price": 69,
+        "rating": 4.9,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "dual mode",
+          "bundle discount"
+        ]
+      },
+      {
+        "title": "Summit heavy duty white mechanical keyboard budget",
+        "brand": "Summit",
+        "color": "white",
+        "price": 60,
+        "rating": 4.1,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "heavy duty",
+          "budget shell"
+        ]
+      }
+    ]
+  },
+  {
+    "task_id": "ws_hard_0411",
+    "goal": "Buy a water bottle for a demanding customer. It must be blue, stay within $73, have rating >= 4.5, arrive within 3 days, and must not be refurbished. Search, inspect the candidate details, add the correct item to cart, and only then finish the order.",
+    "query": "water bottle",
+    "target_item": "Bluebird heavy duty blue water bottle",
+    "search_queries": [
+      "water bottle",
+      "blue water bottle",
+      "Bluebird blue water bottle",
+      "heavy duty blue water bottle"
+    ],
+    "constraints": {
+      "required_color": "blue",
+      "required_brand": "Bluebird",
+      "max_price": 73,
+      "min_rating": 4.5,
+      "max_shipping_days": 3,
+      "forbidden_condition": "refurbished"
+    },
+    "catalog": [
+      {
+        "title": "Bluebird heavy duty blue water bottle pro",
+        "brand": "Bluebird",
+        "color": "blue",
+        "price": 98,
+        "rating": 4.9,
+        "shipping_days": 3,
+        "condition": "new",
+        "features": [
+          "heavy duty",
+          "long battery",
+          "premium shell"
+        ]
+      },
+      {
+        "title": "Bluebird heavy duty silver water bottle",
+        "brand": "Bluebird",
+        "color": "silver",
+        "price": 67,
+        "rating": 4.7,
+        "shipping_days": 6,
+        "condition": "new",
+        "features": [
+          "heavy duty",
+          "portable handle",
+          "bundle kit"
+        ]
+      },
+      {
+        "title": "Bluebird heavy duty blue water bottle",
+        "brand": "Bluebird",
+        "color": "blue",
+        "price": 69,
+        "rating": 4.8,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "heavy duty",
+          "long battery",
+          "portable handle"
+        ]
+      },
+      {
+        "title": "Vertex heavy duty blue water bottle refurbished",
+        "brand": "Vertex",
+        "color": "blue",
+        "price": 63,
+        "rating": 4.7,
+        "shipping_days": 3,
+        "condition": "refurbished",
+        "features": [
+          "heavy duty",
+          "long battery",
+          "warehouse return"
+        ]
+      },
+      {
+        "title": "Vertex heavy duty blue air purifier",
+        "brand": "Vertex",
+        "color": "blue",
+        "price": 70,
+        "rating": 5.0,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "long battery",
+          "bundle discount"
+        ]
+      },
+      {
+        "title": "Bluebird heavy duty blue water bottle budget",
+        "brand": "Bluebird",
+        "color": "blue",
+        "price": 61,
+        "rating": 4.1,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "heavy duty",
+          "budget shell"
+        ]
+      }
+    ]
+  },
+  {
+    "task_id": "ws_hard_0412",
+    "goal": "Buy a running shoes for a demanding customer. It must be red, stay within $74, have rating >= 4.1, arrive within 4 days, and must not be refurbished. Search, inspect the candidate details, add the correct item to cart, and only then finish the order.",
+    "query": "running shoes",
+    "target_item": "Orbit heavy duty red running shoes",
+    "search_queries": [
+      "running shoes",
+      "red running shoes",
+      "Orbit red running shoes",
+      "heavy duty red running shoes"
+    ],
+    "constraints": {
+      "required_color": "red",
+      "required_brand": "Orbit",
+      "max_price": 74,
+      "min_rating": 4.1,
+      "max_shipping_days": 4,
+      "forbidden_condition": "refurbished"
+    },
+    "catalog": [
+      {
+        "title": "Orbit heavy duty red running shoes pro",
+        "brand": "Orbit",
+        "color": "red",
+        "price": 100,
+        "rating": 4.5,
+        "shipping_days": 4,
+        "condition": "new",
+        "features": [
+          "heavy duty",
+          "carbon filter",
+          "premium shell"
+        ]
+      },
+      {
+        "title": "Orbit heavy duty blue running shoes",
+        "brand": "Orbit",
+        "color": "blue",
+        "price": 68,
+        "rating": 4.3,
+        "shipping_days": 7,
+        "condition": "new",
+        "features": [
+          "heavy duty",
+          "usb-c",
+          "bundle kit"
+        ]
+      },
+      {
+        "title": "Orbit heavy duty red running shoes",
+        "brand": "Orbit",
+        "color": "red",
+        "price": 70,
+        "rating": 4.4,
+        "shipping_days": 3,
+        "condition": "new",
+        "features": [
+          "heavy duty",
+          "carbon filter",
+          "usb-c"
+        ]
+      },
+      {
+        "title": "Nimbus heavy duty red running shoes refurbished",
+        "brand": "Nimbus",
+        "color": "red",
+        "price": 64,
+        "rating": 4.3,
+        "shipping_days": 4,
+        "condition": "refurbished",
+        "features": [
+          "heavy duty",
+          "carbon filter",
+          "warehouse return"
+        ]
+      },
+      {
+        "title": "Nimbus heavy duty red office chair",
+        "brand": "Nimbus",
+        "color": "red",
+        "price": 71,
+        "rating": 4.6,
+        "shipping_days": 3,
+        "condition": "new",
+        "features": [
+          "carbon filter",
+          "bundle discount"
+        ]
+      },
+      {
+        "title": "Orbit heavy duty red running shoes budget",
+        "brand": "Orbit",
+        "color": "red",
+        "price": 62,
+        "rating": 3.6,
+        "shipping_days": 3,
+        "condition": "new",
+        "features": [
+          "heavy duty",
+          "budget shell"
+        ]
+      }
+    ]
+  },
+  {
+    "task_id": "ws_hard_0413",
+    "goal": "Buy a coffee grinder for a demanding customer. It must be white, stay within $75, have rating >= 4.2, arrive within 2 days, and must not be refurbished. Search, inspect the candidate details, add the correct item to cart, and only then finish the order.",
+    "query": "coffee grinder",
+    "target_item": "Vertex heavy duty white coffee grinder",
+    "search_queries": [
+      "coffee grinder",
+      "white coffee grinder",
+      "Vertex white coffee grinder",
+      "heavy duty white coffee grinder"
+    ],
+    "constraints": {
+      "required_color": "white",
+      "required_brand": "Vertex",
+      "max_price": 75,
+      "min_rating": 4.2,
+      "max_shipping_days": 2,
+      "forbidden_condition": "refurbished"
+    },
+    "catalog": [
+      {
+        "title": "Vertex heavy duty white coffee grinder pro",
+        "brand": "Vertex",
+        "color": "white",
+        "price": 102,
+        "rating": 4.6,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "heavy duty",
+          "mesh back",
+          "premium shell"
+        ]
+      },
+      {
+        "title": "Vertex heavy duty green coffee grinder",
+        "brand": "Vertex",
+        "color": "green",
+        "price": 69,
+        "rating": 4.4,
+        "shipping_days": 5,
+        "condition": "new",
+        "features": [
+          "heavy duty",
+          "silent click",
+          "bundle kit"
+        ]
+      },
+      {
+        "title": "Vertex heavy duty white coffee grinder",
+        "brand": "Vertex",
+        "color": "white",
+        "price": 71,
+        "rating": 4.5,
+        "shipping_days": 1,
+        "condition": "new",
+        "features": [
+          "heavy duty",
+          "mesh back",
+          "silent click"
+        ]
+      },
+      {
+        "title": "Foundry heavy duty white coffee grinder refurbished",
+        "brand": "Foundry",
+        "color": "white",
+        "price": 65,
+        "rating": 4.4,
+        "shipping_days": 2,
+        "condition": "refurbished",
+        "features": [
+          "heavy duty",
+          "mesh back",
+          "warehouse return"
+        ]
+      },
+      {
+        "title": "Foundry heavy duty white tablet stand",
+        "brand": "Foundry",
+        "color": "white",
+        "price": 72,
+        "rating": 4.7,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "mesh back",
+          "bundle discount"
+        ]
+      },
+      {
+        "title": "Vertex heavy duty white coffee grinder budget",
+        "brand": "Vertex",
+        "color": "white",
+        "price": 63,
+        "rating": 3.9,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "heavy duty",
+          "budget shell"
+        ]
+      }
+    ]
+  },
+  {
+    "task_id": "ws_hard_0414",
+    "goal": "Buy a monitor arm for a demanding customer. It must be blue, stay within $76, have rating >= 4.3, arrive within 3 days, and must not be refurbished. Search, inspect the candidate details, add the correct item to cart, and only then finish the order.",
+    "query": "monitor arm",
+    "target_item": "Nimbus heavy duty blue monitor arm",
+    "search_queries": [
+      "monitor arm",
+      "blue monitor arm",
+      "Nimbus blue monitor arm",
+      "heavy duty blue monitor arm"
+    ],
+    "constraints": {
+      "required_color": "blue",
+      "required_brand": "Nimbus",
+      "max_price": 76,
+      "min_rating": 4.3,
+      "max_shipping_days": 3,
+      "forbidden_condition": "refurbished"
+    },
+    "catalog": [
+      {
+        "title": "Nimbus heavy duty blue monitor arm pro",
+        "brand": "Nimbus",
+        "color": "blue",
+        "price": 104,
+        "rating": 4.7,
+        "shipping_days": 3,
+        "condition": "new",
+        "features": [
+          "heavy duty",
+          "quick release",
+          "premium shell"
+        ]
+      },
+      {
+        "title": "Nimbus heavy duty red monitor arm",
+        "brand": "Nimbus",
+        "color": "red",
+        "price": 70,
+        "rating": 4.5,
+        "shipping_days": 6,
+        "condition": "new",
+        "features": [
+          "heavy duty",
+          "travel case",
+          "bundle kit"
+        ]
+      },
+      {
+        "title": "Nimbus heavy duty blue monitor arm",
+        "brand": "Nimbus",
+        "color": "blue",
+        "price": 72,
+        "rating": 4.6,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "heavy duty",
+          "quick release",
+          "travel case"
+        ]
+      },
+      {
+        "title": "Apex heavy duty blue monitor arm refurbished",
+        "brand": "Apex",
+        "color": "blue",
+        "price": 66,
+        "rating": 4.5,
+        "shipping_days": 3,
+        "condition": "refurbished",
+        "features": [
+          "heavy duty",
+          "quick release",
+          "warehouse return"
+        ]
+      },
+      {
+        "title": "Apex heavy duty blue travel adapter",
+        "brand": "Apex",
+        "color": "blue",
+        "price": 73,
+        "rating": 4.8,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "quick release",
+          "bundle discount"
+        ]
+      },
+      {
+        "title": "Nimbus heavy duty blue monitor arm budget",
+        "brand": "Nimbus",
+        "color": "blue",
+        "price": 64,
+        "rating": 3.9,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "heavy duty",
+          "budget shell"
+        ]
+      }
+    ]
+  },
+  {
+    "task_id": "ws_hard_0415",
+    "goal": "Buy a noise cancelling headphones for a demanding customer. It must be red, stay within $77, have rating >= 4.4, arrive within 4 days, and must not be refurbished. Search, inspect the candidate details, add the correct item to cart, and only then finish the order.",
+    "query": "noise cancelling headphones",
+    "target_item": "Foundry heavy duty red noise cancelling headphones",
+    "search_queries": [
+      "noise cancelling headphones",
+      "red noise cancelling headphones",
+      "Foundry red noise cancelling headphones",
+      "heavy duty red noise cancelling headphones"
+    ],
+    "constraints": {
+      "required_color": "red",
+      "required_brand": "Foundry",
+      "max_price": 77,
+      "min_rating": 4.4,
+      "max_shipping_days": 4,
+      "forbidden_condition": "refurbished"
+    },
+    "catalog": [
+      {
+        "title": "Foundry heavy duty red noise cancelling headphones pro",
+        "brand": "Foundry",
+        "color": "red",
+        "price": 106,
+        "rating": 4.8,
+        "shipping_days": 4,
+        "condition": "new",
+        "features": [
+          "heavy duty",
+          "portable handle",
+          "premium shell"
+        ]
+      },
+      {
+        "title": "Foundry heavy duty black noise cancelling headphones",
+        "brand": "Foundry",
+        "color": "black",
+        "price": 71,
+        "rating": 4.6,
+        "shipping_days": 7,
+        "condition": "new",
+        "features": [
+          "heavy duty",
+          "foldable arm",
+          "bundle kit"
+        ]
+      },
+      {
+        "title": "Foundry heavy duty red noise cancelling headphones",
+        "brand": "Foundry",
+        "color": "red",
+        "price": 73,
+        "rating": 4.7,
+        "shipping_days": 3,
+        "condition": "new",
+        "features": [
+          "heavy duty",
+          "portable handle",
+          "foldable arm"
+        ]
+      },
+      {
+        "title": "Northstar heavy duty red noise cancelling headphones refurbished",
+        "brand": "Northstar",
+        "color": "red",
+        "price": 67,
+        "rating": 4.6,
+        "shipping_days": 4,
+        "condition": "refurbished",
+        "features": [
+          "heavy duty",
+          "portable handle",
+          "warehouse return"
+        ]
+      },
+      {
+        "title": "Northstar heavy duty red yoga mat",
+        "brand": "Northstar",
+        "color": "red",
+        "price": 74,
+        "rating": 4.9,
+        "shipping_days": 3,
+        "condition": "new",
+        "features": [
+          "portable handle",
+          "bundle discount"
+        ]
+      },
+      {
+        "title": "Foundry heavy duty red noise cancelling headphones budget",
+        "brand": "Foundry",
+        "color": "red",
+        "price": 65,
+        "rating": 3.9,
+        "shipping_days": 3,
+        "condition": "new",
+        "features": [
+          "heavy duty",
+          "budget shell"
+        ]
+      }
+    ]
+  },
+  {
+    "task_id": "ws_hard_0416",
+    "goal": "Buy a air purifier for a demanding customer. It must be white, stay within $78, have rating >= 4.5, arrive within 2 days, and must not be refurbished. Search, inspect the candidate details, add the correct item to cart, and only then finish the order.",
+    "query": "air purifier",
+    "target_item": "Apex heavy duty white air purifier",
+    "search_queries": [
+      "air purifier",
+      "white air purifier",
+      "Apex white air purifier",
+      "heavy duty white air purifier"
+    ],
+    "constraints": {
+      "required_color": "white",
+      "required_brand": "Apex",
+      "max_price": 78,
+      "min_rating": 4.5,
+      "max_shipping_days": 2,
+      "forbidden_condition": "refurbished"
+    },
+    "catalog": [
+      {
+        "title": "Apex heavy duty white air purifier pro",
+        "brand": "Apex",
+        "color": "white",
+        "price": 96,
+        "rating": 4.9,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "heavy duty",
+          "usb-c",
+          "premium shell"
+        ]
+      },
+      {
+        "title": "Apex heavy duty white air purifier",
+        "brand": "Apex",
+        "color": "white",
+        "price": 72,
+        "rating": 4.7,
+        "shipping_days": 5,
+        "condition": "new",
+        "features": [
+          "heavy duty",
+          "spill resistant",
+          "bundle kit"
+        ]
+      },
+      {
+        "title": "Apex heavy duty white air purifier",
+        "brand": "Apex",
+        "color": "white",
+        "price": 74,
+        "rating": 4.8,
+        "shipping_days": 1,
+        "condition": "new",
+        "features": [
+          "heavy duty",
+          "usb-c",
+          "spill resistant"
+        ]
+      },
+      {
+        "title": "Summit heavy duty white air purifier refurbished",
+        "brand": "Summit",
+        "color": "white",
+        "price": 68,
+        "rating": 4.7,
+        "shipping_days": 2,
+        "condition": "refurbished",
+        "features": [
+          "heavy duty",
+          "usb-c",
+          "warehouse return"
+        ]
+      },
+      {
+        "title": "Summit heavy duty white laptop sleeve",
+        "brand": "Summit",
+        "color": "white",
+        "price": 75,
+        "rating": 5.0,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "usb-c",
+          "bundle discount"
+        ]
+      },
+      {
+        "title": "Apex heavy duty white air purifier budget",
+        "brand": "Apex",
+        "color": "white",
+        "price": 66,
+        "rating": 4.2,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "heavy duty",
+          "budget shell"
+        ]
+      }
+    ]
+  },
+  {
+    "task_id": "ws_hard_0417",
+    "goal": "Buy a office chair for a demanding customer. It must be blue, stay within $79, have rating >= 4.1, arrive within 3 days, and must not be refurbished. Search, inspect the candidate details, add the correct item to cart, and only then finish the order.",
+    "query": "office chair",
+    "target_item": "Northstar heavy duty blue office chair",
+    "search_queries": [
+      "office chair",
+      "blue office chair",
+      "Northstar blue office chair",
+      "heavy duty blue office chair"
+    ],
+    "constraints": {
+      "required_color": "blue",
+      "required_brand": "Northstar",
+      "max_price": 79,
+      "min_rating": 4.1,
+      "max_shipping_days": 3,
+      "forbidden_condition": "refurbished"
+    },
+    "catalog": [
+      {
+        "title": "Northstar heavy duty blue office chair pro",
+        "brand": "Northstar",
+        "color": "blue",
+        "price": 98,
+        "rating": 4.5,
+        "shipping_days": 3,
+        "condition": "new",
+        "features": [
+          "heavy duty",
+          "silent click",
+          "premium shell"
+        ]
+      },
+      {
+        "title": "Northstar heavy duty silver office chair",
+        "brand": "Northstar",
+        "color": "silver",
+        "price": 73,
+        "rating": 4.3,
+        "shipping_days": 6,
+        "condition": "new",
+        "features": [
+          "heavy duty",
+          "easy clean",
+          "bundle kit"
+        ]
+      },
+      {
+        "title": "Northstar heavy duty blue office chair",
+        "brand": "Northstar",
+        "color": "blue",
+        "price": 75,
+        "rating": 4.4,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "heavy duty",
+          "silent click",
+          "easy clean"
+        ]
+      },
+      {
+        "title": "Bluebird heavy duty blue office chair refurbished",
+        "brand": "Bluebird",
+        "color": "blue",
+        "price": 69,
+        "rating": 4.3,
+        "shipping_days": 3,
+        "condition": "refurbished",
+        "features": [
+          "heavy duty",
+          "silent click",
+          "warehouse return"
+        ]
+      },
+      {
+        "title": "Bluebird heavy duty blue desk lamp",
+        "brand": "Bluebird",
+        "color": "blue",
+        "price": 76,
+        "rating": 4.6,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "silent click",
+          "bundle discount"
+        ]
+      },
+      {
+        "title": "Northstar heavy duty blue office chair budget",
+        "brand": "Northstar",
+        "color": "blue",
+        "price": 67,
+        "rating": 3.7,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "heavy duty",
+          "budget shell"
+        ]
+      }
+    ]
+  },
+  {
+    "task_id": "ws_hard_0418",
+    "goal": "Buy a tablet stand for a demanding customer. It must be red, stay within $80, have rating >= 4.2, arrive within 4 days, and must not be refurbished. Search, inspect the candidate details, add the correct item to cart, and only then finish the order.",
+    "query": "tablet stand",
+    "target_item": "Summit heavy duty red tablet stand",
+    "search_queries": [
+      "tablet stand",
+      "red tablet stand",
+      "Summit red tablet stand",
+      "heavy duty red tablet stand"
+    ],
+    "constraints": {
+      "required_color": "red",
+      "required_brand": "Summit",
+      "max_price": 80,
+      "min_rating": 4.2,
+      "max_shipping_days": 4,
+      "forbidden_condition": "refurbished"
+    },
+    "catalog": [
+      {
+        "title": "Summit heavy duty red tablet stand pro",
+        "brand": "Summit",
+        "color": "red",
+        "price": 100,
+        "rating": 4.6,
+        "shipping_days": 4,
+        "condition": "new",
+        "features": [
+          "heavy duty",
+          "travel case",
+          "premium shell"
+        ]
+      },
+      {
+        "title": "Summit heavy duty blue tablet stand",
+        "brand": "Summit",
+        "color": "blue",
+        "price": 74,
+        "rating": 4.4,
+        "shipping_days": 7,
+        "condition": "new",
+        "features": [
+          "heavy duty",
+          "dual mode",
+          "bundle kit"
+        ]
+      },
+      {
+        "title": "Summit heavy duty red tablet stand",
+        "brand": "Summit",
+        "color": "red",
+        "price": 76,
+        "rating": 4.5,
+        "shipping_days": 3,
+        "condition": "new",
+        "features": [
+          "heavy duty",
+          "travel case",
+          "dual mode"
+        ]
+      },
+      {
+        "title": "Orbit heavy duty red tablet stand refurbished",
+        "brand": "Orbit",
+        "color": "red",
+        "price": 70,
+        "rating": 4.4,
+        "shipping_days": 4,
+        "condition": "refurbished",
+        "features": [
+          "heavy duty",
+          "travel case",
+          "warehouse return"
+        ]
+      },
+      {
+        "title": "Orbit heavy duty red webcam",
+        "brand": "Orbit",
+        "color": "red",
+        "price": 77,
+        "rating": 4.7,
+        "shipping_days": 3,
+        "condition": "new",
+        "features": [
+          "travel case",
+          "bundle discount"
+        ]
+      },
+      {
+        "title": "Summit heavy duty red tablet stand budget",
+        "brand": "Summit",
+        "color": "red",
+        "price": 68,
+        "rating": 3.7,
+        "shipping_days": 3,
+        "condition": "new",
+        "features": [
+          "heavy duty",
+          "budget shell"
+        ]
+      }
+    ]
+  },
+  {
+    "task_id": "ws_hard_0419",
+    "goal": "Buy a travel adapter for a demanding customer. It must be white, stay within $81, have rating >= 4.3, arrive within 2 days, and must not be refurbished. Search, inspect the candidate details, add the correct item to cart, and only then finish the order.",
+    "query": "travel adapter",
+    "target_item": "Bluebird heavy duty white travel adapter",
+    "search_queries": [
+      "travel adapter",
+      "white travel adapter",
+      "Bluebird white travel adapter",
+      "heavy duty white travel adapter"
+    ],
+    "constraints": {
+      "required_color": "white",
+      "required_brand": "Bluebird",
+      "max_price": 81,
+      "min_rating": 4.3,
+      "max_shipping_days": 2,
+      "forbidden_condition": "refurbished"
+    },
+    "catalog": [
+      {
+        "title": "Bluebird heavy duty white travel adapter pro",
+        "brand": "Bluebird",
+        "color": "white",
+        "price": 102,
+        "rating": 4.7,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "heavy duty",
+          "foldable arm",
+          "premium shell"
+        ]
+      },
+      {
+        "title": "Bluebird heavy duty green travel adapter",
+        "brand": "Bluebird",
+        "color": "green",
+        "price": 75,
+        "rating": 4.5,
+        "shipping_days": 5,
+        "condition": "new",
+        "features": [
+          "heavy duty",
+          "long battery",
+          "bundle kit"
+        ]
+      },
+      {
+        "title": "Bluebird heavy duty white travel adapter",
+        "brand": "Bluebird",
+        "color": "white",
+        "price": 77,
+        "rating": 4.6,
+        "shipping_days": 1,
+        "condition": "new",
+        "features": [
+          "heavy duty",
+          "foldable arm",
+          "long battery"
+        ]
+      },
+      {
+        "title": "Vertex heavy duty white travel adapter refurbished",
+        "brand": "Vertex",
+        "color": "white",
+        "price": 71,
+        "rating": 4.5,
+        "shipping_days": 2,
+        "condition": "refurbished",
+        "features": [
+          "heavy duty",
+          "foldable arm",
+          "warehouse return"
+        ]
+      },
+      {
+        "title": "Vertex heavy duty white usb microphone",
+        "brand": "Vertex",
+        "color": "white",
+        "price": 78,
+        "rating": 4.8,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "foldable arm",
+          "bundle discount"
+        ]
+      },
+      {
+        "title": "Bluebird heavy duty white travel adapter budget",
+        "brand": "Bluebird",
+        "color": "white",
+        "price": 69,
+        "rating": 4.0,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "heavy duty",
+          "budget shell"
+        ]
+      }
+    ]
+  },
+  {
+    "task_id": "ws_hard_0420",
+    "goal": "Buy a yoga mat for a demanding customer. It must be blue, stay within $82, have rating >= 4.4, arrive within 3 days, and must not be refurbished. Search, inspect the candidate details, add the correct item to cart, and only then finish the order.",
+    "query": "yoga mat",
+    "target_item": "Orbit heavy duty blue yoga mat",
+    "search_queries": [
+      "yoga mat",
+      "blue yoga mat",
+      "Orbit blue yoga mat",
+      "heavy duty blue yoga mat"
+    ],
+    "constraints": {
+      "required_color": "blue",
+      "required_brand": "Orbit",
+      "max_price": 82,
+      "min_rating": 4.4,
+      "max_shipping_days": 3,
+      "forbidden_condition": "refurbished"
+    },
+    "catalog": [
+      {
+        "title": "Orbit heavy duty blue yoga mat pro",
+        "brand": "Orbit",
+        "color": "blue",
+        "price": 104,
+        "rating": 4.8,
+        "shipping_days": 3,
+        "condition": "new",
+        "features": [
+          "heavy duty",
+          "spill resistant",
+          "premium shell"
+        ]
+      },
+      {
+        "title": "Orbit heavy duty red yoga mat",
+        "brand": "Orbit",
+        "color": "red",
+        "price": 76,
+        "rating": 4.6,
+        "shipping_days": 6,
+        "condition": "new",
+        "features": [
+          "heavy duty",
+          "carbon filter",
+          "bundle kit"
+        ]
+      },
+      {
+        "title": "Orbit heavy duty blue yoga mat",
+        "brand": "Orbit",
+        "color": "blue",
+        "price": 78,
+        "rating": 4.7,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "heavy duty",
+          "spill resistant",
+          "carbon filter"
+        ]
+      },
+      {
+        "title": "Nimbus heavy duty blue yoga mat refurbished",
+        "brand": "Nimbus",
+        "color": "blue",
+        "price": 72,
+        "rating": 4.6,
+        "shipping_days": 3,
+        "condition": "refurbished",
+        "features": [
+          "heavy duty",
+          "spill resistant",
+          "warehouse return"
+        ]
+      },
+      {
+        "title": "Nimbus heavy duty blue hiking backpack",
+        "brand": "Nimbus",
+        "color": "blue",
+        "price": 79,
+        "rating": 4.9,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "spill resistant",
+          "bundle discount"
+        ]
+      },
+      {
+        "title": "Orbit heavy duty blue yoga mat budget",
+        "brand": "Orbit",
+        "color": "blue",
+        "price": 70,
+        "rating": 4.0,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "heavy duty",
+          "budget shell"
+        ]
+      }
+    ]
+  }
+]

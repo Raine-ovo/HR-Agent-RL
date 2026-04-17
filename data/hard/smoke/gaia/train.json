@@ -1,0 +1,164 @@
+[
+  {
+    "task_id": "gaia_hard_0001",
+    "question": "Find the capital of Japan, then search for its letter count. After that, use the calculator to multiply the count by 4 and add 8. Return only the final number.",
+    "answer": "28",
+    "tool_context": {
+      "search": {
+        "capital of japan": "Tokyo is the capital of Japan.",
+        "letters in tokyo": "Tokyo has 5 letters when spaces are ignored.",
+        "bonus value for japan": "The bonus fact for Japan is 8, which will be applied after multiplication.",
+        "largest city in japan": "The largest city of Japan is unrelated to this question."
+      },
+      "calculator": {
+        "(5 * 4) + 8": "28"
+      }
+    },
+    "required_tool_calls": 4,
+    "required_tool_types": [
+      "search",
+      "calculator"
+    ],
+    "tool_sequence": [
+      "tool:search:{\"query\": \"capital of japan\"}",
+      "tool:search:{\"query\": \"letters in tokyo\"}",
+      "tool:search:{\"query\": \"bonus value for japan\"}",
+      "tool:calculator:{\"expression\": \"(5 * 4) + 8\"}"
+    ]
+  },
+  {
+    "task_id": "gaia_hard_0002",
+    "question": "Find the capital of Japan. Then find how many letters that capital has (ignoring spaces) and add 11. What number do you get?",
+    "answer": "16",
+    "tool_context": {
+      "search": {
+        "capital of japan": "Tokyo is the capital of Japan.",
+        "letters in tokyo": "Tokyo has 5 letters when spaces are ignored.",
+        "population of japan": "Japan is not being asked about population here."
+      },
+      "calculator": {
+        "5 + 11": "16"
+      }
+    },
+    "required_tool_calls": 3,
+    "required_tool_types": [
+      "search",
+      "calculator"
+    ],
+    "tool_sequence": [
+      "tool:search:{\"query\": \"capital of japan\"}",
+      "tool:search:{\"query\": \"letters in tokyo\"}",
+      "tool:calculator:{\"expression\": \"5 + 11\"}"
+    ]
+  },
+  {
+    "task_id": "gaia_hard_0003",
+    "question": "Find the capitals of Japan and Spain. Search again for the letter count of each capital, subtract the smaller count from the larger count, then add 9. What is the final number?",
+    "answer": "10",
+    "tool_context": {
+      "search": {
+        "capital of japan": "Tokyo is the capital of Japan.",
+        "capital of spain": "Madrid is the capital of Spain.",
+        "letters in tokyo": "Tokyo has 5 letters when spaces are ignored.",
+        "letters in madrid": "Madrid has 6 letters when spaces are ignored.",
+        "currency of japan": "This query is unrelated to the required computation for Japan."
+      },
+      "calculator": {
+        "1 + 9": "10"
+      }
+    },
+    "required_tool_calls": 5,
+    "required_tool_types": [
+      "search",
+      "calculator"
+    ],
+    "tool_sequence": [
+      "tool:search:{\"query\": \"capital of japan\"}",
+      "tool:search:{\"query\": \"capital of spain\"}",
+      "tool:search:{\"query\": \"letters in tokyo\"}",
+      "tool:search:{\"query\": \"letters in madrid\"}",
+      "tool:calculator:{\"expression\": \"1 + 9\"}"
+    ]
+  },
+  {
+    "task_id": "gaia_hard_0004",
+    "question": "Find the capital of Japan, then search for its letter count. After that, use the calculator to multiply the count by 3 and add 11. Return only the final number.",
+    "answer": "26",
+    "tool_context": {
+      "search": {
+        "capital of japan": "Tokyo is the capital of Japan.",
+        "letters in tokyo": "Tokyo has 5 letters when spaces are ignored.",
+        "bonus value for japan": "The bonus fact for Japan is 11, which will be applied after multiplication.",
+        "largest city in japan": "The largest city of Japan is unrelated to this question."
+      },
+      "calculator": {
+        "(5 * 3) + 11": "26"
+      }
+    },
+    "required_tool_calls": 4,
+    "required_tool_types": [
+      "search",
+      "calculator"
+    ],
+    "tool_sequence": [
+      "tool:search:{\"query\": \"capital of japan\"}",
+      "tool:search:{\"query\": \"letters in tokyo\"}",
+      "tool:search:{\"query\": \"bonus value for japan\"}",
+      "tool:calculator:{\"expression\": \"(5 * 3) + 11\"}"
+    ]
+  },
+  {
+    "task_id": "gaia_hard_0005",
+    "question": "Find the capital of Japan. Then find how many letters that capital has (ignoring spaces) and add 14. What number do you get?",
+    "answer": "19",
+    "tool_context": {
+      "search": {
+        "capital of japan": "Tokyo is the capital of Japan.",
+        "letters in tokyo": "Tokyo has 5 letters when spaces are ignored.",
+        "population of japan": "Japan is not being asked about population here."
+      },
+      "calculator": {
+        "5 + 14": "19"
+      }
+    },
+    "required_tool_calls": 3,
+    "required_tool_types": [
+      "search",
+      "calculator"
+    ],
+    "tool_sequence": [
+      "tool:search:{\"query\": \"capital of japan\"}",
+      "tool:search:{\"query\": \"letters in tokyo\"}",
+      "tool:calculator:{\"expression\": \"5 + 14\"}"
+    ]
+  },
+  {
+    "task_id": "gaia_hard_0006",
+    "question": "Find the capitals of Japan and Spain. Search again for the letter count of each capital, subtract the smaller count from the larger count, then add 12. What is the final number?",
+    "answer": "13",
+    "tool_context": {
+      "search": {
+        "capital of japan": "Tokyo is the capital of Japan.",
+        "capital of spain": "Madrid is the capital of Spain.",
+        "letters in tokyo": "Tokyo has 5 letters when spaces are ignored.",
+        "letters in madrid": "Madrid has 6 letters when spaces are ignored.",
+        "currency of japan": "This query is unrelated to the required computation for Japan."
+      },
+      "calculator": {
+        "1 + 12": "13"
+      }
+    },
+    "required_tool_calls": 5,
+    "required_tool_types": [
+      "search",
+      "calculator"
+    ],
+    "tool_sequence": [
+      "tool:search:{\"query\": \"capital of japan\"}",
+      "tool:search:{\"query\": \"capital of spain\"}",
+      "tool:search:{\"query\": \"letters in tokyo\"}",
+      "tool:search:{\"query\": \"letters in madrid\"}",
+      "tool:calculator:{\"expression\": \"1 + 12\"}"
+    ]
+  }
+]

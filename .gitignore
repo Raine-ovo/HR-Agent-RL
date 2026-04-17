@@ -1,0 +1,11 @@
+.venv/
+.dbg/
+.pytest_cache/
+outputs/
+debug-*.md
+
+__pycache__/
+*.py[cod]
+*.so
+
+.DS_Store

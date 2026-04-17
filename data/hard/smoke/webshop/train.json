@@ -1,0 +1,626 @@
+[
+  {
+    "task_id": "ws_hard_0001",
+    "goal": "Buy a wireless mouse for a demanding customer. It must be black, stay within $55, have rating >= 4.1, arrive within 2 days, and must not be refurbished. Search, inspect the candidate details, add the correct item to cart, and only then finish the order.",
+    "query": "wireless mouse",
+    "target_item": "Apex ergonomic black wireless mouse",
+    "search_queries": [
+      "wireless mouse",
+      "black wireless mouse",
+      "Apex black wireless mouse",
+      "ergonomic black wireless mouse"
+    ],
+    "constraints": {
+      "required_color": "black",
+      "required_brand": "Apex",
+      "max_price": 55,
+      "min_rating": 4.1,
+      "max_shipping_days": 2,
+      "forbidden_condition": "refurbished"
+    },
+    "catalog": [
+      {
+        "title": "Apex ergonomic black wireless mouse pro",
+        "brand": "Apex",
+        "color": "black",
+        "price": 73,
+        "rating": 4.5,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "ergonomic",
+          "usb-c",
+          "premium shell"
+        ]
+      },
+      {
+        "title": "Apex ergonomic white wireless mouse",
+        "brand": "Apex",
+        "color": "white",
+        "price": 49,
+        "rating": 4.3,
+        "shipping_days": 5,
+        "condition": "new",
+        "features": [
+          "ergonomic",
+          "spill resistant",
+          "bundle kit"
+        ]
+      },
+      {
+        "title": "Apex ergonomic black wireless mouse",
+        "brand": "Apex",
+        "color": "black",
+        "price": 51,
+        "rating": 4.4,
+        "shipping_days": 1,
+        "condition": "new",
+        "features": [
+          "ergonomic",
+          "usb-c",
+          "spill resistant"
+        ]
+      },
+      {
+        "title": "Summit ergonomic black wireless mouse refurbished",
+        "brand": "Summit",
+        "color": "black",
+        "price": 45,
+        "rating": 4.3,
+        "shipping_days": 2,
+        "condition": "refurbished",
+        "features": [
+          "ergonomic",
+          "usb-c",
+          "warehouse return"
+        ]
+      },
+      {
+        "title": "Summit ergonomic black monitor arm",
+        "brand": "Summit",
+        "color": "black",
+        "price": 52,
+        "rating": 4.6,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "usb-c",
+          "bundle discount"
+        ]
+      },
+      {
+        "title": "Apex ergonomic black wireless mouse budget",
+        "brand": "Apex",
+        "color": "black",
+        "price": 43,
+        "rating": 3.8,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "ergonomic",
+          "budget shell"
+        ]
+      }
+    ]
+  },
+  {
+    "task_id": "ws_hard_0002",
+    "goal": "Buy a mechanical keyboard for a demanding customer. It must be silver, stay within $56, have rating >= 4.2, arrive within 3 days, and must not be refurbished. Search, inspect the candidate details, add the correct item to cart, and only then finish the order.",
+    "query": "mechanical keyboard",
+    "target_item": "Northstar ergonomic silver mechanical keyboard",
+    "search_queries": [
+      "mechanical keyboard",
+      "silver mechanical keyboard",
+      "Northstar silver mechanical keyboard",
+      "ergonomic silver mechanical keyboard"
+    ],
+    "constraints": {
+      "required_color": "silver",
+      "required_brand": "Northstar",
+      "max_price": 56,
+      "min_rating": 4.2,
+      "max_shipping_days": 3,
+      "forbidden_condition": "refurbished"
+    },
+    "catalog": [
+      {
+        "title": "Northstar ergonomic silver mechanical keyboard pro",
+        "brand": "Northstar",
+        "color": "silver",
+        "price": 75,
+        "rating": 4.6,
+        "shipping_days": 3,
+        "condition": "new",
+        "features": [
+          "ergonomic",
+          "silent click",
+          "premium shell"
+        ]
+      },
+      {
+        "title": "Northstar ergonomic silver mechanical keyboard",
+        "brand": "Northstar",
+        "color": "silver",
+        "price": 50,
+        "rating": 4.4,
+        "shipping_days": 6,
+        "condition": "new",
+        "features": [
+          "ergonomic",
+          "easy clean",
+          "bundle kit"
+        ]
+      },
+      {
+        "title": "Northstar ergonomic silver mechanical keyboard",
+        "brand": "Northstar",
+        "color": "silver",
+        "price": 52,
+        "rating": 4.5,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "ergonomic",
+          "silent click",
+          "easy clean"
+        ]
+      },
+      {
+        "title": "Bluebird ergonomic silver mechanical keyboard refurbished",
+        "brand": "Bluebird",
+        "color": "silver",
+        "price": 46,
+        "rating": 4.4,
+        "shipping_days": 3,
+        "condition": "refurbished",
+        "features": [
+          "ergonomic",
+          "silent click",
+          "warehouse return"
+        ]
+      },
+      {
+        "title": "Bluebird ergonomic silver noise cancelling headphones",
+        "brand": "Bluebird",
+        "color": "silver",
+        "price": 53,
+        "rating": 4.7,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "silent click",
+          "bundle discount"
+        ]
+      },
+      {
+        "title": "Northstar ergonomic silver mechanical keyboard budget",
+        "brand": "Northstar",
+        "color": "silver",
+        "price": 44,
+        "rating": 3.8,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "ergonomic",
+          "budget shell"
+        ]
+      }
+    ]
+  },
+  {
+    "task_id": "ws_hard_0003",
+    "goal": "Buy a water bottle for a demanding customer. It must be green, stay within $57, have rating >= 4.3, arrive within 4 days, and must not be refurbished. Search, inspect the candidate details, add the correct item to cart, and only then finish the order.",
+    "query": "water bottle",
+    "target_item": "Summit ergonomic green water bottle",
+    "search_queries": [
+      "water bottle",
+      "green water bottle",
+      "Summit green water bottle",
+      "ergonomic green water bottle"
+    ],
+    "constraints": {
+      "required_color": "green",
+      "required_brand": "Summit",
+      "max_price": 57,
+      "min_rating": 4.3,
+      "max_shipping_days": 4,
+      "forbidden_condition": "refurbished"
+    },
+    "catalog": [
+      {
+        "title": "Summit ergonomic green water bottle pro",
+        "brand": "Summit",
+        "color": "green",
+        "price": 77,
+        "rating": 4.7,
+        "shipping_days": 4,
+        "condition": "new",
+        "features": [
+          "ergonomic",
+          "travel case",
+          "premium shell"
+        ]
+      },
+      {
+        "title": "Summit ergonomic blue water bottle",
+        "brand": "Summit",
+        "color": "blue",
+        "price": 51,
+        "rating": 4.5,
+        "shipping_days": 7,
+        "condition": "new",
+        "features": [
+          "ergonomic",
+          "dual mode",
+          "bundle kit"
+        ]
+      },
+      {
+        "title": "Summit ergonomic green water bottle",
+        "brand": "Summit",
+        "color": "green",
+        "price": 53,
+        "rating": 4.6,
+        "shipping_days": 3,
+        "condition": "new",
+        "features": [
+          "ergonomic",
+          "travel case",
+          "dual mode"
+        ]
+      },
+      {
+        "title": "Orbit ergonomic green water bottle refurbished",
+        "brand": "Orbit",
+        "color": "green",
+        "price": 47,
+        "rating": 4.5,
+        "shipping_days": 4,
+        "condition": "refurbished",
+        "features": [
+          "ergonomic",
+          "travel case",
+          "warehouse return"
+        ]
+      },
+      {
+        "title": "Orbit ergonomic green air purifier",
+        "brand": "Orbit",
+        "color": "green",
+        "price": 54,
+        "rating": 4.8,
+        "shipping_days": 3,
+        "condition": "new",
+        "features": [
+          "travel case",
+          "bundle discount"
+        ]
+      },
+      {
+        "title": "Summit ergonomic green water bottle budget",
+        "brand": "Summit",
+        "color": "green",
+        "price": 45,
+        "rating": 3.8,
+        "shipping_days": 3,
+        "condition": "new",
+        "features": [
+          "ergonomic",
+          "budget shell"
+        ]
+      }
+    ]
+  },
+  {
+    "task_id": "ws_hard_0004",
+    "goal": "Buy a running shoes for a demanding customer. It must be black, stay within $58, have rating >= 4.4, arrive within 2 days, and must not be refurbished. Search, inspect the candidate details, add the correct item to cart, and only then finish the order.",
+    "query": "running shoes",
+    "target_item": "Bluebird ergonomic black running shoes",
+    "search_queries": [
+      "running shoes",
+      "black running shoes",
+      "Bluebird black running shoes",
+      "ergonomic black running shoes"
+    ],
+    "constraints": {
+      "required_color": "black",
+      "required_brand": "Bluebird",
+      "max_price": 58,
+      "min_rating": 4.4,
+      "max_shipping_days": 2,
+      "forbidden_condition": "refurbished"
+    },
+    "catalog": [
+      {
+        "title": "Bluebird ergonomic black running shoes pro",
+        "brand": "Bluebird",
+        "color": "black",
+        "price": 79,
+        "rating": 4.8,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "ergonomic",
+          "foldable arm",
+          "premium shell"
+        ]
+      },
+      {
+        "title": "Bluebird ergonomic green running shoes",
+        "brand": "Bluebird",
+        "color": "green",
+        "price": 52,
+        "rating": 4.6,
+        "shipping_days": 5,
+        "condition": "new",
+        "features": [
+          "ergonomic",
+          "long battery",
+          "bundle kit"
+        ]
+      },
+      {
+        "title": "Bluebird ergonomic black running shoes",
+        "brand": "Bluebird",
+        "color": "black",
+        "price": 54,
+        "rating": 4.7,
+        "shipping_days": 1,
+        "condition": "new",
+        "features": [
+          "ergonomic",
+          "foldable arm",
+          "long battery"
+        ]
+      },
+      {
+        "title": "Vertex ergonomic black running shoes refurbished",
+        "brand": "Vertex",
+        "color": "black",
+        "price": 48,
+        "rating": 4.6,
+        "shipping_days": 2,
+        "condition": "refurbished",
+        "features": [
+          "ergonomic",
+          "foldable arm",
+          "warehouse return"
+        ]
+      },
+      {
+        "title": "Vertex ergonomic black office chair",
+        "brand": "Vertex",
+        "color": "black",
+        "price": 55,
+        "rating": 4.9,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "foldable arm",
+          "bundle discount"
+        ]
+      },
+      {
+        "title": "Bluebird ergonomic black running shoes budget",
+        "brand": "Bluebird",
+        "color": "black",
+        "price": 46,
+        "rating": 4.1,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "ergonomic",
+          "budget shell"
+        ]
+      }
+    ]
+  },
+  {
+    "task_id": "ws_hard_0005",
+    "goal": "Buy a coffee grinder for a demanding customer. It must be silver, stay within $59, have rating >= 4.5, arrive within 3 days, and must not be refurbished. Search, inspect the candidate details, add the correct item to cart, and only then finish the order.",
+    "query": "coffee grinder",
+    "target_item": "Orbit ergonomic silver coffee grinder",
+    "search_queries": [
+      "coffee grinder",
+      "silver coffee grinder",
+      "Orbit silver coffee grinder",
+      "ergonomic silver coffee grinder"
+    ],
+    "constraints": {
+      "required_color": "silver",
+      "required_brand": "Orbit",
+      "max_price": 59,
+      "min_rating": 4.5,
+      "max_shipping_days": 3,
+      "forbidden_condition": "refurbished"
+    },
+    "catalog": [
+      {
+        "title": "Orbit ergonomic silver coffee grinder pro",
+        "brand": "Orbit",
+        "color": "silver",
+        "price": 81,
+        "rating": 4.9,
+        "shipping_days": 3,
+        "condition": "new",
+        "features": [
+          "ergonomic",
+          "spill resistant",
+          "premium shell"
+        ]
+      },
+      {
+        "title": "Orbit ergonomic red coffee grinder",
+        "brand": "Orbit",
+        "color": "red",
+        "price": 53,
+        "rating": 4.7,
+        "shipping_days": 6,
+        "condition": "new",
+        "features": [
+          "ergonomic",
+          "carbon filter",
+          "bundle kit"
+        ]
+      },
+      {
+        "title": "Orbit ergonomic silver coffee grinder",
+        "brand": "Orbit",
+        "color": "silver",
+        "price": 55,
+        "rating": 4.8,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "ergonomic",
+          "spill resistant",
+          "carbon filter"
+        ]
+      },
+      {
+        "title": "Nimbus ergonomic silver coffee grinder refurbished",
+        "brand": "Nimbus",
+        "color": "silver",
+        "price": 49,
+        "rating": 4.7,
+        "shipping_days": 3,
+        "condition": "refurbished",
+        "features": [
+          "ergonomic",
+          "spill resistant",
+          "warehouse return"
+        ]
+      },
+      {
+        "title": "Nimbus ergonomic silver tablet stand",
+        "brand": "Nimbus",
+        "color": "silver",
+        "price": 56,
+        "rating": 5.0,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "spill resistant",
+          "bundle discount"
+        ]
+      },
+      {
+        "title": "Orbit ergonomic silver coffee grinder budget",
+        "brand": "Orbit",
+        "color": "silver",
+        "price": 47,
+        "rating": 4.1,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "ergonomic",
+          "budget shell"
+        ]
+      }
+    ]
+  },
+  {
+    "task_id": "ws_hard_0006",
+    "goal": "Buy a monitor arm for a demanding customer. It must be green, stay within $60, have rating >= 4.1, arrive within 4 days, and must not be refurbished. Search, inspect the candidate details, add the correct item to cart, and only then finish the order.",
+    "query": "monitor arm",
+    "target_item": "Vertex ergonomic green monitor arm",
+    "search_queries": [
+      "monitor arm",
+      "green monitor arm",
+      "Vertex green monitor arm",
+      "ergonomic green monitor arm"
+    ],
+    "constraints": {
+      "required_color": "green",
+      "required_brand": "Vertex",
+      "max_price": 60,
+      "min_rating": 4.1,
+      "max_shipping_days": 4,
+      "forbidden_condition": "refurbished"
+    },
+    "catalog": [
+      {
+        "title": "Vertex ergonomic green monitor arm pro",
+        "brand": "Vertex",
+        "color": "green",
+        "price": 83,
+        "rating": 4.5,
+        "shipping_days": 4,
+        "condition": "new",
+        "features": [
+          "ergonomic",
+          "easy clean",
+          "premium shell"
+        ]
+      },
+      {
+        "title": "Vertex ergonomic black monitor arm",
+        "brand": "Vertex",
+        "color": "black",
+        "price": 54,
+        "rating": 4.3,
+        "shipping_days": 7,
+        "condition": "new",
+        "features": [
+          "ergonomic",
+          "mesh back",
+          "bundle kit"
+        ]
+      },
+      {
+        "title": "Vertex ergonomic green monitor arm",
+        "brand": "Vertex",
+        "color": "green",
+        "price": 56,
+        "rating": 4.4,
+        "shipping_days": 3,
+        "condition": "new",
+        "features": [
+          "ergonomic",
+          "easy clean",
+          "mesh back"
+        ]
+      },
+      {
+        "title": "Foundry ergonomic green monitor arm refurbished",
+        "brand": "Foundry",
+        "color": "green",
+        "price": 50,
+        "rating": 4.3,
+        "shipping_days": 4,
+        "condition": "refurbished",
+        "features": [
+          "ergonomic",
+          "easy clean",
+          "warehouse return"
+        ]
+      },
+      {
+        "title": "Foundry ergonomic green travel adapter",
+        "brand": "Foundry",
+        "color": "green",
+        "price": 57,
+        "rating": 4.6,
+        "shipping_days": 3,
+        "condition": "new",
+        "features": [
+          "easy clean",
+          "bundle discount"
+        ]
+      },
+      {
+        "title": "Vertex ergonomic green monitor arm budget",
+        "brand": "Vertex",
+        "color": "green",
+        "price": 48,
+        "rating": 3.6,
+        "shipping_days": 3,
+        "condition": "new",
+        "features": [
+          "ergonomic",
+          "budget shell"
+        ]
+      }
+    ]
+  }
+]

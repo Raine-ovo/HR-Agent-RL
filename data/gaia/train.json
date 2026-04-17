@@ -1,0 +1,3602 @@
+[
+  {
+    "task_id": "gaia_0001",
+    "question": "What is the capital of Japan?",
+    "answer": "Tokyo",
+    "tool_context": {
+      "search": {
+        "capital of japan": "Tokyo is the capital of Japan."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0002",
+    "question": "Name the capital city of Japan.",
+    "answer": "Tokyo",
+    "tool_context": {
+      "search": {
+        "capital of japan": "Tokyo is the capital of Japan."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0003",
+    "question": "Which city is the capital of Japan?",
+    "answer": "Tokyo",
+    "tool_context": {
+      "search": {
+        "capital of japan": "Tokyo is the capital of Japan."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0004",
+    "question": "Identify the capital of Japan.",
+    "answer": "Tokyo",
+    "tool_context": {
+      "search": {
+        "capital of japan": "Tokyo is the capital of Japan."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0005",
+    "question": "For the country Japan, what is its capital?",
+    "answer": "Tokyo",
+    "tool_context": {
+      "search": {
+        "capital of japan": "Tokyo is the capital of Japan."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0006",
+    "question": "Tell me the capital of Japan.",
+    "answer": "Tokyo",
+    "tool_context": {
+      "search": {
+        "capital of japan": "Tokyo is the capital of Japan."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0007",
+    "question": "What is the capital of France?",
+    "answer": "Paris",
+    "tool_context": {
+      "search": {
+        "capital of france": "Paris is the capital of France."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0008",
+    "question": "Name the capital city of France.",
+    "answer": "Paris",
+    "tool_context": {
+      "search": {
+        "capital of france": "Paris is the capital of France."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0009",
+    "question": "Which city is the capital of France?",
+    "answer": "Paris",
+    "tool_context": {
+      "search": {
+        "capital of france": "Paris is the capital of France."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0010",
+    "question": "Identify the capital of France.",
+    "answer": "Paris",
+    "tool_context": {
+      "search": {
+        "capital of france": "Paris is the capital of France."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0011",
+    "question": "For the country France, what is its capital?",
+    "answer": "Paris",
+    "tool_context": {
+      "search": {
+        "capital of france": "Paris is the capital of France."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0012",
+    "question": "Tell me the capital of France.",
+    "answer": "Paris",
+    "tool_context": {
+      "search": {
+        "capital of france": "Paris is the capital of France."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0013",
+    "question": "What is the capital of Germany?",
+    "answer": "Berlin",
+    "tool_context": {
+      "search": {
+        "capital of germany": "Berlin is the capital of Germany."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0014",
+    "question": "Name the capital city of Germany.",
+    "answer": "Berlin",
+    "tool_context": {
+      "search": {
+        "capital of germany": "Berlin is the capital of Germany."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0015",
+    "question": "Which city is the capital of Germany?",
+    "answer": "Berlin",
+    "tool_context": {
+      "search": {
+        "capital of germany": "Berlin is the capital of Germany."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0016",
+    "question": "Identify the capital of Germany.",
+    "answer": "Berlin",
+    "tool_context": {
+      "search": {
+        "capital of germany": "Berlin is the capital of Germany."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0017",
+    "question": "For the country Germany, what is its capital?",
+    "answer": "Berlin",
+    "tool_context": {
+      "search": {
+        "capital of germany": "Berlin is the capital of Germany."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0018",
+    "question": "Tell me the capital of Germany.",
+    "answer": "Berlin",
+    "tool_context": {
+      "search": {
+        "capital of germany": "Berlin is the capital of Germany."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0019",
+    "question": "What is the capital of Italy?",
+    "answer": "Rome",
+    "tool_context": {
+      "search": {
+        "capital of italy": "Rome is the capital of Italy."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0020",
+    "question": "Name the capital city of Italy.",
+    "answer": "Rome",
+    "tool_context": {
+      "search": {
+        "capital of italy": "Rome is the capital of Italy."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0021",
+    "question": "Which city is the capital of Italy?",
+    "answer": "Rome",
+    "tool_context": {
+      "search": {
+        "capital of italy": "Rome is the capital of Italy."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0022",
+    "question": "Identify the capital of Italy.",
+    "answer": "Rome",
+    "tool_context": {
+      "search": {
+        "capital of italy": "Rome is the capital of Italy."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0023",
+    "question": "For the country Italy, what is its capital?",
+    "answer": "Rome",
+    "tool_context": {
+      "search": {
+        "capital of italy": "Rome is the capital of Italy."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0024",
+    "question": "Tell me the capital of Italy.",
+    "answer": "Rome",
+    "tool_context": {
+      "search": {
+        "capital of italy": "Rome is the capital of Italy."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0025",
+    "question": "What is the capital of Canada?",
+    "answer": "Ottawa",
+    "tool_context": {
+      "search": {
+        "capital of canada": "Ottawa is the capital of Canada."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0026",
+    "question": "Name the capital city of Canada.",
+    "answer": "Ottawa",
+    "tool_context": {
+      "search": {
+        "capital of canada": "Ottawa is the capital of Canada."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0027",
+    "question": "Which city is the capital of Canada?",
+    "answer": "Ottawa",
+    "tool_context": {
+      "search": {
+        "capital of canada": "Ottawa is the capital of Canada."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0028",
+    "question": "Identify the capital of Canada.",
+    "answer": "Ottawa",
+    "tool_context": {
+      "search": {
+        "capital of canada": "Ottawa is the capital of Canada."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0029",
+    "question": "For the country Canada, what is its capital?",
+    "answer": "Ottawa",
+    "tool_context": {
+      "search": {
+        "capital of canada": "Ottawa is the capital of Canada."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0030",
+    "question": "Tell me the capital of Canada.",
+    "answer": "Ottawa",
+    "tool_context": {
+      "search": {
+        "capital of canada": "Ottawa is the capital of Canada."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0031",
+    "question": "What is the capital of Australia?",
+    "answer": "Canberra",
+    "tool_context": {
+      "search": {
+        "capital of australia": "Canberra is the capital of Australia."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0032",
+    "question": "Name the capital city of Australia.",
+    "answer": "Canberra",
+    "tool_context": {
+      "search": {
+        "capital of australia": "Canberra is the capital of Australia."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0033",
+    "question": "Which city is the capital of Australia?",
+    "answer": "Canberra",
+    "tool_context": {
+      "search": {
+        "capital of australia": "Canberra is the capital of Australia."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0034",
+    "question": "Identify the capital of Australia.",
+    "answer": "Canberra",
+    "tool_context": {
+      "search": {
+        "capital of australia": "Canberra is the capital of Australia."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0035",
+    "question": "For the country Australia, what is its capital?",
+    "answer": "Canberra",
+    "tool_context": {
+      "search": {
+        "capital of australia": "Canberra is the capital of Australia."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0036",
+    "question": "Tell me the capital of Australia.",
+    "answer": "Canberra",
+    "tool_context": {
+      "search": {
+        "capital of australia": "Canberra is the capital of Australia."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0037",
+    "question": "What is the capital of Brazil?",
+    "answer": "Brasilia",
+    "tool_context": {
+      "search": {
+        "capital of brazil": "Brasilia is the capital of Brazil."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0038",
+    "question": "Name the capital city of Brazil.",
+    "answer": "Brasilia",
+    "tool_context": {
+      "search": {
+        "capital of brazil": "Brasilia is the capital of Brazil."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0039",
+    "question": "Which city is the capital of Brazil?",
+    "answer": "Brasilia",
+    "tool_context": {
+      "search": {
+        "capital of brazil": "Brasilia is the capital of Brazil."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0040",
+    "question": "Identify the capital of Brazil.",
+    "answer": "Brasilia",
+    "tool_context": {
+      "search": {
+        "capital of brazil": "Brasilia is the capital of Brazil."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0041",
+    "question": "For the country Brazil, what is its capital?",
+    "answer": "Brasilia",
+    "tool_context": {
+      "search": {
+        "capital of brazil": "Brasilia is the capital of Brazil."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0042",
+    "question": "Tell me the capital of Brazil.",
+    "answer": "Brasilia",
+    "tool_context": {
+      "search": {
+        "capital of brazil": "Brasilia is the capital of Brazil."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0043",
+    "question": "What is the capital of Spain?",
+    "answer": "Madrid",
+    "tool_context": {
+      "search": {
+        "capital of spain": "Madrid is the capital of Spain."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0044",
+    "question": "Name the capital city of Spain.",
+    "answer": "Madrid",
+    "tool_context": {
+      "search": {
+        "capital of spain": "Madrid is the capital of Spain."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0045",
+    "question": "Which city is the capital of Spain?",
+    "answer": "Madrid",
+    "tool_context": {
+      "search": {
+        "capital of spain": "Madrid is the capital of Spain."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0046",
+    "question": "Identify the capital of Spain.",
+    "answer": "Madrid",
+    "tool_context": {
+      "search": {
+        "capital of spain": "Madrid is the capital of Spain."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0047",
+    "question": "For the country Spain, what is its capital?",
+    "answer": "Madrid",
+    "tool_context": {
+      "search": {
+        "capital of spain": "Madrid is the capital of Spain."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0048",
+    "question": "Tell me the capital of Spain.",
+    "answer": "Madrid",
+    "tool_context": {
+      "search": {
+        "capital of spain": "Madrid is the capital of Spain."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0049",
+    "question": "What is the capital of Portugal?",
+    "answer": "Lisbon",
+    "tool_context": {
+      "search": {
+        "capital of portugal": "Lisbon is the capital of Portugal."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0050",
+    "question": "Name the capital city of Portugal.",
+    "answer": "Lisbon",
+    "tool_context": {
+      "search": {
+        "capital of portugal": "Lisbon is the capital of Portugal."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0051",
+    "question": "Which city is the capital of Portugal?",
+    "answer": "Lisbon",
+    "tool_context": {
+      "search": {
+        "capital of portugal": "Lisbon is the capital of Portugal."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0052",
+    "question": "Identify the capital of Portugal.",
+    "answer": "Lisbon",
+    "tool_context": {
+      "search": {
+        "capital of portugal": "Lisbon is the capital of Portugal."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0053",
+    "question": "For the country Portugal, what is its capital?",
+    "answer": "Lisbon",
+    "tool_context": {
+      "search": {
+        "capital of portugal": "Lisbon is the capital of Portugal."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0054",
+    "question": "Tell me the capital of Portugal.",
+    "answer": "Lisbon",
+    "tool_context": {
+      "search": {
+        "capital of portugal": "Lisbon is the capital of Portugal."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0055",
+    "question": "What is the capital of India?",
+    "answer": "New Delhi",
+    "tool_context": {
+      "search": {
+        "capital of india": "New Delhi is the capital of India."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0056",
+    "question": "Name the capital city of India.",
+    "answer": "New Delhi",
+    "tool_context": {
+      "search": {
+        "capital of india": "New Delhi is the capital of India."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0057",
+    "question": "Which city is the capital of India?",
+    "answer": "New Delhi",
+    "tool_context": {
+      "search": {
+        "capital of india": "New Delhi is the capital of India."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0058",
+    "question": "Identify the capital of India.",
+    "answer": "New Delhi",
+    "tool_context": {
+      "search": {
+        "capital of india": "New Delhi is the capital of India."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0059",
+    "question": "For the country India, what is its capital?",
+    "answer": "New Delhi",
+    "tool_context": {
+      "search": {
+        "capital of india": "New Delhi is the capital of India."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0060",
+    "question": "Tell me the capital of India.",
+    "answer": "New Delhi",
+    "tool_context": {
+      "search": {
+        "capital of india": "New Delhi is the capital of India."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0061",
+    "question": "What is the capital of China?",
+    "answer": "Beijing",
+    "tool_context": {
+      "search": {
+        "capital of china": "Beijing is the capital of China."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0062",
+    "question": "Name the capital city of China.",
+    "answer": "Beijing",
+    "tool_context": {
+      "search": {
+        "capital of china": "Beijing is the capital of China."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0063",
+    "question": "Which city is the capital of China?",
+    "answer": "Beijing",
+    "tool_context": {
+      "search": {
+        "capital of china": "Beijing is the capital of China."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0064",
+    "question": "Identify the capital of China.",
+    "answer": "Beijing",
+    "tool_context": {
+      "search": {
+        "capital of china": "Beijing is the capital of China."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0065",
+    "question": "For the country China, what is its capital?",
+    "answer": "Beijing",
+    "tool_context": {
+      "search": {
+        "capital of china": "Beijing is the capital of China."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0066",
+    "question": "Tell me the capital of China.",
+    "answer": "Beijing",
+    "tool_context": {
+      "search": {
+        "capital of china": "Beijing is the capital of China."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0067",
+    "question": "What is the capital of South Korea?",
+    "answer": "Seoul",
+    "tool_context": {
+      "search": {
+        "capital of south korea": "Seoul is the capital of South Korea."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0068",
+    "question": "Name the capital city of South Korea.",
+    "answer": "Seoul",
+    "tool_context": {
+      "search": {
+        "capital of south korea": "Seoul is the capital of South Korea."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0069",
+    "question": "Which city is the capital of South Korea?",
+    "answer": "Seoul",
+    "tool_context": {
+      "search": {
+        "capital of south korea": "Seoul is the capital of South Korea."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0070",
+    "question": "Identify the capital of South Korea.",
+    "answer": "Seoul",
+    "tool_context": {
+      "search": {
+        "capital of south korea": "Seoul is the capital of South Korea."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0071",
+    "question": "For the country South Korea, what is its capital?",
+    "answer": "Seoul",
+    "tool_context": {
+      "search": {
+        "capital of south korea": "Seoul is the capital of South Korea."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0072",
+    "question": "Tell me the capital of South Korea.",
+    "answer": "Seoul",
+    "tool_context": {
+      "search": {
+        "capital of south korea": "Seoul is the capital of South Korea."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0073",
+    "question": "What is the capital of Mexico?",
+    "answer": "Mexico City",
+    "tool_context": {
+      "search": {
+        "capital of mexico": "Mexico City is the capital of Mexico."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0074",
+    "question": "Name the capital city of Mexico.",
+    "answer": "Mexico City",
+    "tool_context": {
+      "search": {
+        "capital of mexico": "Mexico City is the capital of Mexico."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0075",
+    "question": "Which city is the capital of Mexico?",
+    "answer": "Mexico City",
+    "tool_context": {
+      "search": {
+        "capital of mexico": "Mexico City is the capital of Mexico."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0076",
+    "question": "Identify the capital of Mexico.",
+    "answer": "Mexico City",
+    "tool_context": {
+      "search": {
+        "capital of mexico": "Mexico City is the capital of Mexico."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0077",
+    "question": "For the country Mexico, what is its capital?",
+    "answer": "Mexico City",
+    "tool_context": {
+      "search": {
+        "capital of mexico": "Mexico City is the capital of Mexico."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0078",
+    "question": "Tell me the capital of Mexico.",
+    "answer": "Mexico City",
+    "tool_context": {
+      "search": {
+        "capital of mexico": "Mexico City is the capital of Mexico."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0079",
+    "question": "What is the capital of Argentina?",
+    "answer": "Buenos Aires",
+    "tool_context": {
+      "search": {
+        "capital of argentina": "Buenos Aires is the capital of Argentina."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0080",
+    "question": "Name the capital city of Argentina.",
+    "answer": "Buenos Aires",
+    "tool_context": {
+      "search": {
+        "capital of argentina": "Buenos Aires is the capital of Argentina."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0081",
+    "question": "Which city is the capital of Argentina?",
+    "answer": "Buenos Aires",
+    "tool_context": {
+      "search": {
+        "capital of argentina": "Buenos Aires is the capital of Argentina."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0082",
+    "question": "Identify the capital of Argentina.",
+    "answer": "Buenos Aires",
+    "tool_context": {
+      "search": {
+        "capital of argentina": "Buenos Aires is the capital of Argentina."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0083",
+    "question": "For the country Argentina, what is its capital?",
+    "answer": "Buenos Aires",
+    "tool_context": {
+      "search": {
+        "capital of argentina": "Buenos Aires is the capital of Argentina."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0084",
+    "question": "Tell me the capital of Argentina.",
+    "answer": "Buenos Aires",
+    "tool_context": {
+      "search": {
+        "capital of argentina": "Buenos Aires is the capital of Argentina."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0085",
+    "question": "What is the capital of Egypt?",
+    "answer": "Cairo",
+    "tool_context": {
+      "search": {
+        "capital of egypt": "Cairo is the capital of Egypt."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0086",
+    "question": "Name the capital city of Egypt.",
+    "answer": "Cairo",
+    "tool_context": {
+      "search": {
+        "capital of egypt": "Cairo is the capital of Egypt."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0087",
+    "question": "Which city is the capital of Egypt?",
+    "answer": "Cairo",
+    "tool_context": {
+      "search": {
+        "capital of egypt": "Cairo is the capital of Egypt."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0088",
+    "question": "Identify the capital of Egypt.",
+    "answer": "Cairo",
+    "tool_context": {
+      "search": {
+        "capital of egypt": "Cairo is the capital of Egypt."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0089",
+    "question": "For the country Egypt, what is its capital?",
+    "answer": "Cairo",
+    "tool_context": {
+      "search": {
+        "capital of egypt": "Cairo is the capital of Egypt."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0090",
+    "question": "Tell me the capital of Egypt.",
+    "answer": "Cairo",
+    "tool_context": {
+      "search": {
+        "capital of egypt": "Cairo is the capital of Egypt."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0091",
+    "question": "What is the capital of Kenya?",
+    "answer": "Nairobi",
+    "tool_context": {
+      "search": {
+        "capital of kenya": "Nairobi is the capital of Kenya."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0092",
+    "question": "Name the capital city of Kenya.",
+    "answer": "Nairobi",
+    "tool_context": {
+      "search": {
+        "capital of kenya": "Nairobi is the capital of Kenya."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0093",
+    "question": "Which city is the capital of Kenya?",
+    "answer": "Nairobi",
+    "tool_context": {
+      "search": {
+        "capital of kenya": "Nairobi is the capital of Kenya."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0094",
+    "question": "Identify the capital of Kenya.",
+    "answer": "Nairobi",
+    "tool_context": {
+      "search": {
+        "capital of kenya": "Nairobi is the capital of Kenya."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0095",
+    "question": "For the country Kenya, what is its capital?",
+    "answer": "Nairobi",
+    "tool_context": {
+      "search": {
+        "capital of kenya": "Nairobi is the capital of Kenya."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0096",
+    "question": "Tell me the capital of Kenya.",
+    "answer": "Nairobi",
+    "tool_context": {
+      "search": {
+        "capital of kenya": "Nairobi is the capital of Kenya."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0097",
+    "question": "What is the capital of Norway?",
+    "answer": "Oslo",
+    "tool_context": {
+      "search": {
+        "capital of norway": "Oslo is the capital of Norway."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0098",
+    "question": "Name the capital city of Norway.",
+    "answer": "Oslo",
+    "tool_context": {
+      "search": {
+        "capital of norway": "Oslo is the capital of Norway."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0099",
+    "question": "Which city is the capital of Norway?",
+    "answer": "Oslo",
+    "tool_context": {
+      "search": {
+        "capital of norway": "Oslo is the capital of Norway."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0100",
+    "question": "Identify the capital of Norway.",
+    "answer": "Oslo",
+    "tool_context": {
+      "search": {
+        "capital of norway": "Oslo is the capital of Norway."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0101",
+    "question": "For the country Norway, what is its capital?",
+    "answer": "Oslo",
+    "tool_context": {
+      "search": {
+        "capital of norway": "Oslo is the capital of Norway."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0102",
+    "question": "Tell me the capital of Norway.",
+    "answer": "Oslo",
+    "tool_context": {
+      "search": {
+        "capital of norway": "Oslo is the capital of Norway."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0103",
+    "question": "What is the capital of Sweden?",
+    "answer": "Stockholm",
+    "tool_context": {
+      "search": {
+        "capital of sweden": "Stockholm is the capital of Sweden."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0104",
+    "question": "Name the capital city of Sweden.",
+    "answer": "Stockholm",
+    "tool_context": {
+      "search": {
+        "capital of sweden": "Stockholm is the capital of Sweden."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0105",
+    "question": "Which city is the capital of Sweden?",
+    "answer": "Stockholm",
+    "tool_context": {
+      "search": {
+        "capital of sweden": "Stockholm is the capital of Sweden."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0106",
+    "question": "Identify the capital of Sweden.",
+    "answer": "Stockholm",
+    "tool_context": {
+      "search": {
+        "capital of sweden": "Stockholm is the capital of Sweden."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0107",
+    "question": "For the country Sweden, what is its capital?",
+    "answer": "Stockholm",
+    "tool_context": {
+      "search": {
+        "capital of sweden": "Stockholm is the capital of Sweden."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0108",
+    "question": "Tell me the capital of Sweden.",
+    "answer": "Stockholm",
+    "tool_context": {
+      "search": {
+        "capital of sweden": "Stockholm is the capital of Sweden."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0109",
+    "question": "What is the capital of Finland?",
+    "answer": "Helsinki",
+    "tool_context": {
+      "search": {
+        "capital of finland": "Helsinki is the capital of Finland."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0110",
+    "question": "Name the capital city of Finland.",
+    "answer": "Helsinki",
+    "tool_context": {
+      "search": {
+        "capital of finland": "Helsinki is the capital of Finland."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0111",
+    "question": "Which city is the capital of Finland?",
+    "answer": "Helsinki",
+    "tool_context": {
+      "search": {
+        "capital of finland": "Helsinki is the capital of Finland."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0112",
+    "question": "Identify the capital of Finland.",
+    "answer": "Helsinki",
+    "tool_context": {
+      "search": {
+        "capital of finland": "Helsinki is the capital of Finland."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0113",
+    "question": "For the country Finland, what is its capital?",
+    "answer": "Helsinki",
+    "tool_context": {
+      "search": {
+        "capital of finland": "Helsinki is the capital of Finland."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0114",
+    "question": "Tell me the capital of Finland.",
+    "answer": "Helsinki",
+    "tool_context": {
+      "search": {
+        "capital of finland": "Helsinki is the capital of Finland."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0115",
+    "question": "What is the capital of Poland?",
+    "answer": "Warsaw",
+    "tool_context": {
+      "search": {
+        "capital of poland": "Warsaw is the capital of Poland."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0116",
+    "question": "Name the capital city of Poland.",
+    "answer": "Warsaw",
+    "tool_context": {
+      "search": {
+        "capital of poland": "Warsaw is the capital of Poland."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0117",
+    "question": "Which city is the capital of Poland?",
+    "answer": "Warsaw",
+    "tool_context": {
+      "search": {
+        "capital of poland": "Warsaw is the capital of Poland."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0118",
+    "question": "Identify the capital of Poland.",
+    "answer": "Warsaw",
+    "tool_context": {
+      "search": {
+        "capital of poland": "Warsaw is the capital of Poland."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0119",
+    "question": "For the country Poland, what is its capital?",
+    "answer": "Warsaw",
+    "tool_context": {
+      "search": {
+        "capital of poland": "Warsaw is the capital of Poland."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0120",
+    "question": "Tell me the capital of Poland.",
+    "answer": "Warsaw",
+    "tool_context": {
+      "search": {
+        "capital of poland": "Warsaw is the capital of Poland."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0121",
+    "question": "What is the capital of Greece?",
+    "answer": "Athens",
+    "tool_context": {
+      "search": {
+        "capital of greece": "Athens is the capital of Greece."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0122",
+    "question": "Name the capital city of Greece.",
+    "answer": "Athens",
+    "tool_context": {
+      "search": {
+        "capital of greece": "Athens is the capital of Greece."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0123",
+    "question": "Which city is the capital of Greece?",
+    "answer": "Athens",
+    "tool_context": {
+      "search": {
+        "capital of greece": "Athens is the capital of Greece."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0124",
+    "question": "Identify the capital of Greece.",
+    "answer": "Athens",
+    "tool_context": {
+      "search": {
+        "capital of greece": "Athens is the capital of Greece."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0125",
+    "question": "For the country Greece, what is its capital?",
+    "answer": "Athens",
+    "tool_context": {
+      "search": {
+        "capital of greece": "Athens is the capital of Greece."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0126",
+    "question": "Tell me the capital of Greece.",
+    "answer": "Athens",
+    "tool_context": {
+      "search": {
+        "capital of greece": "Athens is the capital of Greece."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0127",
+    "question": "What is the capital of Turkey?",
+    "answer": "Ankara",
+    "tool_context": {
+      "search": {
+        "capital of turkey": "Ankara is the capital of Turkey."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0128",
+    "question": "Name the capital city of Turkey.",
+    "answer": "Ankara",
+    "tool_context": {
+      "search": {
+        "capital of turkey": "Ankara is the capital of Turkey."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0129",
+    "question": "Which city is the capital of Turkey?",
+    "answer": "Ankara",
+    "tool_context": {
+      "search": {
+        "capital of turkey": "Ankara is the capital of Turkey."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0130",
+    "question": "Identify the capital of Turkey.",
+    "answer": "Ankara",
+    "tool_context": {
+      "search": {
+        "capital of turkey": "Ankara is the capital of Turkey."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0131",
+    "question": "For the country Turkey, what is its capital?",
+    "answer": "Ankara",
+    "tool_context": {
+      "search": {
+        "capital of turkey": "Ankara is the capital of Turkey."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0132",
+    "question": "Tell me the capital of Turkey.",
+    "answer": "Ankara",
+    "tool_context": {
+      "search": {
+        "capital of turkey": "Ankara is the capital of Turkey."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0133",
+    "question": "What is the capital of Thailand?",
+    "answer": "Bangkok",
+    "tool_context": {
+      "search": {
+        "capital of thailand": "Bangkok is the capital of Thailand."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0134",
+    "question": "Name the capital city of Thailand.",
+    "answer": "Bangkok",
+    "tool_context": {
+      "search": {
+        "capital of thailand": "Bangkok is the capital of Thailand."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0135",
+    "question": "Which city is the capital of Thailand?",
+    "answer": "Bangkok",
+    "tool_context": {
+      "search": {
+        "capital of thailand": "Bangkok is the capital of Thailand."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0136",
+    "question": "Identify the capital of Thailand.",
+    "answer": "Bangkok",
+    "tool_context": {
+      "search": {
+        "capital of thailand": "Bangkok is the capital of Thailand."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0137",
+    "question": "For the country Thailand, what is its capital?",
+    "answer": "Bangkok",
+    "tool_context": {
+      "search": {
+        "capital of thailand": "Bangkok is the capital of Thailand."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0138",
+    "question": "Tell me the capital of Thailand.",
+    "answer": "Bangkok",
+    "tool_context": {
+      "search": {
+        "capital of thailand": "Bangkok is the capital of Thailand."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0139",
+    "question": "What is the capital of Vietnam?",
+    "answer": "Hanoi",
+    "tool_context": {
+      "search": {
+        "capital of vietnam": "Hanoi is the capital of Vietnam."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0140",
+    "question": "Name the capital city of Vietnam.",
+    "answer": "Hanoi",
+    "tool_context": {
+      "search": {
+        "capital of vietnam": "Hanoi is the capital of Vietnam."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0141",
+    "question": "Which city is the capital of Vietnam?",
+    "answer": "Hanoi",
+    "tool_context": {
+      "search": {
+        "capital of vietnam": "Hanoi is the capital of Vietnam."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0142",
+    "question": "Identify the capital of Vietnam.",
+    "answer": "Hanoi",
+    "tool_context": {
+      "search": {
+        "capital of vietnam": "Hanoi is the capital of Vietnam."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0143",
+    "question": "For the country Vietnam, what is its capital?",
+    "answer": "Hanoi",
+    "tool_context": {
+      "search": {
+        "capital of vietnam": "Hanoi is the capital of Vietnam."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0144",
+    "question": "Tell me the capital of Vietnam.",
+    "answer": "Hanoi",
+    "tool_context": {
+      "search": {
+        "capital of vietnam": "Hanoi is the capital of Vietnam."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0145",
+    "question": "What is the capital of Indonesia?",
+    "answer": "Jakarta",
+    "tool_context": {
+      "search": {
+        "capital of indonesia": "Jakarta is the capital of Indonesia."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0146",
+    "question": "Name the capital city of Indonesia.",
+    "answer": "Jakarta",
+    "tool_context": {
+      "search": {
+        "capital of indonesia": "Jakarta is the capital of Indonesia."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0147",
+    "question": "Which city is the capital of Indonesia?",
+    "answer": "Jakarta",
+    "tool_context": {
+      "search": {
+        "capital of indonesia": "Jakarta is the capital of Indonesia."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0148",
+    "question": "Identify the capital of Indonesia.",
+    "answer": "Jakarta",
+    "tool_context": {
+      "search": {
+        "capital of indonesia": "Jakarta is the capital of Indonesia."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0149",
+    "question": "For the country Indonesia, what is its capital?",
+    "answer": "Jakarta",
+    "tool_context": {
+      "search": {
+        "capital of indonesia": "Jakarta is the capital of Indonesia."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0150",
+    "question": "Tell me the capital of Indonesia.",
+    "answer": "Jakarta",
+    "tool_context": {
+      "search": {
+        "capital of indonesia": "Jakarta is the capital of Indonesia."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0151",
+    "question": "What is the capital of Philippines?",
+    "answer": "Manila",
+    "tool_context": {
+      "search": {
+        "capital of philippines": "Manila is the capital of Philippines."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0152",
+    "question": "Name the capital city of Philippines.",
+    "answer": "Manila",
+    "tool_context": {
+      "search": {
+        "capital of philippines": "Manila is the capital of Philippines."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0153",
+    "question": "Which city is the capital of Philippines?",
+    "answer": "Manila",
+    "tool_context": {
+      "search": {
+        "capital of philippines": "Manila is the capital of Philippines."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0154",
+    "question": "Identify the capital of Philippines.",
+    "answer": "Manila",
+    "tool_context": {
+      "search": {
+        "capital of philippines": "Manila is the capital of Philippines."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0155",
+    "question": "For the country Philippines, what is its capital?",
+    "answer": "Manila",
+    "tool_context": {
+      "search": {
+        "capital of philippines": "Manila is the capital of Philippines."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0156",
+    "question": "Tell me the capital of Philippines.",
+    "answer": "Manila",
+    "tool_context": {
+      "search": {
+        "capital of philippines": "Manila is the capital of Philippines."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0157",
+    "question": "What is the capital of Saudi Arabia?",
+    "answer": "Riyadh",
+    "tool_context": {
+      "search": {
+        "capital of saudi arabia": "Riyadh is the capital of Saudi Arabia."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0158",
+    "question": "Name the capital city of Saudi Arabia.",
+    "answer": "Riyadh",
+    "tool_context": {
+      "search": {
+        "capital of saudi arabia": "Riyadh is the capital of Saudi Arabia."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0159",
+    "question": "Which city is the capital of Saudi Arabia?",
+    "answer": "Riyadh",
+    "tool_context": {
+      "search": {
+        "capital of saudi arabia": "Riyadh is the capital of Saudi Arabia."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0160",
+    "question": "Identify the capital of Saudi Arabia.",
+    "answer": "Riyadh",
+    "tool_context": {
+      "search": {
+        "capital of saudi arabia": "Riyadh is the capital of Saudi Arabia."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0161",
+    "question": "For the country Saudi Arabia, what is its capital?",
+    "answer": "Riyadh",
+    "tool_context": {
+      "search": {
+        "capital of saudi arabia": "Riyadh is the capital of Saudi Arabia."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0162",
+    "question": "Tell me the capital of Saudi Arabia.",
+    "answer": "Riyadh",
+    "tool_context": {
+      "search": {
+        "capital of saudi arabia": "Riyadh is the capital of Saudi Arabia."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0163",
+    "question": "What is the capital of United Arab Emirates?",
+    "answer": "Abu Dhabi",
+    "tool_context": {
+      "search": {
+        "capital of united arab emirates": "Abu Dhabi is the capital of United Arab Emirates."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0164",
+    "question": "Name the capital city of United Arab Emirates.",
+    "answer": "Abu Dhabi",
+    "tool_context": {
+      "search": {
+        "capital of united arab emirates": "Abu Dhabi is the capital of United Arab Emirates."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0165",
+    "question": "Which city is the capital of United Arab Emirates?",
+    "answer": "Abu Dhabi",
+    "tool_context": {
+      "search": {
+        "capital of united arab emirates": "Abu Dhabi is the capital of United Arab Emirates."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0166",
+    "question": "Identify the capital of United Arab Emirates.",
+    "answer": "Abu Dhabi",
+    "tool_context": {
+      "search": {
+        "capital of united arab emirates": "Abu Dhabi is the capital of United Arab Emirates."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0167",
+    "question": "For the country United Arab Emirates, what is its capital?",
+    "answer": "Abu Dhabi",
+    "tool_context": {
+      "search": {
+        "capital of united arab emirates": "Abu Dhabi is the capital of United Arab Emirates."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0168",
+    "question": "Tell me the capital of United Arab Emirates.",
+    "answer": "Abu Dhabi",
+    "tool_context": {
+      "search": {
+        "capital of united arab emirates": "Abu Dhabi is the capital of United Arab Emirates."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0169",
+    "question": "What is the capital of South Africa?",
+    "answer": "Pretoria",
+    "tool_context": {
+      "search": {
+        "capital of south africa": "Pretoria is the capital of South Africa."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0170",
+    "question": "Name the capital city of South Africa.",
+    "answer": "Pretoria",
+    "tool_context": {
+      "search": {
+        "capital of south africa": "Pretoria is the capital of South Africa."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0171",
+    "question": "Which city is the capital of South Africa?",
+    "answer": "Pretoria",
+    "tool_context": {
+      "search": {
+        "capital of south africa": "Pretoria is the capital of South Africa."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0172",
+    "question": "Identify the capital of South Africa.",
+    "answer": "Pretoria",
+    "tool_context": {
+      "search": {
+        "capital of south africa": "Pretoria is the capital of South Africa."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0173",
+    "question": "For the country South Africa, what is its capital?",
+    "answer": "Pretoria",
+    "tool_context": {
+      "search": {
+        "capital of south africa": "Pretoria is the capital of South Africa."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0174",
+    "question": "Tell me the capital of South Africa.",
+    "answer": "Pretoria",
+    "tool_context": {
+      "search": {
+        "capital of south africa": "Pretoria is the capital of South Africa."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0175",
+    "question": "What is the capital of Netherlands?",
+    "answer": "Amsterdam",
+    "tool_context": {
+      "search": {
+        "capital of netherlands": "Amsterdam is the capital of Netherlands."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0176",
+    "question": "Name the capital city of Netherlands.",
+    "answer": "Amsterdam",
+    "tool_context": {
+      "search": {
+        "capital of netherlands": "Amsterdam is the capital of Netherlands."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0177",
+    "question": "Which city is the capital of Netherlands?",
+    "answer": "Amsterdam",
+    "tool_context": {
+      "search": {
+        "capital of netherlands": "Amsterdam is the capital of Netherlands."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0178",
+    "question": "Identify the capital of Netherlands.",
+    "answer": "Amsterdam",
+    "tool_context": {
+      "search": {
+        "capital of netherlands": "Amsterdam is the capital of Netherlands."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0179",
+    "question": "For the country Netherlands, what is its capital?",
+    "answer": "Amsterdam",
+    "tool_context": {
+      "search": {
+        "capital of netherlands": "Amsterdam is the capital of Netherlands."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0180",
+    "question": "Tell me the capital of Netherlands.",
+    "answer": "Amsterdam",
+    "tool_context": {
+      "search": {
+        "capital of netherlands": "Amsterdam is the capital of Netherlands."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0181",
+    "question": "What is the capital of Belgium?",
+    "answer": "Brussels",
+    "tool_context": {
+      "search": {
+        "capital of belgium": "Brussels is the capital of Belgium."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0182",
+    "question": "Name the capital city of Belgium.",
+    "answer": "Brussels",
+    "tool_context": {
+      "search": {
+        "capital of belgium": "Brussels is the capital of Belgium."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0183",
+    "question": "Which city is the capital of Belgium?",
+    "answer": "Brussels",
+    "tool_context": {
+      "search": {
+        "capital of belgium": "Brussels is the capital of Belgium."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0184",
+    "question": "Identify the capital of Belgium.",
+    "answer": "Brussels",
+    "tool_context": {
+      "search": {
+        "capital of belgium": "Brussels is the capital of Belgium."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0185",
+    "question": "For the country Belgium, what is its capital?",
+    "answer": "Brussels",
+    "tool_context": {
+      "search": {
+        "capital of belgium": "Brussels is the capital of Belgium."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0186",
+    "question": "Tell me the capital of Belgium.",
+    "answer": "Brussels",
+    "tool_context": {
+      "search": {
+        "capital of belgium": "Brussels is the capital of Belgium."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0187",
+    "question": "What is the capital of Switzerland?",
+    "answer": "Bern",
+    "tool_context": {
+      "search": {
+        "capital of switzerland": "Bern is the capital of Switzerland."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0188",
+    "question": "Name the capital city of Switzerland.",
+    "answer": "Bern",
+    "tool_context": {
+      "search": {
+        "capital of switzerland": "Bern is the capital of Switzerland."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0189",
+    "question": "Which city is the capital of Switzerland?",
+    "answer": "Bern",
+    "tool_context": {
+      "search": {
+        "capital of switzerland": "Bern is the capital of Switzerland."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0190",
+    "question": "Identify the capital of Switzerland.",
+    "answer": "Bern",
+    "tool_context": {
+      "search": {
+        "capital of switzerland": "Bern is the capital of Switzerland."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0191",
+    "question": "For the country Switzerland, what is its capital?",
+    "answer": "Bern",
+    "tool_context": {
+      "search": {
+        "capital of switzerland": "Bern is the capital of Switzerland."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0192",
+    "question": "Tell me the capital of Switzerland.",
+    "answer": "Bern",
+    "tool_context": {
+      "search": {
+        "capital of switzerland": "Bern is the capital of Switzerland."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0193",
+    "question": "What is the capital of Austria?",
+    "answer": "Vienna",
+    "tool_context": {
+      "search": {
+        "capital of austria": "Vienna is the capital of Austria."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0194",
+    "question": "Name the capital city of Austria.",
+    "answer": "Vienna",
+    "tool_context": {
+      "search": {
+        "capital of austria": "Vienna is the capital of Austria."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0195",
+    "question": "Which city is the capital of Austria?",
+    "answer": "Vienna",
+    "tool_context": {
+      "search": {
+        "capital of austria": "Vienna is the capital of Austria."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0196",
+    "question": "Identify the capital of Austria.",
+    "answer": "Vienna",
+    "tool_context": {
+      "search": {
+        "capital of austria": "Vienna is the capital of Austria."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0197",
+    "question": "For the country Austria, what is its capital?",
+    "answer": "Vienna",
+    "tool_context": {
+      "search": {
+        "capital of austria": "Vienna is the capital of Austria."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0198",
+    "question": "Tell me the capital of Austria.",
+    "answer": "Vienna",
+    "tool_context": {
+      "search": {
+        "capital of austria": "Vienna is the capital of Austria."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0199",
+    "question": "What is the capital of Ireland?",
+    "answer": "Dublin",
+    "tool_context": {
+      "search": {
+        "capital of ireland": "Dublin is the capital of Ireland."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0200",
+    "question": "Name the capital city of Ireland.",
+    "answer": "Dublin",
+    "tool_context": {
+      "search": {
+        "capital of ireland": "Dublin is the capital of Ireland."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0201",
+    "question": "Which city is the capital of Ireland?",
+    "answer": "Dublin",
+    "tool_context": {
+      "search": {
+        "capital of ireland": "Dublin is the capital of Ireland."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0202",
+    "question": "Identify the capital of Ireland.",
+    "answer": "Dublin",
+    "tool_context": {
+      "search": {
+        "capital of ireland": "Dublin is the capital of Ireland."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0203",
+    "question": "For the country Ireland, what is its capital?",
+    "answer": "Dublin",
+    "tool_context": {
+      "search": {
+        "capital of ireland": "Dublin is the capital of Ireland."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0204",
+    "question": "Tell me the capital of Ireland.",
+    "answer": "Dublin",
+    "tool_context": {
+      "search": {
+        "capital of ireland": "Dublin is the capital of Ireland."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0205",
+    "question": "What is the capital of Czech Republic?",
+    "answer": "Prague",
+    "tool_context": {
+      "search": {
+        "capital of czech republic": "Prague is the capital of Czech Republic."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0206",
+    "question": "Name the capital city of Czech Republic.",
+    "answer": "Prague",
+    "tool_context": {
+      "search": {
+        "capital of czech republic": "Prague is the capital of Czech Republic."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0207",
+    "question": "Which city is the capital of Czech Republic?",
+    "answer": "Prague",
+    "tool_context": {
+      "search": {
+        "capital of czech republic": "Prague is the capital of Czech Republic."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0208",
+    "question": "Identify the capital of Czech Republic.",
+    "answer": "Prague",
+    "tool_context": {
+      "search": {
+        "capital of czech republic": "Prague is the capital of Czech Republic."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0209",
+    "question": "For the country Czech Republic, what is its capital?",
+    "answer": "Prague",
+    "tool_context": {
+      "search": {
+        "capital of czech republic": "Prague is the capital of Czech Republic."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0210",
+    "question": "Tell me the capital of Czech Republic.",
+    "answer": "Prague",
+    "tool_context": {
+      "search": {
+        "capital of czech republic": "Prague is the capital of Czech Republic."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0211",
+    "question": "What is the capital of Hungary?",
+    "answer": "Budapest",
+    "tool_context": {
+      "search": {
+        "capital of hungary": "Budapest is the capital of Hungary."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0212",
+    "question": "Name the capital city of Hungary.",
+    "answer": "Budapest",
+    "tool_context": {
+      "search": {
+        "capital of hungary": "Budapest is the capital of Hungary."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0213",
+    "question": "Which city is the capital of Hungary?",
+    "answer": "Budapest",
+    "tool_context": {
+      "search": {
+        "capital of hungary": "Budapest is the capital of Hungary."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0214",
+    "question": "Identify the capital of Hungary.",
+    "answer": "Budapest",
+    "tool_context": {
+      "search": {
+        "capital of hungary": "Budapest is the capital of Hungary."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0215",
+    "question": "For the country Hungary, what is its capital?",
+    "answer": "Budapest",
+    "tool_context": {
+      "search": {
+        "capital of hungary": "Budapest is the capital of Hungary."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0216",
+    "question": "Tell me the capital of Hungary.",
+    "answer": "Budapest",
+    "tool_context": {
+      "search": {
+        "capital of hungary": "Budapest is the capital of Hungary."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0217",
+    "question": "What is the capital of Romania?",
+    "answer": "Bucharest",
+    "tool_context": {
+      "search": {
+        "capital of romania": "Bucharest is the capital of Romania."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0218",
+    "question": "Name the capital city of Romania.",
+    "answer": "Bucharest",
+    "tool_context": {
+      "search": {
+        "capital of romania": "Bucharest is the capital of Romania."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0219",
+    "question": "Which city is the capital of Romania?",
+    "answer": "Bucharest",
+    "tool_context": {
+      "search": {
+        "capital of romania": "Bucharest is the capital of Romania."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0220",
+    "question": "Identify the capital of Romania.",
+    "answer": "Bucharest",
+    "tool_context": {
+      "search": {
+        "capital of romania": "Bucharest is the capital of Romania."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0221",
+    "question": "For the country Romania, what is its capital?",
+    "answer": "Bucharest",
+    "tool_context": {
+      "search": {
+        "capital of romania": "Bucharest is the capital of Romania."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0222",
+    "question": "Tell me the capital of Romania.",
+    "answer": "Bucharest",
+    "tool_context": {
+      "search": {
+        "capital of romania": "Bucharest is the capital of Romania."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0223",
+    "question": "What is the capital of Chile?",
+    "answer": "Santiago",
+    "tool_context": {
+      "search": {
+        "capital of chile": "Santiago is the capital of Chile."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0224",
+    "question": "Name the capital city of Chile.",
+    "answer": "Santiago",
+    "tool_context": {
+      "search": {
+        "capital of chile": "Santiago is the capital of Chile."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0225",
+    "question": "Which city is the capital of Chile?",
+    "answer": "Santiago",
+    "tool_context": {
+      "search": {
+        "capital of chile": "Santiago is the capital of Chile."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0226",
+    "question": "Identify the capital of Chile.",
+    "answer": "Santiago",
+    "tool_context": {
+      "search": {
+        "capital of chile": "Santiago is the capital of Chile."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0227",
+    "question": "For the country Chile, what is its capital?",
+    "answer": "Santiago",
+    "tool_context": {
+      "search": {
+        "capital of chile": "Santiago is the capital of Chile."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0228",
+    "question": "Tell me the capital of Chile.",
+    "answer": "Santiago",
+    "tool_context": {
+      "search": {
+        "capital of chile": "Santiago is the capital of Chile."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0229",
+    "question": "What is the capital of Peru?",
+    "answer": "Lima",
+    "tool_context": {
+      "search": {
+        "capital of peru": "Lima is the capital of Peru."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0230",
+    "question": "Name the capital city of Peru.",
+    "answer": "Lima",
+    "tool_context": {
+      "search": {
+        "capital of peru": "Lima is the capital of Peru."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0231",
+    "question": "Which city is the capital of Peru?",
+    "answer": "Lima",
+    "tool_context": {
+      "search": {
+        "capital of peru": "Lima is the capital of Peru."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0232",
+    "question": "Identify the capital of Peru.",
+    "answer": "Lima",
+    "tool_context": {
+      "search": {
+        "capital of peru": "Lima is the capital of Peru."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0233",
+    "question": "For the country Peru, what is its capital?",
+    "answer": "Lima",
+    "tool_context": {
+      "search": {
+        "capital of peru": "Lima is the capital of Peru."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0234",
+    "question": "Tell me the capital of Peru.",
+    "answer": "Lima",
+    "tool_context": {
+      "search": {
+        "capital of peru": "Lima is the capital of Peru."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0235",
+    "question": "What is the capital of Colombia?",
+    "answer": "Bogota",
+    "tool_context": {
+      "search": {
+        "capital of colombia": "Bogota is the capital of Colombia."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0236",
+    "question": "Name the capital city of Colombia.",
+    "answer": "Bogota",
+    "tool_context": {
+      "search": {
+        "capital of colombia": "Bogota is the capital of Colombia."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0237",
+    "question": "Which city is the capital of Colombia?",
+    "answer": "Bogota",
+    "tool_context": {
+      "search": {
+        "capital of colombia": "Bogota is the capital of Colombia."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0238",
+    "question": "Identify the capital of Colombia.",
+    "answer": "Bogota",
+    "tool_context": {
+      "search": {
+        "capital of colombia": "Bogota is the capital of Colombia."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0239",
+    "question": "For the country Colombia, what is its capital?",
+    "answer": "Bogota",
+    "tool_context": {
+      "search": {
+        "capital of colombia": "Bogota is the capital of Colombia."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0240",
+    "question": "Tell me the capital of Colombia.",
+    "answer": "Bogota",
+    "tool_context": {
+      "search": {
+        "capital of colombia": "Bogota is the capital of Colombia."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0241",
+    "question": "What is 11 multiplied by 3?",
+    "answer": "33",
+    "tool_context": {
+      "calculator": {
+        "11 * 3": "33"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0242",
+    "question": "What is 11 multiplied by 4?",
+    "answer": "44",
+    "tool_context": {
+      "calculator": {
+        "11 * 4": "44"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0243",
+    "question": "What is 11 multiplied by 5?",
+    "answer": "55",
+    "tool_context": {
+      "calculator": {
+        "11 * 5": "55"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0244",
+    "question": "What is 11 multiplied by 6?",
+    "answer": "66",
+    "tool_context": {
+      "calculator": {
+        "11 * 6": "66"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0245",
+    "question": "What is 11 multiplied by 7?",
+    "answer": "77",
+    "tool_context": {
+      "calculator": {
+        "11 * 7": "77"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0246",
+    "question": "What is 11 multiplied by 8?",
+    "answer": "88",
+    "tool_context": {
+      "calculator": {
+        "11 * 8": "88"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0247",
+    "question": "What is 11 multiplied by 9?",
+    "answer": "99",
+    "tool_context": {
+      "calculator": {
+        "11 * 9": "99"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0248",
+    "question": "What is 11 multiplied by 10?",
+    "answer": "110",
+    "tool_context": {
+      "calculator": {
+        "11 * 10": "110"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0249",
+    "question": "What is 11 multiplied by 11?",
+    "answer": "121",
+    "tool_context": {
+      "calculator": {
+        "11 * 11": "121"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0250",
+    "question": "What is 11 multiplied by 12?",
+    "answer": "132",
+    "tool_context": {
+      "calculator": {
+        "11 * 12": "132"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0251",
+    "question": "What is 12 multiplied by 3?",
+    "answer": "36",
+    "tool_context": {
+      "calculator": {
+        "12 * 3": "36"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0252",
+    "question": "What is 12 multiplied by 4?",
+    "answer": "48",
+    "tool_context": {
+      "calculator": {
+        "12 * 4": "48"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0253",
+    "question": "What is 12 multiplied by 5?",
+    "answer": "60",
+    "tool_context": {
+      "calculator": {
+        "12 * 5": "60"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0254",
+    "question": "What is 12 multiplied by 6?",
+    "answer": "72",
+    "tool_context": {
+      "calculator": {
+        "12 * 6": "72"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0255",
+    "question": "What is 12 multiplied by 7?",
+    "answer": "84",
+    "tool_context": {
+      "calculator": {
+        "12 * 7": "84"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0256",
+    "question": "What is 12 multiplied by 8?",
+    "answer": "96",
+    "tool_context": {
+      "calculator": {
+        "12 * 8": "96"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0257",
+    "question": "What is 12 multiplied by 9?",
+    "answer": "108",
+    "tool_context": {
+      "calculator": {
+        "12 * 9": "108"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0258",
+    "question": "What is 12 multiplied by 10?",
+    "answer": "120",
+    "tool_context": {
+      "calculator": {
+        "12 * 10": "120"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0259",
+    "question": "What is 12 multiplied by 11?",
+    "answer": "132",
+    "tool_context": {
+      "calculator": {
+        "12 * 11": "132"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0260",
+    "question": "What is 12 multiplied by 12?",
+    "answer": "144",
+    "tool_context": {
+      "calculator": {
+        "12 * 12": "144"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0261",
+    "question": "What is 13 multiplied by 3?",
+    "answer": "39",
+    "tool_context": {
+      "calculator": {
+        "13 * 3": "39"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0262",
+    "question": "What is 13 multiplied by 4?",
+    "answer": "52",
+    "tool_context": {
+      "calculator": {
+        "13 * 4": "52"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0263",
+    "question": "What is 13 multiplied by 5?",
+    "answer": "65",
+    "tool_context": {
+      "calculator": {
+        "13 * 5": "65"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0264",
+    "question": "What is 13 multiplied by 6?",
+    "answer": "78",
+    "tool_context": {
+      "calculator": {
+        "13 * 6": "78"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0265",
+    "question": "What is 13 multiplied by 7?",
+    "answer": "91",
+    "tool_context": {
+      "calculator": {
+        "13 * 7": "91"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0266",
+    "question": "What is 13 multiplied by 8?",
+    "answer": "104",
+    "tool_context": {
+      "calculator": {
+        "13 * 8": "104"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0267",
+    "question": "What is 13 multiplied by 9?",
+    "answer": "117",
+    "tool_context": {
+      "calculator": {
+        "13 * 9": "117"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0268",
+    "question": "What is 13 multiplied by 10?",
+    "answer": "130",
+    "tool_context": {
+      "calculator": {
+        "13 * 10": "130"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0269",
+    "question": "What is 13 multiplied by 11?",
+    "answer": "143",
+    "tool_context": {
+      "calculator": {
+        "13 * 11": "143"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0270",
+    "question": "What is 13 multiplied by 12?",
+    "answer": "156",
+    "tool_context": {
+      "calculator": {
+        "13 * 12": "156"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0271",
+    "question": "What is 14 multiplied by 3?",
+    "answer": "42",
+    "tool_context": {
+      "calculator": {
+        "14 * 3": "42"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0272",
+    "question": "What is 14 multiplied by 4?",
+    "answer": "56",
+    "tool_context": {
+      "calculator": {
+        "14 * 4": "56"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0273",
+    "question": "What is 14 multiplied by 5?",
+    "answer": "70",
+    "tool_context": {
+      "calculator": {
+        "14 * 5": "70"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0274",
+    "question": "What is 14 multiplied by 6?",
+    "answer": "84",
+    "tool_context": {
+      "calculator": {
+        "14 * 6": "84"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0275",
+    "question": "What is 14 multiplied by 7?",
+    "answer": "98",
+    "tool_context": {
+      "calculator": {
+        "14 * 7": "98"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0276",
+    "question": "What is 14 multiplied by 8?",
+    "answer": "112",
+    "tool_context": {
+      "calculator": {
+        "14 * 8": "112"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0277",
+    "question": "What is 14 multiplied by 9?",
+    "answer": "126",
+    "tool_context": {
+      "calculator": {
+        "14 * 9": "126"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0278",
+    "question": "What is 14 multiplied by 10?",
+    "answer": "140",
+    "tool_context": {
+      "calculator": {
+        "14 * 10": "140"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0279",
+    "question": "What is 14 multiplied by 11?",
+    "answer": "154",
+    "tool_context": {
+      "calculator": {
+        "14 * 11": "154"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0280",
+    "question": "What is 14 multiplied by 12?",
+    "answer": "168",
+    "tool_context": {
+      "calculator": {
+        "14 * 12": "168"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0281",
+    "question": "What is 15 multiplied by 3?",
+    "answer": "45",
+    "tool_context": {
+      "calculator": {
+        "15 * 3": "45"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0282",
+    "question": "What is 15 multiplied by 4?",
+    "answer": "60",
+    "tool_context": {
+      "calculator": {
+        "15 * 4": "60"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0283",
+    "question": "What is 15 multiplied by 5?",
+    "answer": "75",
+    "tool_context": {
+      "calculator": {
+        "15 * 5": "75"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0284",
+    "question": "What is 15 multiplied by 6?",
+    "answer": "90",
+    "tool_context": {
+      "calculator": {
+        "15 * 6": "90"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0285",
+    "question": "What is 15 multiplied by 7?",
+    "answer": "105",
+    "tool_context": {
+      "calculator": {
+        "15 * 7": "105"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0286",
+    "question": "What is 15 multiplied by 8?",
+    "answer": "120",
+    "tool_context": {
+      "calculator": {
+        "15 * 8": "120"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0287",
+    "question": "What is 15 multiplied by 9?",
+    "answer": "135",
+    "tool_context": {
+      "calculator": {
+        "15 * 9": "135"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0288",
+    "question": "What is 15 multiplied by 10?",
+    "answer": "150",
+    "tool_context": {
+      "calculator": {
+        "15 * 10": "150"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0289",
+    "question": "What is 15 multiplied by 11?",
+    "answer": "165",
+    "tool_context": {
+      "calculator": {
+        "15 * 11": "165"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0290",
+    "question": "What is 15 multiplied by 12?",
+    "answer": "180",
+    "tool_context": {
+      "calculator": {
+        "15 * 12": "180"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0291",
+    "question": "What is 16 multiplied by 3?",
+    "answer": "48",
+    "tool_context": {
+      "calculator": {
+        "16 * 3": "48"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0292",
+    "question": "What is 16 multiplied by 4?",
+    "answer": "64",
+    "tool_context": {
+      "calculator": {
+        "16 * 4": "64"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0293",
+    "question": "What is 16 multiplied by 5?",
+    "answer": "80",
+    "tool_context": {
+      "calculator": {
+        "16 * 5": "80"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0294",
+    "question": "What is 16 multiplied by 6?",
+    "answer": "96",
+    "tool_context": {
+      "calculator": {
+        "16 * 6": "96"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0295",
+    "question": "What is 16 multiplied by 7?",
+    "answer": "112",
+    "tool_context": {
+      "calculator": {
+        "16 * 7": "112"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0296",
+    "question": "What is 16 multiplied by 8?",
+    "answer": "128",
+    "tool_context": {
+      "calculator": {
+        "16 * 8": "128"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0297",
+    "question": "What is 16 multiplied by 9?",
+    "answer": "144",
+    "tool_context": {
+      "calculator": {
+        "16 * 9": "144"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0298",
+    "question": "What is 16 multiplied by 10?",
+    "answer": "160",
+    "tool_context": {
+      "calculator": {
+        "16 * 10": "160"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0299",
+    "question": "What is 16 multiplied by 11?",
+    "answer": "176",
+    "tool_context": {
+      "calculator": {
+        "16 * 11": "176"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0300",
+    "question": "What is 16 multiplied by 12?",
+    "answer": "192",
+    "tool_context": {
+      "calculator": {
+        "16 * 12": "192"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0301",
+    "question": "What is 17 multiplied by 3?",
+    "answer": "51",
+    "tool_context": {
+      "calculator": {
+        "17 * 3": "51"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0302",
+    "question": "What is 17 multiplied by 4?",
+    "answer": "68",
+    "tool_context": {
+      "calculator": {
+        "17 * 4": "68"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0303",
+    "question": "What is 17 multiplied by 5?",
+    "answer": "85",
+    "tool_context": {
+      "calculator": {
+        "17 * 5": "85"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0304",
+    "question": "What is 17 multiplied by 6?",
+    "answer": "102",
+    "tool_context": {
+      "calculator": {
+        "17 * 6": "102"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0305",
+    "question": "What is 17 multiplied by 7?",
+    "answer": "119",
+    "tool_context": {
+      "calculator": {
+        "17 * 7": "119"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0306",
+    "question": "What is 17 multiplied by 8?",
+    "answer": "136",
+    "tool_context": {
+      "calculator": {
+        "17 * 8": "136"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0307",
+    "question": "What is 17 multiplied by 9?",
+    "answer": "153",
+    "tool_context": {
+      "calculator": {
+        "17 * 9": "153"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0308",
+    "question": "What is 17 multiplied by 10?",
+    "answer": "170",
+    "tool_context": {
+      "calculator": {
+        "17 * 10": "170"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0309",
+    "question": "What is 17 multiplied by 11?",
+    "answer": "187",
+    "tool_context": {
+      "calculator": {
+        "17 * 11": "187"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0310",
+    "question": "What is 17 multiplied by 12?",
+    "answer": "204",
+    "tool_context": {
+      "calculator": {
+        "17 * 12": "204"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0311",
+    "question": "What is 18 multiplied by 3?",
+    "answer": "54",
+    "tool_context": {
+      "calculator": {
+        "18 * 3": "54"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0312",
+    "question": "What is 18 multiplied by 4?",
+    "answer": "72",
+    "tool_context": {
+      "calculator": {
+        "18 * 4": "72"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0313",
+    "question": "What is 18 multiplied by 5?",
+    "answer": "90",
+    "tool_context": {
+      "calculator": {
+        "18 * 5": "90"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0314",
+    "question": "What is 18 multiplied by 6?",
+    "answer": "108",
+    "tool_context": {
+      "calculator": {
+        "18 * 6": "108"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0315",
+    "question": "What is 18 multiplied by 7?",
+    "answer": "126",
+    "tool_context": {
+      "calculator": {
+        "18 * 7": "126"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0316",
+    "question": "What is 18 multiplied by 8?",
+    "answer": "144",
+    "tool_context": {
+      "calculator": {
+        "18 * 8": "144"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0317",
+    "question": "What is 18 multiplied by 9?",
+    "answer": "162",
+    "tool_context": {
+      "calculator": {
+        "18 * 9": "162"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0318",
+    "question": "What is 18 multiplied by 10?",
+    "answer": "180",
+    "tool_context": {
+      "calculator": {
+        "18 * 10": "180"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0319",
+    "question": "What is 18 multiplied by 11?",
+    "answer": "198",
+    "tool_context": {
+      "calculator": {
+        "18 * 11": "198"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0320",
+    "question": "What is 18 multiplied by 12?",
+    "answer": "216",
+    "tool_context": {
+      "calculator": {
+        "18 * 12": "216"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0321",
+    "question": "What is 19 multiplied by 3?",
+    "answer": "57",
+    "tool_context": {
+      "calculator": {
+        "19 * 3": "57"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0322",
+    "question": "What is 19 multiplied by 4?",
+    "answer": "76",
+    "tool_context": {
+      "calculator": {
+        "19 * 4": "76"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0323",
+    "question": "What is 19 multiplied by 5?",
+    "answer": "95",
+    "tool_context": {
+      "calculator": {
+        "19 * 5": "95"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0324",
+    "question": "What is 19 multiplied by 6?",
+    "answer": "114",
+    "tool_context": {
+      "calculator": {
+        "19 * 6": "114"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0325",
+    "question": "What is 19 multiplied by 7?",
+    "answer": "133",
+    "tool_context": {
+      "calculator": {
+        "19 * 7": "133"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0326",
+    "question": "What is 19 multiplied by 8?",
+    "answer": "152",
+    "tool_context": {
+      "calculator": {
+        "19 * 8": "152"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0327",
+    "question": "What is 19 multiplied by 9?",
+    "answer": "171",
+    "tool_context": {
+      "calculator": {
+        "19 * 9": "171"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0328",
+    "question": "What is 19 multiplied by 10?",
+    "answer": "190",
+    "tool_context": {
+      "calculator": {
+        "19 * 10": "190"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0329",
+    "question": "What is 19 multiplied by 11?",
+    "answer": "209",
+    "tool_context": {
+      "calculator": {
+        "19 * 11": "209"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0330",
+    "question": "What is 19 multiplied by 12?",
+    "answer": "228",
+    "tool_context": {
+      "calculator": {
+        "19 * 12": "228"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0331",
+    "question": "What is 20 multiplied by 3?",
+    "answer": "60",
+    "tool_context": {
+      "calculator": {
+        "20 * 3": "60"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0332",
+    "question": "What is 20 multiplied by 4?",
+    "answer": "80",
+    "tool_context": {
+      "calculator": {
+        "20 * 4": "80"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0333",
+    "question": "What is 20 multiplied by 5?",
+    "answer": "100",
+    "tool_context": {
+      "calculator": {
+        "20 * 5": "100"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0334",
+    "question": "What is 20 multiplied by 6?",
+    "answer": "120",
+    "tool_context": {
+      "calculator": {
+        "20 * 6": "120"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0335",
+    "question": "What is 20 multiplied by 7?",
+    "answer": "140",
+    "tool_context": {
+      "calculator": {
+        "20 * 7": "140"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0336",
+    "question": "What is 20 multiplied by 8?",
+    "answer": "160",
+    "tool_context": {
+      "calculator": {
+        "20 * 8": "160"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0337",
+    "question": "What is 20 multiplied by 9?",
+    "answer": "180",
+    "tool_context": {
+      "calculator": {
+        "20 * 9": "180"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0338",
+    "question": "What is 20 multiplied by 10?",
+    "answer": "200",
+    "tool_context": {
+      "calculator": {
+        "20 * 10": "200"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0339",
+    "question": "What is 20 multiplied by 11?",
+    "answer": "220",
+    "tool_context": {
+      "calculator": {
+        "20 * 11": "220"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0340",
+    "question": "What is 20 multiplied by 12?",
+    "answer": "240",
+    "tool_context": {
+      "calculator": {
+        "20 * 12": "240"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0341",
+    "question": "What is 21 multiplied by 3?",
+    "answer": "63",
+    "tool_context": {
+      "calculator": {
+        "21 * 3": "63"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0342",
+    "question": "What is 21 multiplied by 4?",
+    "answer": "84",
+    "tool_context": {
+      "calculator": {
+        "21 * 4": "84"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0343",
+    "question": "What is 21 multiplied by 5?",
+    "answer": "105",
+    "tool_context": {
+      "calculator": {
+        "21 * 5": "105"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0344",
+    "question": "What is 21 multiplied by 6?",
+    "answer": "126",
+    "tool_context": {
+      "calculator": {
+        "21 * 6": "126"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0345",
+    "question": "What is 21 multiplied by 7?",
+    "answer": "147",
+    "tool_context": {
+      "calculator": {
+        "21 * 7": "147"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0346",
+    "question": "What is 21 multiplied by 8?",
+    "answer": "168",
+    "tool_context": {
+      "calculator": {
+        "21 * 8": "168"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0347",
+    "question": "What is 21 multiplied by 9?",
+    "answer": "189",
+    "tool_context": {
+      "calculator": {
+        "21 * 9": "189"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0348",
+    "question": "What is 21 multiplied by 10?",
+    "answer": "210",
+    "tool_context": {
+      "calculator": {
+        "21 * 10": "210"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0349",
+    "question": "What is 21 multiplied by 11?",
+    "answer": "231",
+    "tool_context": {
+      "calculator": {
+        "21 * 11": "231"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0350",
+    "question": "What is 21 multiplied by 12?",
+    "answer": "252",
+    "tool_context": {
+      "calculator": {
+        "21 * 12": "252"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0351",
+    "question": "What is 22 multiplied by 3?",
+    "answer": "66",
+    "tool_context": {
+      "calculator": {
+        "22 * 3": "66"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0352",
+    "question": "What is 22 multiplied by 4?",
+    "answer": "88",
+    "tool_context": {
+      "calculator": {
+        "22 * 4": "88"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0353",
+    "question": "What is 22 multiplied by 5?",
+    "answer": "110",
+    "tool_context": {
+      "calculator": {
+        "22 * 5": "110"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0354",
+    "question": "What is 22 multiplied by 6?",
+    "answer": "132",
+    "tool_context": {
+      "calculator": {
+        "22 * 6": "132"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0355",
+    "question": "What is 22 multiplied by 7?",
+    "answer": "154",
+    "tool_context": {
+      "calculator": {
+        "22 * 7": "154"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0356",
+    "question": "What is 22 multiplied by 8?",
+    "answer": "176",
+    "tool_context": {
+      "calculator": {
+        "22 * 8": "176"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0357",
+    "question": "What is 22 multiplied by 9?",
+    "answer": "198",
+    "tool_context": {
+      "calculator": {
+        "22 * 9": "198"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0358",
+    "question": "What is 22 multiplied by 10?",
+    "answer": "220",
+    "tool_context": {
+      "calculator": {
+        "22 * 10": "220"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0359",
+    "question": "What is 22 multiplied by 11?",
+    "answer": "242",
+    "tool_context": {
+      "calculator": {
+        "22 * 11": "242"
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0360",
+    "question": "What is 22 multiplied by 12?",
+    "answer": "264",
+    "tool_context": {
+      "calculator": {
+        "22 * 12": "264"
+      }
+    }
+  }
+]

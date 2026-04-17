@@ -1,0 +1,1 @@
+"""WebShop environment package marker."""

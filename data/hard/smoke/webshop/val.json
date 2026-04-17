@@ -1,0 +1,210 @@
+[
+  {
+    "task_id": "ws_hard_0007",
+    "goal": "Buy a noise cancelling headphones for a demanding customer. It must be black, stay within $61, have rating >= 4.2, arrive within 2 days, and must not be refurbished. Search, inspect the candidate details, add the correct item to cart, and only then finish the order.",
+    "query": "noise cancelling headphones",
+    "target_item": "Nimbus ergonomic black noise cancelling headphones",
+    "search_queries": [
+      "noise cancelling headphones",
+      "black noise cancelling headphones",
+      "Nimbus black noise cancelling headphones",
+      "ergonomic black noise cancelling headphones"
+    ],
+    "constraints": {
+      "required_color": "black",
+      "required_brand": "Nimbus",
+      "max_price": 61,
+      "min_rating": 4.2,
+      "max_shipping_days": 2,
+      "forbidden_condition": "refurbished"
+    },
+    "catalog": [
+      {
+        "title": "Nimbus ergonomic black noise cancelling headphones pro",
+        "brand": "Nimbus",
+        "color": "black",
+        "price": 85,
+        "rating": 4.6,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "ergonomic",
+          "dual mode",
+          "premium shell"
+        ]
+      },
+      {
+        "title": "Nimbus ergonomic white noise cancelling headphones",
+        "brand": "Nimbus",
+        "color": "white",
+        "price": 55,
+        "rating": 4.4,
+        "shipping_days": 5,
+        "condition": "new",
+        "features": [
+          "ergonomic",
+          "quick release",
+          "bundle kit"
+        ]
+      },
+      {
+        "title": "Nimbus ergonomic black noise cancelling headphones",
+        "brand": "Nimbus",
+        "color": "black",
+        "price": 57,
+        "rating": 4.5,
+        "shipping_days": 1,
+        "condition": "new",
+        "features": [
+          "ergonomic",
+          "dual mode",
+          "quick release"
+        ]
+      },
+      {
+        "title": "Apex ergonomic black noise cancelling headphones refurbished",
+        "brand": "Apex",
+        "color": "black",
+        "price": 51,
+        "rating": 4.4,
+        "shipping_days": 2,
+        "condition": "refurbished",
+        "features": [
+          "ergonomic",
+          "dual mode",
+          "warehouse return"
+        ]
+      },
+      {
+        "title": "Apex ergonomic black yoga mat",
+        "brand": "Apex",
+        "color": "black",
+        "price": 58,
+        "rating": 4.7,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "dual mode",
+          "bundle discount"
+        ]
+      },
+      {
+        "title": "Nimbus ergonomic black noise cancelling headphones budget",
+        "brand": "Nimbus",
+        "color": "black",
+        "price": 49,
+        "rating": 3.9,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "ergonomic",
+          "budget shell"
+        ]
+      }
+    ]
+  },
+  {
+    "task_id": "ws_hard_0008",
+    "goal": "Buy a air purifier for a demanding customer. It must be silver, stay within $62, have rating >= 4.3, arrive within 3 days, and must not be refurbished. Search, inspect the candidate details, add the correct item to cart, and only then finish the order.",
+    "query": "air purifier",
+    "target_item": "Foundry ergonomic silver air purifier",
+    "search_queries": [
+      "air purifier",
+      "silver air purifier",
+      "Foundry silver air purifier",
+      "ergonomic silver air purifier"
+    ],
+    "constraints": {
+      "required_color": "silver",
+      "required_brand": "Foundry",
+      "max_price": 62,
+      "min_rating": 4.3,
+      "max_shipping_days": 3,
+      "forbidden_condition": "refurbished"
+    },
+    "catalog": [
+      {
+        "title": "Foundry ergonomic silver air purifier pro",
+        "brand": "Foundry",
+        "color": "silver",
+        "price": 87,
+        "rating": 4.7,
+        "shipping_days": 3,
+        "condition": "new",
+        "features": [
+          "ergonomic",
+          "long battery",
+          "premium shell"
+        ]
+      },
+      {
+        "title": "Foundry ergonomic silver air purifier",
+        "brand": "Foundry",
+        "color": "silver",
+        "price": 56,
+        "rating": 4.5,
+        "shipping_days": 6,
+        "condition": "new",
+        "features": [
+          "ergonomic",
+          "portable handle",
+          "bundle kit"
+        ]
+      },
+      {
+        "title": "Foundry ergonomic silver air purifier",
+        "brand": "Foundry",
+        "color": "silver",
+        "price": 58,
+        "rating": 4.6,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "ergonomic",
+          "long battery",
+          "portable handle"
+        ]
+      },
+      {
+        "title": "Northstar ergonomic silver air purifier refurbished",
+        "brand": "Northstar",
+        "color": "silver",
+        "price": 52,
+        "rating": 4.5,
+        "shipping_days": 3,
+        "condition": "refurbished",
+        "features": [
+          "ergonomic",
+          "long battery",
+          "warehouse return"
+        ]
+      },
+      {
+        "title": "Northstar ergonomic silver laptop sleeve",
+        "brand": "Northstar",
+        "color": "silver",
+        "price": 59,
+        "rating": 4.8,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "long battery",
+          "bundle discount"
+        ]
+      },
+      {
+        "title": "Foundry ergonomic silver air purifier budget",
+        "brand": "Foundry",
+        "color": "silver",
+        "price": 50,
+        "rating": 3.9,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "ergonomic",
+          "budget shell"
+        ]
+      }
+    ]
+  }
+]

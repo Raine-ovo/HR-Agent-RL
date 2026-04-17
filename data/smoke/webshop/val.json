@@ -1,0 +1,26 @@
+[
+  {
+    "task_id": "ws_0007",
+    "goal": "Find a ergonomic noise cancelling headphones and finish the order.",
+    "query": "noise cancelling headphones",
+    "target_item": "ergonomic noise cancelling headphones",
+    "catalog": [
+      "adjustable air purifier",
+      "ergonomic noise cancelling headphones",
+      "noise reducing yoga mat",
+      "heavy duty daily planner"
+    ]
+  },
+  {
+    "task_id": "ws_0008",
+    "goal": "Find a ergonomic air purifier and finish the order.",
+    "query": "air purifier",
+    "target_item": "ergonomic air purifier",
+    "catalog": [
+      "insulated office chair",
+      "ergonomic air purifier",
+      "fast charging laptop sleeve",
+      "rechargeable blender"
+    ]
+  }
+]

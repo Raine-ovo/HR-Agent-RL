@@ -1,0 +1,1622 @@
+[
+  {
+    "task_id": "gaia_hard_0361",
+    "question": "Find the capital of Greece, then search for its letter count. After that, use the calculator to multiply the count by 4 and add 8. Return only the final number.",
+    "answer": "32",
+    "tool_context": {
+      "search": {
+        "capital of greece": "Athens is the capital of Greece.",
+        "letters in athens": "Athens has 6 letters when spaces are ignored.",
+        "bonus value for greece": "The bonus fact for Greece is 8, which will be applied after multiplication.",
+        "largest city in greece": "The largest city of Greece is unrelated to this question."
+      },
+      "calculator": {
+        "(6 * 4) + 8": "32"
+      }
+    },
+    "required_tool_calls": 4,
+    "required_tool_types": [
+      "search",
+      "calculator"
+    ],
+    "tool_sequence": [
+      "tool:search:{\"query\": \"capital of greece\"}",
+      "tool:search:{\"query\": \"letters in athens\"}",
+      "tool:search:{\"query\": \"bonus value for greece\"}",
+      "tool:calculator:{\"expression\": \"(6 * 4) + 8\"}"
+    ]
+  },
+  {
+    "task_id": "gaia_hard_0362",
+    "question": "Find the capital of Greece. Then find how many letters that capital has (ignoring spaces) and add 11. What number do you get?",
+    "answer": "17",
+    "tool_context": {
+      "search": {
+        "capital of greece": "Athens is the capital of Greece.",
+        "letters in athens": "Athens has 6 letters when spaces are ignored.",
+        "population of greece": "Greece is not being asked about population here."
+      },
+      "calculator": {
+        "6 + 11": "17"
+      }
+    },
+    "required_tool_calls": 3,
+    "required_tool_types": [
+      "search",
+      "calculator"
+    ],
+    "tool_sequence": [
+      "tool:search:{\"query\": \"capital of greece\"}",
+      "tool:search:{\"query\": \"letters in athens\"}",
+      "tool:calculator:{\"expression\": \"6 + 11\"}"
+    ]
+  },
+  {
+    "task_id": "gaia_hard_0363",
+    "question": "Find the capitals of Greece and United Arab Emirates. Search again for the letter count of each capital, subtract the smaller count from the larger count, then add 9. What is the final number?",
+    "answer": "11",
+    "tool_context": {
+      "search": {
+        "capital of greece": "Athens is the capital of Greece.",
+        "capital of united arab emirates": "Abu Dhabi is the capital of United Arab Emirates.",
+        "letters in athens": "Athens has 6 letters when spaces are ignored.",
+        "letters in abu dhabi": "Abu Dhabi has 8 letters when spaces are ignored.",
+        "currency of greece": "This query is unrelated to the required computation for Greece."
+      },
+      "calculator": {
+        "2 + 9": "11"
+      }
+    },
+    "required_tool_calls": 5,
+    "required_tool_types": [
+      "search",
+      "calculator"
+    ],
+    "tool_sequence": [
+      "tool:search:{\"query\": \"capital of greece\"}",
+      "tool:search:{\"query\": \"capital of united arab emirates\"}",
+      "tool:search:{\"query\": \"letters in athens\"}",
+      "tool:search:{\"query\": \"letters in abu dhabi\"}",
+      "tool:calculator:{\"expression\": \"2 + 9\"}"
+    ]
+  },
+  {
+    "task_id": "gaia_hard_0364",
+    "question": "Find the capital of Greece, then search for its letter count. After that, use the calculator to multiply the count by 3 and add 11. Return only the final number.",
+    "answer": "29",
+    "tool_context": {
+      "search": {
+        "capital of greece": "Athens is the capital of Greece.",
+        "letters in athens": "Athens has 6 letters when spaces are ignored.",
+        "bonus value for greece": "The bonus fact for Greece is 11, which will be applied after multiplication.",
+        "largest city in greece": "The largest city of Greece is unrelated to this question."
+      },
+      "calculator": {
+        "(6 * 3) + 11": "29"
+      }
+    },
+    "required_tool_calls": 4,
+    "required_tool_types": [
+      "search",
+      "calculator"
+    ],
+    "tool_sequence": [
+      "tool:search:{\"query\": \"capital of greece\"}",
+      "tool:search:{\"query\": \"letters in athens\"}",
+      "tool:search:{\"query\": \"bonus value for greece\"}",
+      "tool:calculator:{\"expression\": \"(6 * 3) + 11\"}"
+    ]
+  },
+  {
+    "task_id": "gaia_hard_0365",
+    "question": "Find the capital of Greece. Then find how many letters that capital has (ignoring spaces) and add 14. What number do you get?",
+    "answer": "20",
+    "tool_context": {
+      "search": {
+        "capital of greece": "Athens is the capital of Greece.",
+        "letters in athens": "Athens has 6 letters when spaces are ignored.",
+        "population of greece": "Greece is not being asked about population here."
+      },
+      "calculator": {
+        "6 + 14": "20"
+      }
+    },
+    "required_tool_calls": 3,
+    "required_tool_types": [
+      "search",
+      "calculator"
+    ],
+    "tool_sequence": [
+      "tool:search:{\"query\": \"capital of greece\"}",
+      "tool:search:{\"query\": \"letters in athens\"}",
+      "tool:calculator:{\"expression\": \"6 + 14\"}"
+    ]
+  },
+  {
+    "task_id": "gaia_hard_0366",
+    "question": "Find the capitals of Greece and United Arab Emirates. Search again for the letter count of each capital, subtract the smaller count from the larger count, then add 12. What is the final number?",
+    "answer": "14",
+    "tool_context": {
+      "search": {
+        "capital of greece": "Athens is the capital of Greece.",
+        "capital of united arab emirates": "Abu Dhabi is the capital of United Arab Emirates.",
+        "letters in athens": "Athens has 6 letters when spaces are ignored.",
+        "letters in abu dhabi": "Abu Dhabi has 8 letters when spaces are ignored.",
+        "currency of greece": "This query is unrelated to the required computation for Greece."
+      },
+      "calculator": {
+        "2 + 12": "14"
+      }
+    },
+    "required_tool_calls": 5,
+    "required_tool_types": [
+      "search",
+      "calculator"
+    ],
+    "tool_sequence": [
+      "tool:search:{\"query\": \"capital of greece\"}",
+      "tool:search:{\"query\": \"capital of united arab emirates\"}",
+      "tool:search:{\"query\": \"letters in athens\"}",
+      "tool:search:{\"query\": \"letters in abu dhabi\"}",
+      "tool:calculator:{\"expression\": \"2 + 12\"}"
+    ]
+  },
+  {
+    "task_id": "gaia_hard_0367",
+    "question": "Find the capital of Greece, then search for its letter count. After that, use the calculator to multiply the count by 2 and add 14. Return only the final number.",
+    "answer": "26",
+    "tool_context": {
+      "search": {
+        "capital of greece": "Athens is the capital of Greece.",
+        "letters in athens": "Athens has 6 letters when spaces are ignored.",
+        "bonus value for greece": "The bonus fact for Greece is 14, which will be applied after multiplication.",
+        "largest city in greece": "The largest city of Greece is unrelated to this question."
+      },
+      "calculator": {
+        "(6 * 2) + 14": "26"
+      }
+    },
+    "required_tool_calls": 4,
+    "required_tool_types": [
+      "search",
+      "calculator"
+    ],
+    "tool_sequence": [
+      "tool:search:{\"query\": \"capital of greece\"}",
+      "tool:search:{\"query\": \"letters in athens\"}",
+      "tool:search:{\"query\": \"bonus value for greece\"}",
+      "tool:calculator:{\"expression\": \"(6 * 2) + 14\"}"
+    ]
+  },
+  {
+    "task_id": "gaia_hard_0368",
+    "question": "Find the capital of Greece. Then find how many letters that capital has (ignoring spaces) and add 17. What number do you get?",
+    "answer": "23",
+    "tool_context": {
+      "search": {
+        "capital of greece": "Athens is the capital of Greece.",
+        "letters in athens": "Athens has 6 letters when spaces are ignored.",
+        "population of greece": "Greece is not being asked about population here."
+      },
+      "calculator": {
+        "6 + 17": "23"
+      }
+    },
+    "required_tool_calls": 3,
+    "required_tool_types": [
+      "search",
+      "calculator"
+    ],
+    "tool_sequence": [
+      "tool:search:{\"query\": \"capital of greece\"}",
+      "tool:search:{\"query\": \"letters in athens\"}",
+      "tool:calculator:{\"expression\": \"6 + 17\"}"
+    ]
+  },
+  {
+    "task_id": "gaia_hard_0369",
+    "question": "Find the capitals of Greece and United Arab Emirates. Search again for the letter count of each capital, subtract the smaller count from the larger count, then add 15. What is the final number?",
+    "answer": "17",
+    "tool_context": {
+      "search": {
+        "capital of greece": "Athens is the capital of Greece.",
+        "capital of united arab emirates": "Abu Dhabi is the capital of United Arab Emirates.",
+        "letters in athens": "Athens has 6 letters when spaces are ignored.",
+        "letters in abu dhabi": "Abu Dhabi has 8 letters when spaces are ignored.",
+        "currency of greece": "This query is unrelated to the required computation for Greece."
+      },
+      "calculator": {
+        "2 + 15": "17"
+      }
+    },
+    "required_tool_calls": 5,
+    "required_tool_types": [
+      "search",
+      "calculator"
+    ],
+    "tool_sequence": [
+      "tool:search:{\"query\": \"capital of greece\"}",
+      "tool:search:{\"query\": \"capital of united arab emirates\"}",
+      "tool:search:{\"query\": \"letters in athens\"}",
+      "tool:search:{\"query\": \"letters in abu dhabi\"}",
+      "tool:calculator:{\"expression\": \"2 + 15\"}"
+    ]
+  },
+  {
+    "task_id": "gaia_hard_0370",
+    "question": "Find the capital of Greece, then search for its letter count. After that, use the calculator to multiply the count by 5 and add 17. Return only the final number.",
+    "answer": "47",
+    "tool_context": {
+      "search": {
+        "capital of greece": "Athens is the capital of Greece.",
+        "letters in athens": "Athens has 6 letters when spaces are ignored.",
+        "bonus value for greece": "The bonus fact for Greece is 17, which will be applied after multiplication.",
+        "largest city in greece": "The largest city of Greece is unrelated to this question."
+      },
+      "calculator": {
+        "(6 * 5) + 17": "47"
+      }
+    },
+    "required_tool_calls": 4,
+    "required_tool_types": [
+      "search",
+      "calculator"
+    ],
+    "tool_sequence": [
+      "tool:search:{\"query\": \"capital of greece\"}",
+      "tool:search:{\"query\": \"letters in athens\"}",
+      "tool:search:{\"query\": \"bonus value for greece\"}",
+      "tool:calculator:{\"expression\": \"(6 * 5) + 17\"}"
+    ]
+  },
+  {
+    "task_id": "gaia_hard_0371",
+    "question": "Find the capital of Greece. Then find how many letters that capital has (ignoring spaces) and add 20. What number do you get?",
+    "answer": "26",
+    "tool_context": {
+      "search": {
+        "capital of greece": "Athens is the capital of Greece.",
+        "letters in athens": "Athens has 6 letters when spaces are ignored.",
+        "population of greece": "Greece is not being asked about population here."
+      },
+      "calculator": {
+        "6 + 20": "26"
+      }
+    },
+    "required_tool_calls": 3,
+    "required_tool_types": [
+      "search",
+      "calculator"
+    ],
+    "tool_sequence": [
+      "tool:search:{\"query\": \"capital of greece\"}",
+      "tool:search:{\"query\": \"letters in athens\"}",
+      "tool:calculator:{\"expression\": \"6 + 20\"}"
+    ]
+  },
+  {
+    "task_id": "gaia_hard_0372",
+    "question": "Find the capitals of Greece and United Arab Emirates. Search again for the letter count of each capital, subtract the smaller count from the larger count, then add 18. What is the final number?",
+    "answer": "20",
+    "tool_context": {
+      "search": {
+        "capital of greece": "Athens is the capital of Greece.",
+        "capital of united arab emirates": "Abu Dhabi is the capital of United Arab Emirates.",
+        "letters in athens": "Athens has 6 letters when spaces are ignored.",
+        "letters in abu dhabi": "Abu Dhabi has 8 letters when spaces are ignored.",
+        "currency of greece": "This query is unrelated to the required computation for Greece."
+      },
+      "calculator": {
+        "2 + 18": "20"
+      }
+    },
+    "required_tool_calls": 5,
+    "required_tool_types": [
+      "search",
+      "calculator"
+    ],
+    "tool_sequence": [
+      "tool:search:{\"query\": \"capital of greece\"}",
+      "tool:search:{\"query\": \"capital of united arab emirates\"}",
+      "tool:search:{\"query\": \"letters in athens\"}",
+      "tool:search:{\"query\": \"letters in abu dhabi\"}",
+      "tool:calculator:{\"expression\": \"2 + 18\"}"
+    ]
+  },
+  {
+    "task_id": "gaia_hard_0373",
+    "question": "Find the capital of Greece, then search for its letter count. After that, use the calculator to multiply the count by 4 and add 20. Return only the final number.",
+    "answer": "44",
+    "tool_context": {
+      "search": {
+        "capital of greece": "Athens is the capital of Greece.",
+        "letters in athens": "Athens has 6 letters when spaces are ignored.",
+        "bonus value for greece": "The bonus fact for Greece is 20, which will be applied after multiplication.",
+        "largest city in greece": "The largest city of Greece is unrelated to this question."
+      },
+      "calculator": {
+        "(6 * 4) + 20": "44"
+      }
+    },
+    "required_tool_calls": 4,
+    "required_tool_types": [
+      "search",
+      "calculator"
+    ],
+    "tool_sequence": [
+      "tool:search:{\"query\": \"capital of greece\"}",
+      "tool:search:{\"query\": \"letters in athens\"}",
+      "tool:search:{\"query\": \"bonus value for greece\"}",
+      "tool:calculator:{\"expression\": \"(6 * 4) + 20\"}"
+    ]
+  },
+  {
+    "task_id": "gaia_hard_0374",
+    "question": "Find the capital of Greece. Then find how many letters that capital has (ignoring spaces) and add 23. What number do you get?",
+    "answer": "29",
+    "tool_context": {
+      "search": {
+        "capital of greece": "Athens is the capital of Greece.",
+        "letters in athens": "Athens has 6 letters when spaces are ignored.",
+        "population of greece": "Greece is not being asked about population here."
+      },
+      "calculator": {
+        "6 + 23": "29"
+      }
+    },
+    "required_tool_calls": 3,
+    "required_tool_types": [
+      "search",
+      "calculator"
+    ],
+    "tool_sequence": [
+      "tool:search:{\"query\": \"capital of greece\"}",
+      "tool:search:{\"query\": \"letters in athens\"}",
+      "tool:calculator:{\"expression\": \"6 + 23\"}"
+    ]
+  },
+  {
+    "task_id": "gaia_hard_0375",
+    "question": "Find the capitals of Greece and United Arab Emirates. Search again for the letter count of each capital, subtract the smaller count from the larger count, then add 21. What is the final number?",
+    "answer": "23",
+    "tool_context": {
+      "search": {
+        "capital of greece": "Athens is the capital of Greece.",
+        "capital of united arab emirates": "Abu Dhabi is the capital of United Arab Emirates.",
+        "letters in athens": "Athens has 6 letters when spaces are ignored.",
+        "letters in abu dhabi": "Abu Dhabi has 8 letters when spaces are ignored.",
+        "currency of greece": "This query is unrelated to the required computation for Greece."
+      },
+      "calculator": {
+        "2 + 21": "23"
+      }
+    },
+    "required_tool_calls": 5,
+    "required_tool_types": [
+      "search",
+      "calculator"
+    ],
+    "tool_sequence": [
+      "tool:search:{\"query\": \"capital of greece\"}",
+      "tool:search:{\"query\": \"capital of united arab emirates\"}",
+      "tool:search:{\"query\": \"letters in athens\"}",
+      "tool:search:{\"query\": \"letters in abu dhabi\"}",
+      "tool:calculator:{\"expression\": \"2 + 21\"}"
+    ]
+  },
+  {
+    "task_id": "gaia_hard_0376",
+    "question": "Find the capital of Greece, then search for its letter count. After that, use the calculator to multiply the count by 3 and add 23. Return only the final number.",
+    "answer": "41",
+    "tool_context": {
+      "search": {
+        "capital of greece": "Athens is the capital of Greece.",
+        "letters in athens": "Athens has 6 letters when spaces are ignored.",
+        "bonus value for greece": "The bonus fact for Greece is 23, which will be applied after multiplication.",
+        "largest city in greece": "The largest city of Greece is unrelated to this question."
+      },
+      "calculator": {
+        "(6 * 3) + 23": "41"
+      }
+    },
+    "required_tool_calls": 4,
+    "required_tool_types": [
+      "search",
+      "calculator"
+    ],
+    "tool_sequence": [
+      "tool:search:{\"query\": \"capital of greece\"}",
+      "tool:search:{\"query\": \"letters in athens\"}",
+      "tool:search:{\"query\": \"bonus value for greece\"}",
+      "tool:calculator:{\"expression\": \"(6 * 3) + 23\"}"
+    ]
+  },
+  {
+    "task_id": "gaia_hard_0377",
+    "question": "Find the capital of Greece. Then find how many letters that capital has (ignoring spaces) and add 26. What number do you get?",
+    "answer": "32",
+    "tool_context": {
+      "search": {
+        "capital of greece": "Athens is the capital of Greece.",
+        "letters in athens": "Athens has 6 letters when spaces are ignored.",
+        "population of greece": "Greece is not being asked about population here."
+      },
+      "calculator": {
+        "6 + 26": "32"
+      }
+    },
+    "required_tool_calls": 3,
+    "required_tool_types": [
+      "search",
+      "calculator"
+    ],
+    "tool_sequence": [
+      "tool:search:{\"query\": \"capital of greece\"}",
+      "tool:search:{\"query\": \"letters in athens\"}",
+      "tool:calculator:{\"expression\": \"6 + 26\"}"
+    ]
+  },
+  {
+    "task_id": "gaia_hard_0378",
+    "question": "Find the capitals of Greece and United Arab Emirates. Search again for the letter count of each capital, subtract the smaller count from the larger count, then add 24. What is the final number?",
+    "answer": "26",
+    "tool_context": {
+      "search": {
+        "capital of greece": "Athens is the capital of Greece.",
+        "capital of united arab emirates": "Abu Dhabi is the capital of United Arab Emirates.",
+        "letters in athens": "Athens has 6 letters when spaces are ignored.",
+        "letters in abu dhabi": "Abu Dhabi has 8 letters when spaces are ignored.",
+        "currency of greece": "This query is unrelated to the required computation for Greece."
+      },
+      "calculator": {
+        "2 + 24": "26"
+      }
+    },
+    "required_tool_calls": 5,
+    "required_tool_types": [
+      "search",
+      "calculator"
+    ],
+    "tool_sequence": [
+      "tool:search:{\"query\": \"capital of greece\"}",
+      "tool:search:{\"query\": \"capital of united arab emirates\"}",
+      "tool:search:{\"query\": \"letters in athens\"}",
+      "tool:search:{\"query\": \"letters in abu dhabi\"}",
+      "tool:calculator:{\"expression\": \"2 + 24\"}"
+    ]
+  },
+  {
+    "task_id": "gaia_hard_0379",
+    "question": "Find the capital of Turkey, then search for its letter count. After that, use the calculator to multiply the count by 4 and add 8. Return only the final number.",
+    "answer": "32",
+    "tool_context": {
+      "search": {
+        "capital of turkey": "Ankara is the capital of Turkey.",
+        "letters in ankara": "Ankara has 6 letters when spaces are ignored.",
+        "bonus value for turkey": "The bonus fact for Turkey is 8, which will be applied after multiplication.",
+        "largest city in turkey": "The largest city of Turkey is unrelated to this question."
+      },
+      "calculator": {
+        "(6 * 4) + 8": "32"
+      }
+    },
+    "required_tool_calls": 4,
+    "required_tool_types": [
+      "search",
+      "calculator"
+    ],
+    "tool_sequence": [
+      "tool:search:{\"query\": \"capital of turkey\"}",
+      "tool:search:{\"query\": \"letters in ankara\"}",
+      "tool:search:{\"query\": \"bonus value for turkey\"}",
+      "tool:calculator:{\"expression\": \"(6 * 4) + 8\"}"
+    ]
+  },
+  {
+    "task_id": "gaia_hard_0380",
+    "question": "Find the capital of Turkey. Then find how many letters that capital has (ignoring spaces) and add 11. What number do you get?",
+    "answer": "17",
+    "tool_context": {
+      "search": {
+        "capital of turkey": "Ankara is the capital of Turkey.",
+        "letters in ankara": "Ankara has 6 letters when spaces are ignored.",
+        "population of turkey": "Turkey is not being asked about population here."
+      },
+      "calculator": {
+        "6 + 11": "17"
+      }
+    },
+    "required_tool_calls": 3,
+    "required_tool_types": [
+      "search",
+      "calculator"
+    ],
+    "tool_sequence": [
+      "tool:search:{\"query\": \"capital of turkey\"}",
+      "tool:search:{\"query\": \"letters in ankara\"}",
+      "tool:calculator:{\"expression\": \"6 + 11\"}"
+    ]
+  },
+  {
+    "task_id": "gaia_hard_0381",
+    "question": "Find the capitals of Turkey and South Africa. Search again for the letter count of each capital, subtract the smaller count from the larger count, then add 9. What is the final number?",
+    "answer": "11",
+    "tool_context": {
+      "search": {
+        "capital of turkey": "Ankara is the capital of Turkey.",
+        "capital of south africa": "Pretoria is the capital of South Africa.",
+        "letters in ankara": "Ankara has 6 letters when spaces are ignored.",
+        "letters in pretoria": "Pretoria has 8 letters when spaces are ignored.",
+        "currency of turkey": "This query is unrelated to the required computation for Turkey."
+      },
+      "calculator": {
+        "2 + 9": "11"
+      }
+    },
+    "required_tool_calls": 5,
+    "required_tool_types": [
+      "search",
+      "calculator"
+    ],
+    "tool_sequence": [
+      "tool:search:{\"query\": \"capital of turkey\"}",
+      "tool:search:{\"query\": \"capital of south africa\"}",
+      "tool:search:{\"query\": \"letters in ankara\"}",
+      "tool:search:{\"query\": \"letters in pretoria\"}",
+      "tool:calculator:{\"expression\": \"2 + 9\"}"
+    ]
+  },
+  {
+    "task_id": "gaia_hard_0382",
+    "question": "Find the capital of Turkey, then search for its letter count. After that, use the calculator to multiply the count by 3 and add 11. Return only the final number.",
+    "answer": "29",
+    "tool_context": {
+      "search": {
+        "capital of turkey": "Ankara is the capital of Turkey.",
+        "letters in ankara": "Ankara has 6 letters when spaces are ignored.",
+        "bonus value for turkey": "The bonus fact for Turkey is 11, which will be applied after multiplication.",
+        "largest city in turkey": "The largest city of Turkey is unrelated to this question."
+      },
+      "calculator": {
+        "(6 * 3) + 11": "29"
+      }
+    },
+    "required_tool_calls": 4,
+    "required_tool_types": [
+      "search",
+      "calculator"
+    ],
+    "tool_sequence": [
+      "tool:search:{\"query\": \"capital of turkey\"}",
+      "tool:search:{\"query\": \"letters in ankara\"}",
+      "tool:search:{\"query\": \"bonus value for turkey\"}",
+      "tool:calculator:{\"expression\": \"(6 * 3) + 11\"}"
+    ]
+  },
+  {
+    "task_id": "gaia_hard_0383",
+    "question": "Find the capital of Turkey. Then find how many letters that capital has (ignoring spaces) and add 14. What number do you get?",
+    "answer": "20",
+    "tool_context": {
+      "search": {
+        "capital of turkey": "Ankara is the capital of Turkey.",
+        "letters in ankara": "Ankara has 6 letters when spaces are ignored.",
+        "population of turkey": "Turkey is not being asked about population here."
+      },
+      "calculator": {
+        "6 + 14": "20"
+      }
+    },
+    "required_tool_calls": 3,
+    "required_tool_types": [
+      "search",
+      "calculator"
+    ],
+    "tool_sequence": [
+      "tool:search:{\"query\": \"capital of turkey\"}",
+      "tool:search:{\"query\": \"letters in ankara\"}",
+      "tool:calculator:{\"expression\": \"6 + 14\"}"
+    ]
+  },
+  {
+    "task_id": "gaia_hard_0384",
+    "question": "Find the capitals of Turkey and South Africa. Search again for the letter count of each capital, subtract the smaller count from the larger count, then add 12. What is the final number?",
+    "answer": "14",
+    "tool_context": {
+      "search": {
+        "capital of turkey": "Ankara is the capital of Turkey.",
+        "capital of south africa": "Pretoria is the capital of South Africa.",
+        "letters in ankara": "Ankara has 6 letters when spaces are ignored.",
+        "letters in pretoria": "Pretoria has 8 letters when spaces are ignored.",
+        "currency of turkey": "This query is unrelated to the required computation for Turkey."
+      },
+      "calculator": {
+        "2 + 12": "14"
+      }
+    },
+    "required_tool_calls": 5,
+    "required_tool_types": [
+      "search",
+      "calculator"
+    ],
+    "tool_sequence": [
+      "tool:search:{\"query\": \"capital of turkey\"}",
+      "tool:search:{\"query\": \"capital of south africa\"}",
+      "tool:search:{\"query\": \"letters in ankara\"}",
+      "tool:search:{\"query\": \"letters in pretoria\"}",
+      "tool:calculator:{\"expression\": \"2 + 12\"}"
+    ]
+  },
+  {
+    "task_id": "gaia_hard_0385",
+    "question": "Find the capital of Turkey, then search for its letter count. After that, use the calculator to multiply the count by 2 and add 14. Return only the final number.",
+    "answer": "26",
+    "tool_context": {
+      "search": {
+        "capital of turkey": "Ankara is the capital of Turkey.",
+        "letters in ankara": "Ankara has 6 letters when spaces are ignored.",
+        "bonus value for turkey": "The bonus fact for Turkey is 14, which will be applied after multiplication.",
+        "largest city in turkey": "The largest city of Turkey is unrelated to this question."
+      },
+      "calculator": {
+        "(6 * 2) + 14": "26"
+      }
+    },
+    "required_tool_calls": 4,
+    "required_tool_types": [
+      "search",
+      "calculator"
+    ],
+    "tool_sequence": [
+      "tool:search:{\"query\": \"capital of turkey\"}",
+      "tool:search:{\"query\": \"letters in ankara\"}",
+      "tool:search:{\"query\": \"bonus value for turkey\"}",
+      "tool:calculator:{\"expression\": \"(6 * 2) + 14\"}"
+    ]
+  },
+  {
+    "task_id": "gaia_hard_0386",
+    "question": "Find the capital of Turkey. Then find how many letters that capital has (ignoring spaces) and add 17. What number do you get?",
+    "answer": "23",
+    "tool_context": {
+      "search": {
+        "capital of turkey": "Ankara is the capital of Turkey.",
+        "letters in ankara": "Ankara has 6 letters when spaces are ignored.",
+        "population of turkey": "Turkey is not being asked about population here."
+      },
+      "calculator": {
+        "6 + 17": "23"
+      }
+    },
+    "required_tool_calls": 3,
+    "required_tool_types": [
+      "search",
+      "calculator"
+    ],
+    "tool_sequence": [
+      "tool:search:{\"query\": \"capital of turkey\"}",
+      "tool:search:{\"query\": \"letters in ankara\"}",
+      "tool:calculator:{\"expression\": \"6 + 17\"}"
+    ]
+  },
+  {
+    "task_id": "gaia_hard_0387",
+    "question": "Find the capitals of Turkey and South Africa. Search again for the letter count of each capital, subtract the smaller count from the larger count, then add 15. What is the final number?",
+    "answer": "17",
+    "tool_context": {
+      "search": {
+        "capital of turkey": "Ankara is the capital of Turkey.",
+        "capital of south africa": "Pretoria is the capital of South Africa.",
+        "letters in ankara": "Ankara has 6 letters when spaces are ignored.",
+        "letters in pretoria": "Pretoria has 8 letters when spaces are ignored.",
+        "currency of turkey": "This query is unrelated to the required computation for Turkey."
+      },
+      "calculator": {
+        "2 + 15": "17"
+      }
+    },
+    "required_tool_calls": 5,
+    "required_tool_types": [
+      "search",
+      "calculator"
+    ],
+    "tool_sequence": [
+      "tool:search:{\"query\": \"capital of turkey\"}",
+      "tool:search:{\"query\": \"capital of south africa\"}",
+      "tool:search:{\"query\": \"letters in ankara\"}",
+      "tool:search:{\"query\": \"letters in pretoria\"}",
+      "tool:calculator:{\"expression\": \"2 + 15\"}"
+    ]
+  },
+  {
+    "task_id": "gaia_hard_0388",
+    "question": "Find the capital of Turkey, then search for its letter count. After that, use the calculator to multiply the count by 5 and add 17. Return only the final number.",
+    "answer": "47",
+    "tool_context": {
+      "search": {
+        "capital of turkey": "Ankara is the capital of Turkey.",
+        "letters in ankara": "Ankara has 6 letters when spaces are ignored.",
+        "bonus value for turkey": "The bonus fact for Turkey is 17, which will be applied after multiplication.",
+        "largest city in turkey": "The largest city of Turkey is unrelated to this question."
+      },
+      "calculator": {
+        "(6 * 5) + 17": "47"
+      }
+    },
+    "required_tool_calls": 4,
+    "required_tool_types": [
+      "search",
+      "calculator"
+    ],
+    "tool_sequence": [
+      "tool:search:{\"query\": \"capital of turkey\"}",
+      "tool:search:{\"query\": \"letters in ankara\"}",
+      "tool:search:{\"query\": \"bonus value for turkey\"}",
+      "tool:calculator:{\"expression\": \"(6 * 5) + 17\"}"
+    ]
+  },
+  {
+    "task_id": "gaia_hard_0389",
+    "question": "Find the capital of Turkey. Then find how many letters that capital has (ignoring spaces) and add 20. What number do you get?",
+    "answer": "26",
+    "tool_context": {
+      "search": {
+        "capital of turkey": "Ankara is the capital of Turkey.",
+        "letters in ankara": "Ankara has 6 letters when spaces are ignored.",
+        "population of turkey": "Turkey is not being asked about population here."
+      },
+      "calculator": {
+        "6 + 20": "26"
+      }
+    },
+    "required_tool_calls": 3,
+    "required_tool_types": [
+      "search",
+      "calculator"
+    ],
+    "tool_sequence": [
+      "tool:search:{\"query\": \"capital of turkey\"}",
+      "tool:search:{\"query\": \"letters in ankara\"}",
+      "tool:calculator:{\"expression\": \"6 + 20\"}"
+    ]
+  },
+  {
+    "task_id": "gaia_hard_0390",
+    "question": "Find the capitals of Turkey and South Africa. Search again for the letter count of each capital, subtract the smaller count from the larger count, then add 18. What is the final number?",
+    "answer": "20",
+    "tool_context": {
+      "search": {
+        "capital of turkey": "Ankara is the capital of Turkey.",
+        "capital of south africa": "Pretoria is the capital of South Africa.",
+        "letters in ankara": "Ankara has 6 letters when spaces are ignored.",
+        "letters in pretoria": "Pretoria has 8 letters when spaces are ignored.",
+        "currency of turkey": "This query is unrelated to the required computation for Turkey."
+      },
+      "calculator": {
+        "2 + 18": "20"
+      }
+    },
+    "required_tool_calls": 5,
+    "required_tool_types": [
+      "search",
+      "calculator"
+    ],
+    "tool_sequence": [
+      "tool:search:{\"query\": \"capital of turkey\"}",
+      "tool:search:{\"query\": \"capital of south africa\"}",
+      "tool:search:{\"query\": \"letters in ankara\"}",
+      "tool:search:{\"query\": \"letters in pretoria\"}",
+      "tool:calculator:{\"expression\": \"2 + 18\"}"
+    ]
+  },
+  {
+    "task_id": "gaia_hard_0391",
+    "question": "Find the capital of Turkey, then search for its letter count. After that, use the calculator to multiply the count by 4 and add 20. Return only the final number.",
+    "answer": "44",
+    "tool_context": {
+      "search": {
+        "capital of turkey": "Ankara is the capital of Turkey.",
+        "letters in ankara": "Ankara has 6 letters when spaces are ignored.",
+        "bonus value for turkey": "The bonus fact for Turkey is 20, which will be applied after multiplication.",
+        "largest city in turkey": "The largest city of Turkey is unrelated to this question."
+      },
+      "calculator": {
+        "(6 * 4) + 20": "44"
+      }
+    },
+    "required_tool_calls": 4,
+    "required_tool_types": [
+      "search",
+      "calculator"
+    ],
+    "tool_sequence": [
+      "tool:search:{\"query\": \"capital of turkey\"}",
+      "tool:search:{\"query\": \"letters in ankara\"}",
+      "tool:search:{\"query\": \"bonus value for turkey\"}",
+      "tool:calculator:{\"expression\": \"(6 * 4) + 20\"}"
+    ]
+  },
+  {
+    "task_id": "gaia_hard_0392",
+    "question": "Find the capital of Turkey. Then find how many letters that capital has (ignoring spaces) and add 23. What number do you get?",
+    "answer": "29",
+    "tool_context": {
+      "search": {
+        "capital of turkey": "Ankara is the capital of Turkey.",
+        "letters in ankara": "Ankara has 6 letters when spaces are ignored.",
+        "population of turkey": "Turkey is not being asked about population here."
+      },
+      "calculator": {
+        "6 + 23": "29"
+      }
+    },
+    "required_tool_calls": 3,
+    "required_tool_types": [
+      "search",
+      "calculator"
+    ],
+    "tool_sequence": [
+      "tool:search:{\"query\": \"capital of turkey\"}",
+      "tool:search:{\"query\": \"letters in ankara\"}",
+      "tool:calculator:{\"expression\": \"6 + 23\"}"
+    ]
+  },
+  {
+    "task_id": "gaia_hard_0393",
+    "question": "Find the capitals of Turkey and South Africa. Search again for the letter count of each capital, subtract the smaller count from the larger count, then add 21. What is the final number?",
+    "answer": "23",
+    "tool_context": {
+      "search": {
+        "capital of turkey": "Ankara is the capital of Turkey.",
+        "capital of south africa": "Pretoria is the capital of South Africa.",
+        "letters in ankara": "Ankara has 6 letters when spaces are ignored.",
+        "letters in pretoria": "Pretoria has 8 letters when spaces are ignored.",
+        "currency of turkey": "This query is unrelated to the required computation for Turkey."
+      },
+      "calculator": {
+        "2 + 21": "23"
+      }
+    },
+    "required_tool_calls": 5,
+    "required_tool_types": [
+      "search",
+      "calculator"
+    ],
+    "tool_sequence": [
+      "tool:search:{\"query\": \"capital of turkey\"}",
+      "tool:search:{\"query\": \"capital of south africa\"}",
+      "tool:search:{\"query\": \"letters in ankara\"}",
+      "tool:search:{\"query\": \"letters in pretoria\"}",
+      "tool:calculator:{\"expression\": \"2 + 21\"}"
+    ]
+  },
+  {
+    "task_id": "gaia_hard_0394",
+    "question": "Find the capital of Turkey, then search for its letter count. After that, use the calculator to multiply the count by 3 and add 23. Return only the final number.",
+    "answer": "41",
+    "tool_context": {
+      "search": {
+        "capital of turkey": "Ankara is the capital of Turkey.",
+        "letters in ankara": "Ankara has 6 letters when spaces are ignored.",
+        "bonus value for turkey": "The bonus fact for Turkey is 23, which will be applied after multiplication.",
+        "largest city in turkey": "The largest city of Turkey is unrelated to this question."
+      },
+      "calculator": {
+        "(6 * 3) + 23": "41"
+      }
+    },
+    "required_tool_calls": 4,
+    "required_tool_types": [
+      "search",
+      "calculator"
+    ],
+    "tool_sequence": [
+      "tool:search:{\"query\": \"capital of turkey\"}",
+      "tool:search:{\"query\": \"letters in ankara\"}",
+      "tool:search:{\"query\": \"bonus value for turkey\"}",
+      "tool:calculator:{\"expression\": \"(6 * 3) + 23\"}"
+    ]
+  },
+  {
+    "task_id": "gaia_hard_0395",
+    "question": "Find the capital of Turkey. Then find how many letters that capital has (ignoring spaces) and add 26. What number do you get?",
+    "answer": "32",
+    "tool_context": {
+      "search": {
+        "capital of turkey": "Ankara is the capital of Turkey.",
+        "letters in ankara": "Ankara has 6 letters when spaces are ignored.",
+        "population of turkey": "Turkey is not being asked about population here."
+      },
+      "calculator": {
+        "6 + 26": "32"
+      }
+    },
+    "required_tool_calls": 3,
+    "required_tool_types": [
+      "search",
+      "calculator"
+    ],
+    "tool_sequence": [
+      "tool:search:{\"query\": \"capital of turkey\"}",
+      "tool:search:{\"query\": \"letters in ankara\"}",
+      "tool:calculator:{\"expression\": \"6 + 26\"}"
+    ]
+  },
+  {
+    "task_id": "gaia_hard_0396",
+    "question": "Find the capitals of Turkey and South Africa. Search again for the letter count of each capital, subtract the smaller count from the larger count, then add 24. What is the final number?",
+    "answer": "26",
+    "tool_context": {
+      "search": {
+        "capital of turkey": "Ankara is the capital of Turkey.",
+        "capital of south africa": "Pretoria is the capital of South Africa.",
+        "letters in ankara": "Ankara has 6 letters when spaces are ignored.",
+        "letters in pretoria": "Pretoria has 8 letters when spaces are ignored.",
+        "currency of turkey": "This query is unrelated to the required computation for Turkey."
+      },
+      "calculator": {
+        "2 + 24": "26"
+      }
+    },
+    "required_tool_calls": 5,
+    "required_tool_types": [
+      "search",
+      "calculator"
+    ],
+    "tool_sequence": [
+      "tool:search:{\"query\": \"capital of turkey\"}",
+      "tool:search:{\"query\": \"capital of south africa\"}",
+      "tool:search:{\"query\": \"letters in ankara\"}",
+      "tool:search:{\"query\": \"letters in pretoria\"}",
+      "tool:calculator:{\"expression\": \"2 + 24\"}"
+    ]
+  },
+  {
+    "task_id": "gaia_hard_0397",
+    "question": "Find the capital of Thailand, then search for its letter count. After that, use the calculator to multiply the count by 4 and add 8. Return only the final number.",
+    "answer": "36",
+    "tool_context": {
+      "search": {
+        "capital of thailand": "Bangkok is the capital of Thailand.",
+        "letters in bangkok": "Bangkok has 7 letters when spaces are ignored.",
+        "bonus value for thailand": "The bonus fact for Thailand is 8, which will be applied after multiplication.",
+        "largest city in thailand": "The largest city of Thailand is unrelated to this question."
+      },
+      "calculator": {
+        "(7 * 4) + 8": "36"
+      }
+    },
+    "required_tool_calls": 4,
+    "required_tool_types": [
+      "search",
+      "calculator"
+    ],
+    "tool_sequence": [
+      "tool:search:{\"query\": \"capital of thailand\"}",
+      "tool:search:{\"query\": \"letters in bangkok\"}",
+      "tool:search:{\"query\": \"bonus value for thailand\"}",
+      "tool:calculator:{\"expression\": \"(7 * 4) + 8\"}"
+    ]
+  },
+  {
+    "task_id": "gaia_hard_0398",
+    "question": "Find the capital of Thailand. Then find how many letters that capital has (ignoring spaces) and add 11. What number do you get?",
+    "answer": "18",
+    "tool_context": {
+      "search": {
+        "capital of thailand": "Bangkok is the capital of Thailand.",
+        "letters in bangkok": "Bangkok has 7 letters when spaces are ignored.",
+        "population of thailand": "Thailand is not being asked about population here."
+      },
+      "calculator": {
+        "7 + 11": "18"
+      }
+    },
+    "required_tool_calls": 3,
+    "required_tool_types": [
+      "search",
+      "calculator"
+    ],
+    "tool_sequence": [
+      "tool:search:{\"query\": \"capital of thailand\"}",
+      "tool:search:{\"query\": \"letters in bangkok\"}",
+      "tool:calculator:{\"expression\": \"7 + 11\"}"
+    ]
+  },
+  {
+    "task_id": "gaia_hard_0399",
+    "question": "Find the capitals of Thailand and Netherlands. Search again for the letter count of each capital, subtract the smaller count from the larger count, then add 9. What is the final number?",
+    "answer": "11",
+    "tool_context": {
+      "search": {
+        "capital of thailand": "Bangkok is the capital of Thailand.",
+        "capital of netherlands": "Amsterdam is the capital of Netherlands.",
+        "letters in bangkok": "Bangkok has 7 letters when spaces are ignored.",
+        "letters in amsterdam": "Amsterdam has 9 letters when spaces are ignored.",
+        "currency of thailand": "This query is unrelated to the required computation for Thailand."
+      },
+      "calculator": {
+        "2 + 9": "11"
+      }
+    },
+    "required_tool_calls": 5,
+    "required_tool_types": [
+      "search",
+      "calculator"
+    ],
+    "tool_sequence": [
+      "tool:search:{\"query\": \"capital of thailand\"}",
+      "tool:search:{\"query\": \"capital of netherlands\"}",
+      "tool:search:{\"query\": \"letters in bangkok\"}",
+      "tool:search:{\"query\": \"letters in amsterdam\"}",
+      "tool:calculator:{\"expression\": \"2 + 9\"}"
+    ]
+  },
+  {
+    "task_id": "gaia_hard_0400",
+    "question": "Find the capital of Thailand, then search for its letter count. After that, use the calculator to multiply the count by 3 and add 11. Return only the final number.",
+    "answer": "32",
+    "tool_context": {
+      "search": {
+        "capital of thailand": "Bangkok is the capital of Thailand.",
+        "letters in bangkok": "Bangkok has 7 letters when spaces are ignored.",
+        "bonus value for thailand": "The bonus fact for Thailand is 11, which will be applied after multiplication.",
+        "largest city in thailand": "The largest city of Thailand is unrelated to this question."
+      },
+      "calculator": {
+        "(7 * 3) + 11": "32"
+      }
+    },
+    "required_tool_calls": 4,
+    "required_tool_types": [
+      "search",
+      "calculator"
+    ],
+    "tool_sequence": [
+      "tool:search:{\"query\": \"capital of thailand\"}",
+      "tool:search:{\"query\": \"letters in bangkok\"}",
+      "tool:search:{\"query\": \"bonus value for thailand\"}",
+      "tool:calculator:{\"expression\": \"(7 * 3) + 11\"}"
+    ]
+  },
+  {
+    "task_id": "gaia_hard_0401",
+    "question": "Find the capital of Thailand. Then find how many letters that capital has (ignoring spaces) and add 14. What number do you get?",
+    "answer": "21",
+    "tool_context": {
+      "search": {
+        "capital of thailand": "Bangkok is the capital of Thailand.",
+        "letters in bangkok": "Bangkok has 7 letters when spaces are ignored.",
+        "population of thailand": "Thailand is not being asked about population here."
+      },
+      "calculator": {
+        "7 + 14": "21"
+      }
+    },
+    "required_tool_calls": 3,
+    "required_tool_types": [
+      "search",
+      "calculator"
+    ],
+    "tool_sequence": [
+      "tool:search:{\"query\": \"capital of thailand\"}",
+      "tool:search:{\"query\": \"letters in bangkok\"}",
+      "tool:calculator:{\"expression\": \"7 + 14\"}"
+    ]
+  },
+  {
+    "task_id": "gaia_hard_0402",
+    "question": "Find the capitals of Thailand and Netherlands. Search again for the letter count of each capital, subtract the smaller count from the larger count, then add 12. What is the final number?",
+    "answer": "14",
+    "tool_context": {
+      "search": {
+        "capital of thailand": "Bangkok is the capital of Thailand.",
+        "capital of netherlands": "Amsterdam is the capital of Netherlands.",
+        "letters in bangkok": "Bangkok has 7 letters when spaces are ignored.",
+        "letters in amsterdam": "Amsterdam has 9 letters when spaces are ignored.",
+        "currency of thailand": "This query is unrelated to the required computation for Thailand."
+      },
+      "calculator": {
+        "2 + 12": "14"
+      }
+    },
+    "required_tool_calls": 5,
+    "required_tool_types": [
+      "search",
+      "calculator"
+    ],
+    "tool_sequence": [
+      "tool:search:{\"query\": \"capital of thailand\"}",
+      "tool:search:{\"query\": \"capital of netherlands\"}",
+      "tool:search:{\"query\": \"letters in bangkok\"}",
+      "tool:search:{\"query\": \"letters in amsterdam\"}",
+      "tool:calculator:{\"expression\": \"2 + 12\"}"
+    ]
+  },
+  {
+    "task_id": "gaia_hard_0403",
+    "question": "Find the capital of Thailand, then search for its letter count. After that, use the calculator to multiply the count by 2 and add 14. Return only the final number.",
+    "answer": "28",
+    "tool_context": {
+      "search": {
+        "capital of thailand": "Bangkok is the capital of Thailand.",
+        "letters in bangkok": "Bangkok has 7 letters when spaces are ignored.",
+        "bonus value for thailand": "The bonus fact for Thailand is 14, which will be applied after multiplication.",
+        "largest city in thailand": "The largest city of Thailand is unrelated to this question."
+      },
+      "calculator": {
+        "(7 * 2) + 14": "28"
+      }
+    },
+    "required_tool_calls": 4,
+    "required_tool_types": [
+      "search",
+      "calculator"
+    ],
+    "tool_sequence": [
+      "tool:search:{\"query\": \"capital of thailand\"}",
+      "tool:search:{\"query\": \"letters in bangkok\"}",
+      "tool:search:{\"query\": \"bonus value for thailand\"}",
+      "tool:calculator:{\"expression\": \"(7 * 2) + 14\"}"
+    ]
+  },
+  {
+    "task_id": "gaia_hard_0404",
+    "question": "Find the capital of Thailand. Then find how many letters that capital has (ignoring spaces) and add 17. What number do you get?",
+    "answer": "24",
+    "tool_context": {
+      "search": {
+        "capital of thailand": "Bangkok is the capital of Thailand.",
+        "letters in bangkok": "Bangkok has 7 letters when spaces are ignored.",
+        "population of thailand": "Thailand is not being asked about population here."
+      },
+      "calculator": {
+        "7 + 17": "24"
+      }
+    },
+    "required_tool_calls": 3,
+    "required_tool_types": [
+      "search",
+      "calculator"
+    ],
+    "tool_sequence": [
+      "tool:search:{\"query\": \"capital of thailand\"}",
+      "tool:search:{\"query\": \"letters in bangkok\"}",
+      "tool:calculator:{\"expression\": \"7 + 17\"}"
+    ]
+  },
+  {
+    "task_id": "gaia_hard_0405",
+    "question": "Find the capitals of Thailand and Netherlands. Search again for the letter count of each capital, subtract the smaller count from the larger count, then add 15. What is the final number?",
+    "answer": "17",
+    "tool_context": {
+      "search": {
+        "capital of thailand": "Bangkok is the capital of Thailand.",
+        "capital of netherlands": "Amsterdam is the capital of Netherlands.",
+        "letters in bangkok": "Bangkok has 7 letters when spaces are ignored.",
+        "letters in amsterdam": "Amsterdam has 9 letters when spaces are ignored.",
+        "currency of thailand": "This query is unrelated to the required computation for Thailand."
+      },
+      "calculator": {
+        "2 + 15": "17"
+      }
+    },
+    "required_tool_calls": 5,
+    "required_tool_types": [
+      "search",
+      "calculator"
+    ],
+    "tool_sequence": [
+      "tool:search:{\"query\": \"capital of thailand\"}",
+      "tool:search:{\"query\": \"capital of netherlands\"}",
+      "tool:search:{\"query\": \"letters in bangkok\"}",
+      "tool:search:{\"query\": \"letters in amsterdam\"}",
+      "tool:calculator:{\"expression\": \"2 + 15\"}"
+    ]
+  },
+  {
+    "task_id": "gaia_hard_0406",
+    "question": "Find the capital of Thailand, then search for its letter count. After that, use the calculator to multiply the count by 5 and add 17. Return only the final number.",
+    "answer": "52",
+    "tool_context": {
+      "search": {
+        "capital of thailand": "Bangkok is the capital of Thailand.",
+        "letters in bangkok": "Bangkok has 7 letters when spaces are ignored.",
+        "bonus value for thailand": "The bonus fact for Thailand is 17, which will be applied after multiplication.",
+        "largest city in thailand": "The largest city of Thailand is unrelated to this question."
+      },
+      "calculator": {
+        "(7 * 5) + 17": "52"
+      }
+    },
+    "required_tool_calls": 4,
+    "required_tool_types": [
+      "search",
+      "calculator"
+    ],
+    "tool_sequence": [
+      "tool:search:{\"query\": \"capital of thailand\"}",
+      "tool:search:{\"query\": \"letters in bangkok\"}",
+      "tool:search:{\"query\": \"bonus value for thailand\"}",
+      "tool:calculator:{\"expression\": \"(7 * 5) + 17\"}"
+    ]
+  },
+  {
+    "task_id": "gaia_hard_0407",
+    "question": "Find the capital of Thailand. Then find how many letters that capital has (ignoring spaces) and add 20. What number do you get?",
+    "answer": "27",
+    "tool_context": {
+      "search": {
+        "capital of thailand": "Bangkok is the capital of Thailand.",
+        "letters in bangkok": "Bangkok has 7 letters when spaces are ignored.",
+        "population of thailand": "Thailand is not being asked about population here."
+      },
+      "calculator": {
+        "7 + 20": "27"
+      }
+    },
+    "required_tool_calls": 3,
+    "required_tool_types": [
+      "search",
+      "calculator"
+    ],
+    "tool_sequence": [
+      "tool:search:{\"query\": \"capital of thailand\"}",
+      "tool:search:{\"query\": \"letters in bangkok\"}",
+      "tool:calculator:{\"expression\": \"7 + 20\"}"
+    ]
+  },
+  {
+    "task_id": "gaia_hard_0408",
+    "question": "Find the capitals of Thailand and Netherlands. Search again for the letter count of each capital, subtract the smaller count from the larger count, then add 18. What is the final number?",
+    "answer": "20",
+    "tool_context": {
+      "search": {
+        "capital of thailand": "Bangkok is the capital of Thailand.",
+        "capital of netherlands": "Amsterdam is the capital of Netherlands.",
+        "letters in bangkok": "Bangkok has 7 letters when spaces are ignored.",
+        "letters in amsterdam": "Amsterdam has 9 letters when spaces are ignored.",
+        "currency of thailand": "This query is unrelated to the required computation for Thailand."
+      },
+      "calculator": {
+        "2 + 18": "20"
+      }
+    },
+    "required_tool_calls": 5,
+    "required_tool_types": [
+      "search",
+      "calculator"
+    ],
+    "tool_sequence": [
+      "tool:search:{\"query\": \"capital of thailand\"}",
+      "tool:search:{\"query\": \"capital of netherlands\"}",
+      "tool:search:{\"query\": \"letters in bangkok\"}",
+      "tool:search:{\"query\": \"letters in amsterdam\"}",
+      "tool:calculator:{\"expression\": \"2 + 18\"}"
+    ]
+  },
+  {
+    "task_id": "gaia_hard_0409",
+    "question": "Find the capital of Thailand, then search for its letter count. After that, use the calculator to multiply the count by 4 and add 20. Return only the final number.",
+    "answer": "48",
+    "tool_context": {
+      "search": {
+        "capital of thailand": "Bangkok is the capital of Thailand.",
+        "letters in bangkok": "Bangkok has 7 letters when spaces are ignored.",
+        "bonus value for thailand": "The bonus fact for Thailand is 20, which will be applied after multiplication.",
+        "largest city in thailand": "The largest city of Thailand is unrelated to this question."
+      },
+      "calculator": {
+        "(7 * 4) + 20": "48"
+      }
+    },
+    "required_tool_calls": 4,
+    "required_tool_types": [
+      "search",
+      "calculator"
+    ],
+    "tool_sequence": [
+      "tool:search:{\"query\": \"capital of thailand\"}",
+      "tool:search:{\"query\": \"letters in bangkok\"}",
+      "tool:search:{\"query\": \"bonus value for thailand\"}",
+      "tool:calculator:{\"expression\": \"(7 * 4) + 20\"}"
+    ]
+  },
+  {
+    "task_id": "gaia_hard_0410",
+    "question": "Find the capital of Thailand. Then find how many letters that capital has (ignoring spaces) and add 23. What number do you get?",
+    "answer": "30",
+    "tool_context": {
+      "search": {
+        "capital of thailand": "Bangkok is the capital of Thailand.",
+        "letters in bangkok": "Bangkok has 7 letters when spaces are ignored.",
+        "population of thailand": "Thailand is not being asked about population here."
+      },
+      "calculator": {
+        "7 + 23": "30"
+      }
+    },
+    "required_tool_calls": 3,
+    "required_tool_types": [
+      "search",
+      "calculator"
+    ],
+    "tool_sequence": [
+      "tool:search:{\"query\": \"capital of thailand\"}",
+      "tool:search:{\"query\": \"letters in bangkok\"}",
+      "tool:calculator:{\"expression\": \"7 + 23\"}"
+    ]
+  },
+  {
+    "task_id": "gaia_hard_0411",
+    "question": "Find the capitals of Thailand and Netherlands. Search again for the letter count of each capital, subtract the smaller count from the larger count, then add 21. What is the final number?",
+    "answer": "23",
+    "tool_context": {
+      "search": {
+        "capital of thailand": "Bangkok is the capital of Thailand.",
+        "capital of netherlands": "Amsterdam is the capital of Netherlands.",
+        "letters in bangkok": "Bangkok has 7 letters when spaces are ignored.",
+        "letters in amsterdam": "Amsterdam has 9 letters when spaces are ignored.",
+        "currency of thailand": "This query is unrelated to the required computation for Thailand."
+      },
+      "calculator": {
+        "2 + 21": "23"
+      }
+    },
+    "required_tool_calls": 5,
+    "required_tool_types": [
+      "search",
+      "calculator"
+    ],
+    "tool_sequence": [
+      "tool:search:{\"query\": \"capital of thailand\"}",
+      "tool:search:{\"query\": \"capital of netherlands\"}",
+      "tool:search:{\"query\": \"letters in bangkok\"}",
+      "tool:search:{\"query\": \"letters in amsterdam\"}",
+      "tool:calculator:{\"expression\": \"2 + 21\"}"
+    ]
+  },
+  {
+    "task_id": "gaia_hard_0412",
+    "question": "Find the capital of Thailand, then search for its letter count. After that, use the calculator to multiply the count by 3 and add 23. Return only the final number.",
+    "answer": "44",
+    "tool_context": {
+      "search": {
+        "capital of thailand": "Bangkok is the capital of Thailand.",
+        "letters in bangkok": "Bangkok has 7 letters when spaces are ignored.",
+        "bonus value for thailand": "The bonus fact for Thailand is 23, which will be applied after multiplication.",
+        "largest city in thailand": "The largest city of Thailand is unrelated to this question."
+      },
+      "calculator": {
+        "(7 * 3) + 23": "44"
+      }
+    },
+    "required_tool_calls": 4,
+    "required_tool_types": [
+      "search",
+      "calculator"
+    ],
+    "tool_sequence": [
+      "tool:search:{\"query\": \"capital of thailand\"}",
+      "tool:search:{\"query\": \"letters in bangkok\"}",
+      "tool:search:{\"query\": \"bonus value for thailand\"}",
+      "tool:calculator:{\"expression\": \"(7 * 3) + 23\"}"
+    ]
+  },
+  {
+    "task_id": "gaia_hard_0413",
+    "question": "Find the capital of Thailand. Then find how many letters that capital has (ignoring spaces) and add 26. What number do you get?",
+    "answer": "33",
+    "tool_context": {
+      "search": {
+        "capital of thailand": "Bangkok is the capital of Thailand.",
+        "letters in bangkok": "Bangkok has 7 letters when spaces are ignored.",
+        "population of thailand": "Thailand is not being asked about population here."
+      },
+      "calculator": {
+        "7 + 26": "33"
+      }
+    },
+    "required_tool_calls": 3,
+    "required_tool_types": [
+      "search",
+      "calculator"
+    ],
+    "tool_sequence": [
+      "tool:search:{\"query\": \"capital of thailand\"}",
+      "tool:search:{\"query\": \"letters in bangkok\"}",
+      "tool:calculator:{\"expression\": \"7 + 26\"}"
+    ]
+  },
+  {
+    "task_id": "gaia_hard_0414",
+    "question": "Find the capitals of Thailand and Netherlands. Search again for the letter count of each capital, subtract the smaller count from the larger count, then add 24. What is the final number?",
+    "answer": "26",
+    "tool_context": {
+      "search": {
+        "capital of thailand": "Bangkok is the capital of Thailand.",
+        "capital of netherlands": "Amsterdam is the capital of Netherlands.",
+        "letters in bangkok": "Bangkok has 7 letters when spaces are ignored.",
+        "letters in amsterdam": "Amsterdam has 9 letters when spaces are ignored.",
+        "currency of thailand": "This query is unrelated to the required computation for Thailand."
+      },
+      "calculator": {
+        "2 + 24": "26"
+      }
+    },
+    "required_tool_calls": 5,
+    "required_tool_types": [
+      "search",
+      "calculator"
+    ],
+    "tool_sequence": [
+      "tool:search:{\"query\": \"capital of thailand\"}",
+      "tool:search:{\"query\": \"capital of netherlands\"}",
+      "tool:search:{\"query\": \"letters in bangkok\"}",
+      "tool:search:{\"query\": \"letters in amsterdam\"}",
+      "tool:calculator:{\"expression\": \"2 + 24\"}"
+    ]
+  },
+  {
+    "task_id": "gaia_hard_0415",
+    "question": "Find the capital of Vietnam, then search for its letter count. After that, use the calculator to multiply the count by 4 and add 8. Return only the final number.",
+    "answer": "28",
+    "tool_context": {
+      "search": {
+        "capital of vietnam": "Hanoi is the capital of Vietnam.",
+        "letters in hanoi": "Hanoi has 5 letters when spaces are ignored.",
+        "bonus value for vietnam": "The bonus fact for Vietnam is 8, which will be applied after multiplication.",
+        "largest city in vietnam": "The largest city of Vietnam is unrelated to this question."
+      },
+      "calculator": {
+        "(5 * 4) + 8": "28"
+      }
+    },
+    "required_tool_calls": 4,
+    "required_tool_types": [
+      "search",
+      "calculator"
+    ],
+    "tool_sequence": [
+      "tool:search:{\"query\": \"capital of vietnam\"}",
+      "tool:search:{\"query\": \"letters in hanoi\"}",
+      "tool:search:{\"query\": \"bonus value for vietnam\"}",
+      "tool:calculator:{\"expression\": \"(5 * 4) + 8\"}"
+    ]
+  },
+  {
+    "task_id": "gaia_hard_0416",
+    "question": "Find the capital of Vietnam. Then find how many letters that capital has (ignoring spaces) and add 11. What number do you get?",
+    "answer": "16",
+    "tool_context": {
+      "search": {
+        "capital of vietnam": "Hanoi is the capital of Vietnam.",
+        "letters in hanoi": "Hanoi has 5 letters when spaces are ignored.",
+        "population of vietnam": "Vietnam is not being asked about population here."
+      },
+      "calculator": {
+        "5 + 11": "16"
+      }
+    },
+    "required_tool_calls": 3,
+    "required_tool_types": [
+      "search",
+      "calculator"
+    ],
+    "tool_sequence": [
+      "tool:search:{\"query\": \"capital of vietnam\"}",
+      "tool:search:{\"query\": \"letters in hanoi\"}",
+      "tool:calculator:{\"expression\": \"5 + 11\"}"
+    ]
+  },
+  {
+    "task_id": "gaia_hard_0417",
+    "question": "Find the capitals of Vietnam and Belgium. Search again for the letter count of each capital, subtract the smaller count from the larger count, then add 9. What is the final number?",
+    "answer": "12",
+    "tool_context": {
+      "search": {
+        "capital of vietnam": "Hanoi is the capital of Vietnam.",
+        "capital of belgium": "Brussels is the capital of Belgium.",
+        "letters in hanoi": "Hanoi has 5 letters when spaces are ignored.",
+        "letters in brussels": "Brussels has 8 letters when spaces are ignored.",
+        "currency of vietnam": "This query is unrelated to the required computation for Vietnam."
+      },
+      "calculator": {
+        "3 + 9": "12"
+      }
+    },
+    "required_tool_calls": 5,
+    "required_tool_types": [
+      "search",
+      "calculator"
+    ],
+    "tool_sequence": [
+      "tool:search:{\"query\": \"capital of vietnam\"}",
+      "tool:search:{\"query\": \"capital of belgium\"}",
+      "tool:search:{\"query\": \"letters in hanoi\"}",
+      "tool:search:{\"query\": \"letters in brussels\"}",
+      "tool:calculator:{\"expression\": \"3 + 9\"}"
+    ]
+  },
+  {
+    "task_id": "gaia_hard_0418",
+    "question": "Find the capital of Vietnam, then search for its letter count. After that, use the calculator to multiply the count by 3 and add 11. Return only the final number.",
+    "answer": "26",
+    "tool_context": {
+      "search": {
+        "capital of vietnam": "Hanoi is the capital of Vietnam.",
+        "letters in hanoi": "Hanoi has 5 letters when spaces are ignored.",
+        "bonus value for vietnam": "The bonus fact for Vietnam is 11, which will be applied after multiplication.",
+        "largest city in vietnam": "The largest city of Vietnam is unrelated to this question."
+      },
+      "calculator": {
+        "(5 * 3) + 11": "26"
+      }
+    },
+    "required_tool_calls": 4,
+    "required_tool_types": [
+      "search",
+      "calculator"
+    ],
+    "tool_sequence": [
+      "tool:search:{\"query\": \"capital of vietnam\"}",
+      "tool:search:{\"query\": \"letters in hanoi\"}",
+      "tool:search:{\"query\": \"bonus value for vietnam\"}",
+      "tool:calculator:{\"expression\": \"(5 * 3) + 11\"}"
+    ]
+  },
+  {
+    "task_id": "gaia_hard_0419",
+    "question": "Find the capital of Vietnam. Then find how many letters that capital has (ignoring spaces) and add 14. What number do you get?",
+    "answer": "19",
+    "tool_context": {
+      "search": {
+        "capital of vietnam": "Hanoi is the capital of Vietnam.",
+        "letters in hanoi": "Hanoi has 5 letters when spaces are ignored.",
+        "population of vietnam": "Vietnam is not being asked about population here."
+      },
+      "calculator": {
+        "5 + 14": "19"
+      }
+    },
+    "required_tool_calls": 3,
+    "required_tool_types": [
+      "search",
+      "calculator"
+    ],
+    "tool_sequence": [
+      "tool:search:{\"query\": \"capital of vietnam\"}",
+      "tool:search:{\"query\": \"letters in hanoi\"}",
+      "tool:calculator:{\"expression\": \"5 + 14\"}"
+    ]
+  },
+  {
+    "task_id": "gaia_hard_0420",
+    "question": "Find the capitals of Vietnam and Belgium. Search again for the letter count of each capital, subtract the smaller count from the larger count, then add 12. What is the final number?",
+    "answer": "15",
+    "tool_context": {
+      "search": {
+        "capital of vietnam": "Hanoi is the capital of Vietnam.",
+        "capital of belgium": "Brussels is the capital of Belgium.",
+        "letters in hanoi": "Hanoi has 5 letters when spaces are ignored.",
+        "letters in brussels": "Brussels has 8 letters when spaces are ignored.",
+        "currency of vietnam": "This query is unrelated to the required computation for Vietnam."
+      },
+      "calculator": {
+        "3 + 12": "15"
+      }
+    },
+    "required_tool_calls": 5,
+    "required_tool_types": [
+      "search",
+      "calculator"
+    ],
+    "tool_sequence": [
+      "tool:search:{\"query\": \"capital of vietnam\"}",
+      "tool:search:{\"query\": \"capital of belgium\"}",
+      "tool:search:{\"query\": \"letters in hanoi\"}",
+      "tool:search:{\"query\": \"letters in brussels\"}",
+      "tool:calculator:{\"expression\": \"3 + 12\"}"
+    ]
+  }
+]

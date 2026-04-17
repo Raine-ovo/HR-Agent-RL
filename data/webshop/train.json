@@ -1,0 +1,4322 @@
+[
+  {
+    "task_id": "ws_0001",
+    "goal": "Find a ergonomic wireless mouse and finish the order.",
+    "query": "wireless mouse",
+    "target_item": "ergonomic wireless mouse",
+    "catalog": [
+      "portable mechanical keyboard",
+      "ergonomic wireless mouse",
+      "foldable monitor arm",
+      "noise reducing yoga mat"
+    ]
+  },
+  {
+    "task_id": "ws_0002",
+    "goal": "Find a ergonomic mechanical keyboard and finish the order.",
+    "query": "mechanical keyboard",
+    "target_item": "ergonomic mechanical keyboard",
+    "catalog": [
+      "compact water bottle",
+      "ergonomic mechanical keyboard",
+      "smart noise cancelling headphones",
+      "fast charging laptop sleeve"
+    ]
+  },
+  {
+    "task_id": "ws_0003",
+    "goal": "Find a ergonomic water bottle and finish the order.",
+    "query": "water bottle",
+    "target_item": "ergonomic water bottle",
+    "catalog": [
+      "lightweight running shoes",
+      "ergonomic water bottle",
+      "adjustable air purifier",
+      "travel friendly desk lamp"
+    ]
+  },
+  {
+    "task_id": "ws_0004",
+    "goal": "Find a ergonomic running shoes and finish the order.",
+    "query": "running shoes",
+    "target_item": "ergonomic running shoes",
+    "catalog": [
+      "premium coffee grinder",
+      "ergonomic running shoes",
+      "insulated office chair",
+      "aluminum webcam"
+    ]
+  },
+  {
+    "task_id": "ws_0005",
+    "goal": "Find a ergonomic coffee grinder and finish the order.",
+    "query": "coffee grinder",
+    "target_item": "ergonomic coffee grinder",
+    "catalog": [
+      "foldable monitor arm",
+      "ergonomic coffee grinder",
+      "wireless tablet stand",
+      "dual screen usb microphone"
+    ]
+  },
+  {
+    "task_id": "ws_0006",
+    "goal": "Find a ergonomic monitor arm and finish the order.",
+    "query": "monitor arm",
+    "target_item": "ergonomic monitor arm",
+    "catalog": [
+      "smart noise cancelling headphones",
+      "ergonomic monitor arm",
+      "stainless steel travel adapter",
+      "minimalist hiking backpack"
+    ]
+  },
+  {
+    "task_id": "ws_0007",
+    "goal": "Find a ergonomic noise cancelling headphones and finish the order.",
+    "query": "noise cancelling headphones",
+    "target_item": "ergonomic noise cancelling headphones",
+    "catalog": [
+      "adjustable air purifier",
+      "ergonomic noise cancelling headphones",
+      "noise reducing yoga mat",
+      "heavy duty daily planner"
+    ]
+  },
+  {
+    "task_id": "ws_0008",
+    "goal": "Find a ergonomic air purifier and finish the order.",
+    "query": "air purifier",
+    "target_item": "ergonomic air purifier",
+    "catalog": [
+      "insulated office chair",
+      "ergonomic air purifier",
+      "fast charging laptop sleeve",
+      "rechargeable blender"
+    ]
+  },
+  {
+    "task_id": "ws_0009",
+    "goal": "Find a ergonomic office chair and finish the order.",
+    "query": "office chair",
+    "target_item": "ergonomic office chair",
+    "catalog": [
+      "wireless tablet stand",
+      "ergonomic office chair",
+      "travel friendly desk lamp",
+      "waterproof air fryer"
+    ]
+  },
+  {
+    "task_id": "ws_0010",
+    "goal": "Find a ergonomic tablet stand and finish the order.",
+    "query": "tablet stand",
+    "target_item": "ergonomic tablet stand",
+    "catalog": [
+      "stainless steel travel adapter",
+      "ergonomic tablet stand",
+      "aluminum webcam",
+      "breathable rice cooker"
+    ]
+  },
+  {
+    "task_id": "ws_0011",
+    "goal": "Find a ergonomic travel adapter and finish the order.",
+    "query": "travel adapter",
+    "target_item": "ergonomic travel adapter",
+    "catalog": [
+      "noise reducing yoga mat",
+      "ergonomic travel adapter",
+      "dual screen usb microphone",
+      "non slip power bank"
+    ]
+  },
+  {
+    "task_id": "ws_0012",
+    "goal": "Find a ergonomic yoga mat and finish the order.",
+    "query": "yoga mat",
+    "target_item": "ergonomic yoga mat",
+    "catalog": [
+      "fast charging laptop sleeve",
+      "ergonomic yoga mat",
+      "minimalist hiking backpack",
+      "ultra slim phone stand"
+    ]
+  },
+  {
+    "task_id": "ws_0013",
+    "goal": "Find a ergonomic laptop sleeve and finish the order.",
+    "query": "laptop sleeve",
+    "target_item": "ergonomic laptop sleeve",
+    "catalog": [
+      "travel friendly desk lamp",
+      "ergonomic laptop sleeve",
+      "heavy duty daily planner",
+      "magnetic mesh router"
+    ]
+  },
+  {
+    "task_id": "ws_0014",
+    "goal": "Find a ergonomic desk lamp and finish the order.",
+    "query": "desk lamp",
+    "target_item": "ergonomic desk lamp",
+    "catalog": [
+      "aluminum webcam",
+      "ergonomic desk lamp",
+      "rechargeable blender",
+      "multi device wireless mouse"
+    ]
+  },
+  {
+    "task_id": "ws_0015",
+    "goal": "Find a ergonomic webcam and finish the order.",
+    "query": "webcam",
+    "target_item": "ergonomic webcam",
+    "catalog": [
+      "dual screen usb microphone",
+      "ergonomic webcam",
+      "waterproof air fryer",
+      "low profile mechanical keyboard"
+    ]
+  },
+  {
+    "task_id": "ws_0016",
+    "goal": "Find a ergonomic usb microphone and finish the order.",
+    "query": "usb microphone",
+    "target_item": "ergonomic usb microphone",
+    "catalog": [
+      "minimalist hiking backpack",
+      "ergonomic usb microphone",
+      "breathable rice cooker",
+      "anti glare water bottle"
+    ]
+  },
+  {
+    "task_id": "ws_0017",
+    "goal": "Find a ergonomic hiking backpack and finish the order.",
+    "query": "hiking backpack",
+    "target_item": "ergonomic hiking backpack",
+    "catalog": [
+      "heavy duty daily planner",
+      "ergonomic hiking backpack",
+      "non slip power bank",
+      "temperature controlled running shoes"
+    ]
+  },
+  {
+    "task_id": "ws_0018",
+    "goal": "Find a ergonomic daily planner and finish the order.",
+    "query": "daily planner",
+    "target_item": "ergonomic daily planner",
+    "catalog": [
+      "rechargeable blender",
+      "ergonomic daily planner",
+      "ultra slim phone stand",
+      "quick release coffee grinder"
+    ]
+  },
+  {
+    "task_id": "ws_0019",
+    "goal": "Find a ergonomic blender and finish the order.",
+    "query": "blender",
+    "target_item": "ergonomic blender",
+    "catalog": [
+      "waterproof air fryer",
+      "ergonomic blender",
+      "magnetic mesh router",
+      "soft touch monitor arm"
+    ]
+  },
+  {
+    "task_id": "ws_0020",
+    "goal": "Find a ergonomic air fryer and finish the order.",
+    "query": "air fryer",
+    "target_item": "ergonomic air fryer",
+    "catalog": [
+      "breathable rice cooker",
+      "ergonomic air fryer",
+      "multi device wireless mouse",
+      "ergonomic noise cancelling headphones"
+    ]
+  },
+  {
+    "task_id": "ws_0021",
+    "goal": "Find a ergonomic rice cooker and finish the order.",
+    "query": "rice cooker",
+    "target_item": "ergonomic rice cooker",
+    "catalog": [
+      "non slip power bank",
+      "ergonomic rice cooker",
+      "low profile mechanical keyboard",
+      "portable air purifier"
+    ]
+  },
+  {
+    "task_id": "ws_0022",
+    "goal": "Find a ergonomic power bank and finish the order.",
+    "query": "power bank",
+    "target_item": "ergonomic power bank",
+    "catalog": [
+      "ultra slim phone stand",
+      "ergonomic power bank",
+      "anti glare water bottle",
+      "compact office chair"
+    ]
+  },
+  {
+    "task_id": "ws_0023",
+    "goal": "Find a ergonomic phone stand and finish the order.",
+    "query": "phone stand",
+    "target_item": "ergonomic phone stand",
+    "catalog": [
+      "magnetic mesh router",
+      "ergonomic phone stand",
+      "temperature controlled running shoes",
+      "lightweight tablet stand"
+    ]
+  },
+  {
+    "task_id": "ws_0024",
+    "goal": "Find a ergonomic mesh router and finish the order.",
+    "query": "mesh router",
+    "target_item": "ergonomic mesh router",
+    "catalog": [
+      "multi device wireless mouse",
+      "ergonomic mesh router",
+      "quick release coffee grinder",
+      "premium travel adapter"
+    ]
+  },
+  {
+    "task_id": "ws_0025",
+    "goal": "Find a portable wireless mouse and finish the order.",
+    "query": "wireless mouse",
+    "target_item": "portable wireless mouse",
+    "catalog": [
+      "portable mechanical keyboard",
+      "portable wireless mouse",
+      "foldable monitor arm",
+      "noise reducing yoga mat"
+    ]
+  },
+  {
+    "task_id": "ws_0026",
+    "goal": "Find a portable mechanical keyboard and finish the order.",
+    "query": "mechanical keyboard",
+    "target_item": "portable mechanical keyboard",
+    "catalog": [
+      "compact water bottle",
+      "portable mechanical keyboard",
+      "smart noise cancelling headphones",
+      "fast charging laptop sleeve"
+    ]
+  },
+  {
+    "task_id": "ws_0027",
+    "goal": "Find a portable water bottle and finish the order.",
+    "query": "water bottle",
+    "target_item": "portable water bottle",
+    "catalog": [
+      "lightweight running shoes",
+      "portable water bottle",
+      "adjustable air purifier",
+      "travel friendly desk lamp"
+    ]
+  },
+  {
+    "task_id": "ws_0028",
+    "goal": "Find a portable running shoes and finish the order.",
+    "query": "running shoes",
+    "target_item": "portable running shoes",
+    "catalog": [
+      "premium coffee grinder",
+      "portable running shoes",
+      "insulated office chair",
+      "aluminum webcam"
+    ]
+  },
+  {
+    "task_id": "ws_0029",
+    "goal": "Find a portable coffee grinder and finish the order.",
+    "query": "coffee grinder",
+    "target_item": "portable coffee grinder",
+    "catalog": [
+      "foldable monitor arm",
+      "portable coffee grinder",
+      "wireless tablet stand",
+      "dual screen usb microphone"
+    ]
+  },
+  {
+    "task_id": "ws_0030",
+    "goal": "Find a portable monitor arm and finish the order.",
+    "query": "monitor arm",
+    "target_item": "portable monitor arm",
+    "catalog": [
+      "smart noise cancelling headphones",
+      "portable monitor arm",
+      "stainless steel travel adapter",
+      "minimalist hiking backpack"
+    ]
+  },
+  {
+    "task_id": "ws_0031",
+    "goal": "Find a portable noise cancelling headphones and finish the order.",
+    "query": "noise cancelling headphones",
+    "target_item": "portable noise cancelling headphones",
+    "catalog": [
+      "adjustable air purifier",
+      "portable noise cancelling headphones",
+      "noise reducing yoga mat",
+      "heavy duty daily planner"
+    ]
+  },
+  {
+    "task_id": "ws_0032",
+    "goal": "Find a portable air purifier and finish the order.",
+    "query": "air purifier",
+    "target_item": "portable air purifier",
+    "catalog": [
+      "insulated office chair",
+      "portable air purifier",
+      "fast charging laptop sleeve",
+      "rechargeable blender"
+    ]
+  },
+  {
+    "task_id": "ws_0033",
+    "goal": "Find a portable office chair and finish the order.",
+    "query": "office chair",
+    "target_item": "portable office chair",
+    "catalog": [
+      "wireless tablet stand",
+      "portable office chair",
+      "travel friendly desk lamp",
+      "waterproof air fryer"
+    ]
+  },
+  {
+    "task_id": "ws_0034",
+    "goal": "Find a portable tablet stand and finish the order.",
+    "query": "tablet stand",
+    "target_item": "portable tablet stand",
+    "catalog": [
+      "stainless steel travel adapter",
+      "portable tablet stand",
+      "aluminum webcam",
+      "breathable rice cooker"
+    ]
+  },
+  {
+    "task_id": "ws_0035",
+    "goal": "Find a portable travel adapter and finish the order.",
+    "query": "travel adapter",
+    "target_item": "portable travel adapter",
+    "catalog": [
+      "noise reducing yoga mat",
+      "portable travel adapter",
+      "dual screen usb microphone",
+      "non slip power bank"
+    ]
+  },
+  {
+    "task_id": "ws_0036",
+    "goal": "Find a portable yoga mat and finish the order.",
+    "query": "yoga mat",
+    "target_item": "portable yoga mat",
+    "catalog": [
+      "fast charging laptop sleeve",
+      "portable yoga mat",
+      "minimalist hiking backpack",
+      "ultra slim phone stand"
+    ]
+  },
+  {
+    "task_id": "ws_0037",
+    "goal": "Find a portable laptop sleeve and finish the order.",
+    "query": "laptop sleeve",
+    "target_item": "portable laptop sleeve",
+    "catalog": [
+      "travel friendly desk lamp",
+      "portable laptop sleeve",
+      "heavy duty daily planner",
+      "magnetic mesh router"
+    ]
+  },
+  {
+    "task_id": "ws_0038",
+    "goal": "Find a portable desk lamp and finish the order.",
+    "query": "desk lamp",
+    "target_item": "portable desk lamp",
+    "catalog": [
+      "aluminum webcam",
+      "portable desk lamp",
+      "rechargeable blender",
+      "multi device wireless mouse"
+    ]
+  },
+  {
+    "task_id": "ws_0039",
+    "goal": "Find a portable webcam and finish the order.",
+    "query": "webcam",
+    "target_item": "portable webcam",
+    "catalog": [
+      "dual screen usb microphone",
+      "portable webcam",
+      "waterproof air fryer",
+      "low profile mechanical keyboard"
+    ]
+  },
+  {
+    "task_id": "ws_0040",
+    "goal": "Find a portable usb microphone and finish the order.",
+    "query": "usb microphone",
+    "target_item": "portable usb microphone",
+    "catalog": [
+      "minimalist hiking backpack",
+      "portable usb microphone",
+      "breathable rice cooker",
+      "anti glare water bottle"
+    ]
+  },
+  {
+    "task_id": "ws_0041",
+    "goal": "Find a portable hiking backpack and finish the order.",
+    "query": "hiking backpack",
+    "target_item": "portable hiking backpack",
+    "catalog": [
+      "heavy duty daily planner",
+      "portable hiking backpack",
+      "non slip power bank",
+      "temperature controlled running shoes"
+    ]
+  },
+  {
+    "task_id": "ws_0042",
+    "goal": "Find a portable daily planner and finish the order.",
+    "query": "daily planner",
+    "target_item": "portable daily planner",
+    "catalog": [
+      "rechargeable blender",
+      "portable daily planner",
+      "ultra slim phone stand",
+      "quick release coffee grinder"
+    ]
+  },
+  {
+    "task_id": "ws_0043",
+    "goal": "Find a portable blender and finish the order.",
+    "query": "blender",
+    "target_item": "portable blender",
+    "catalog": [
+      "waterproof air fryer",
+      "portable blender",
+      "magnetic mesh router",
+      "soft touch monitor arm"
+    ]
+  },
+  {
+    "task_id": "ws_0044",
+    "goal": "Find a portable air fryer and finish the order.",
+    "query": "air fryer",
+    "target_item": "portable air fryer",
+    "catalog": [
+      "breathable rice cooker",
+      "portable air fryer",
+      "multi device wireless mouse",
+      "ergonomic noise cancelling headphones"
+    ]
+  },
+  {
+    "task_id": "ws_0045",
+    "goal": "Find a portable rice cooker and finish the order.",
+    "query": "rice cooker",
+    "target_item": "portable rice cooker",
+    "catalog": [
+      "non slip power bank",
+      "portable rice cooker",
+      "low profile mechanical keyboard",
+      "portable air purifier"
+    ]
+  },
+  {
+    "task_id": "ws_0046",
+    "goal": "Find a portable power bank and finish the order.",
+    "query": "power bank",
+    "target_item": "portable power bank",
+    "catalog": [
+      "ultra slim phone stand",
+      "portable power bank",
+      "anti glare water bottle",
+      "compact office chair"
+    ]
+  },
+  {
+    "task_id": "ws_0047",
+    "goal": "Find a portable phone stand and finish the order.",
+    "query": "phone stand",
+    "target_item": "portable phone stand",
+    "catalog": [
+      "magnetic mesh router",
+      "portable phone stand",
+      "temperature controlled running shoes",
+      "lightweight tablet stand"
+    ]
+  },
+  {
+    "task_id": "ws_0048",
+    "goal": "Find a portable mesh router and finish the order.",
+    "query": "mesh router",
+    "target_item": "portable mesh router",
+    "catalog": [
+      "multi device wireless mouse",
+      "portable mesh router",
+      "quick release coffee grinder",
+      "premium travel adapter"
+    ]
+  },
+  {
+    "task_id": "ws_0049",
+    "goal": "Find a compact wireless mouse and finish the order.",
+    "query": "wireless mouse",
+    "target_item": "compact wireless mouse",
+    "catalog": [
+      "portable mechanical keyboard",
+      "compact wireless mouse",
+      "foldable monitor arm",
+      "noise reducing yoga mat"
+    ]
+  },
+  {
+    "task_id": "ws_0050",
+    "goal": "Find a compact mechanical keyboard and finish the order.",
+    "query": "mechanical keyboard",
+    "target_item": "compact mechanical keyboard",
+    "catalog": [
+      "compact water bottle",
+      "compact mechanical keyboard",
+      "smart noise cancelling headphones",
+      "fast charging laptop sleeve"
+    ]
+  },
+  {
+    "task_id": "ws_0051",
+    "goal": "Find a compact water bottle and finish the order.",
+    "query": "water bottle",
+    "target_item": "compact water bottle",
+    "catalog": [
+      "lightweight running shoes",
+      "compact water bottle",
+      "adjustable air purifier",
+      "travel friendly desk lamp"
+    ]
+  },
+  {
+    "task_id": "ws_0052",
+    "goal": "Find a compact running shoes and finish the order.",
+    "query": "running shoes",
+    "target_item": "compact running shoes",
+    "catalog": [
+      "premium coffee grinder",
+      "compact running shoes",
+      "insulated office chair",
+      "aluminum webcam"
+    ]
+  },
+  {
+    "task_id": "ws_0053",
+    "goal": "Find a compact coffee grinder and finish the order.",
+    "query": "coffee grinder",
+    "target_item": "compact coffee grinder",
+    "catalog": [
+      "foldable monitor arm",
+      "compact coffee grinder",
+      "wireless tablet stand",
+      "dual screen usb microphone"
+    ]
+  },
+  {
+    "task_id": "ws_0054",
+    "goal": "Find a compact monitor arm and finish the order.",
+    "query": "monitor arm",
+    "target_item": "compact monitor arm",
+    "catalog": [
+      "smart noise cancelling headphones",
+      "compact monitor arm",
+      "stainless steel travel adapter",
+      "minimalist hiking backpack"
+    ]
+  },
+  {
+    "task_id": "ws_0055",
+    "goal": "Find a compact noise cancelling headphones and finish the order.",
+    "query": "noise cancelling headphones",
+    "target_item": "compact noise cancelling headphones",
+    "catalog": [
+      "adjustable air purifier",
+      "compact noise cancelling headphones",
+      "noise reducing yoga mat",
+      "heavy duty daily planner"
+    ]
+  },
+  {
+    "task_id": "ws_0056",
+    "goal": "Find a compact air purifier and finish the order.",
+    "query": "air purifier",
+    "target_item": "compact air purifier",
+    "catalog": [
+      "insulated office chair",
+      "compact air purifier",
+      "fast charging laptop sleeve",
+      "rechargeable blender"
+    ]
+  },
+  {
+    "task_id": "ws_0057",
+    "goal": "Find a compact office chair and finish the order.",
+    "query": "office chair",
+    "target_item": "compact office chair",
+    "catalog": [
+      "wireless tablet stand",
+      "compact office chair",
+      "travel friendly desk lamp",
+      "waterproof air fryer"
+    ]
+  },
+  {
+    "task_id": "ws_0058",
+    "goal": "Find a compact tablet stand and finish the order.",
+    "query": "tablet stand",
+    "target_item": "compact tablet stand",
+    "catalog": [
+      "stainless steel travel adapter",
+      "compact tablet stand",
+      "aluminum webcam",
+      "breathable rice cooker"
+    ]
+  },
+  {
+    "task_id": "ws_0059",
+    "goal": "Find a compact travel adapter and finish the order.",
+    "query": "travel adapter",
+    "target_item": "compact travel adapter",
+    "catalog": [
+      "noise reducing yoga mat",
+      "compact travel adapter",
+      "dual screen usb microphone",
+      "non slip power bank"
+    ]
+  },
+  {
+    "task_id": "ws_0060",
+    "goal": "Find a compact yoga mat and finish the order.",
+    "query": "yoga mat",
+    "target_item": "compact yoga mat",
+    "catalog": [
+      "fast charging laptop sleeve",
+      "compact yoga mat",
+      "minimalist hiking backpack",
+      "ultra slim phone stand"
+    ]
+  },
+  {
+    "task_id": "ws_0061",
+    "goal": "Find a compact laptop sleeve and finish the order.",
+    "query": "laptop sleeve",
+    "target_item": "compact laptop sleeve",
+    "catalog": [
+      "travel friendly desk lamp",
+      "compact laptop sleeve",
+      "heavy duty daily planner",
+      "magnetic mesh router"
+    ]
+  },
+  {
+    "task_id": "ws_0062",
+    "goal": "Find a compact desk lamp and finish the order.",
+    "query": "desk lamp",
+    "target_item": "compact desk lamp",
+    "catalog": [
+      "aluminum webcam",
+      "compact desk lamp",
+      "rechargeable blender",
+      "multi device wireless mouse"
+    ]
+  },
+  {
+    "task_id": "ws_0063",
+    "goal": "Find a compact webcam and finish the order.",
+    "query": "webcam",
+    "target_item": "compact webcam",
+    "catalog": [
+      "dual screen usb microphone",
+      "compact webcam",
+      "waterproof air fryer",
+      "low profile mechanical keyboard"
+    ]
+  },
+  {
+    "task_id": "ws_0064",
+    "goal": "Find a compact usb microphone and finish the order.",
+    "query": "usb microphone",
+    "target_item": "compact usb microphone",
+    "catalog": [
+      "minimalist hiking backpack",
+      "compact usb microphone",
+      "breathable rice cooker",
+      "anti glare water bottle"
+    ]
+  },
+  {
+    "task_id": "ws_0065",
+    "goal": "Find a compact hiking backpack and finish the order.",
+    "query": "hiking backpack",
+    "target_item": "compact hiking backpack",
+    "catalog": [
+      "heavy duty daily planner",
+      "compact hiking backpack",
+      "non slip power bank",
+      "temperature controlled running shoes"
+    ]
+  },
+  {
+    "task_id": "ws_0066",
+    "goal": "Find a compact daily planner and finish the order.",
+    "query": "daily planner",
+    "target_item": "compact daily planner",
+    "catalog": [
+      "rechargeable blender",
+      "compact daily planner",
+      "ultra slim phone stand",
+      "quick release coffee grinder"
+    ]
+  },
+  {
+    "task_id": "ws_0067",
+    "goal": "Find a compact blender and finish the order.",
+    "query": "blender",
+    "target_item": "compact blender",
+    "catalog": [
+      "waterproof air fryer",
+      "compact blender",
+      "magnetic mesh router",
+      "soft touch monitor arm"
+    ]
+  },
+  {
+    "task_id": "ws_0068",
+    "goal": "Find a compact air fryer and finish the order.",
+    "query": "air fryer",
+    "target_item": "compact air fryer",
+    "catalog": [
+      "breathable rice cooker",
+      "compact air fryer",
+      "multi device wireless mouse",
+      "ergonomic noise cancelling headphones"
+    ]
+  },
+  {
+    "task_id": "ws_0069",
+    "goal": "Find a compact rice cooker and finish the order.",
+    "query": "rice cooker",
+    "target_item": "compact rice cooker",
+    "catalog": [
+      "non slip power bank",
+      "compact rice cooker",
+      "low profile mechanical keyboard",
+      "portable air purifier"
+    ]
+  },
+  {
+    "task_id": "ws_0070",
+    "goal": "Find a compact power bank and finish the order.",
+    "query": "power bank",
+    "target_item": "compact power bank",
+    "catalog": [
+      "ultra slim phone stand",
+      "compact power bank",
+      "anti glare water bottle",
+      "compact office chair"
+    ]
+  },
+  {
+    "task_id": "ws_0071",
+    "goal": "Find a compact phone stand and finish the order.",
+    "query": "phone stand",
+    "target_item": "compact phone stand",
+    "catalog": [
+      "magnetic mesh router",
+      "compact phone stand",
+      "temperature controlled running shoes",
+      "lightweight tablet stand"
+    ]
+  },
+  {
+    "task_id": "ws_0072",
+    "goal": "Find a compact mesh router and finish the order.",
+    "query": "mesh router",
+    "target_item": "compact mesh router",
+    "catalog": [
+      "multi device wireless mouse",
+      "compact mesh router",
+      "quick release coffee grinder",
+      "premium travel adapter"
+    ]
+  },
+  {
+    "task_id": "ws_0073",
+    "goal": "Find a lightweight wireless mouse and finish the order.",
+    "query": "wireless mouse",
+    "target_item": "lightweight wireless mouse",
+    "catalog": [
+      "portable mechanical keyboard",
+      "lightweight wireless mouse",
+      "foldable monitor arm",
+      "noise reducing yoga mat"
+    ]
+  },
+  {
+    "task_id": "ws_0074",
+    "goal": "Find a lightweight mechanical keyboard and finish the order.",
+    "query": "mechanical keyboard",
+    "target_item": "lightweight mechanical keyboard",
+    "catalog": [
+      "compact water bottle",
+      "lightweight mechanical keyboard",
+      "smart noise cancelling headphones",
+      "fast charging laptop sleeve"
+    ]
+  },
+  {
+    "task_id": "ws_0075",
+    "goal": "Find a lightweight water bottle and finish the order.",
+    "query": "water bottle",
+    "target_item": "lightweight water bottle",
+    "catalog": [
+      "lightweight running shoes",
+      "lightweight water bottle",
+      "adjustable air purifier",
+      "travel friendly desk lamp"
+    ]
+  },
+  {
+    "task_id": "ws_0076",
+    "goal": "Find a lightweight running shoes and finish the order.",
+    "query": "running shoes",
+    "target_item": "lightweight running shoes",
+    "catalog": [
+      "premium coffee grinder",
+      "lightweight running shoes",
+      "insulated office chair",
+      "aluminum webcam"
+    ]
+  },
+  {
+    "task_id": "ws_0077",
+    "goal": "Find a lightweight coffee grinder and finish the order.",
+    "query": "coffee grinder",
+    "target_item": "lightweight coffee grinder",
+    "catalog": [
+      "foldable monitor arm",
+      "lightweight coffee grinder",
+      "wireless tablet stand",
+      "dual screen usb microphone"
+    ]
+  },
+  {
+    "task_id": "ws_0078",
+    "goal": "Find a lightweight monitor arm and finish the order.",
+    "query": "monitor arm",
+    "target_item": "lightweight monitor arm",
+    "catalog": [
+      "smart noise cancelling headphones",
+      "lightweight monitor arm",
+      "stainless steel travel adapter",
+      "minimalist hiking backpack"
+    ]
+  },
+  {
+    "task_id": "ws_0079",
+    "goal": "Find a lightweight noise cancelling headphones and finish the order.",
+    "query": "noise cancelling headphones",
+    "target_item": "lightweight noise cancelling headphones",
+    "catalog": [
+      "adjustable air purifier",
+      "lightweight noise cancelling headphones",
+      "noise reducing yoga mat",
+      "heavy duty daily planner"
+    ]
+  },
+  {
+    "task_id": "ws_0080",
+    "goal": "Find a lightweight air purifier and finish the order.",
+    "query": "air purifier",
+    "target_item": "lightweight air purifier",
+    "catalog": [
+      "insulated office chair",
+      "lightweight air purifier",
+      "fast charging laptop sleeve",
+      "rechargeable blender"
+    ]
+  },
+  {
+    "task_id": "ws_0081",
+    "goal": "Find a lightweight office chair and finish the order.",
+    "query": "office chair",
+    "target_item": "lightweight office chair",
+    "catalog": [
+      "wireless tablet stand",
+      "lightweight office chair",
+      "travel friendly desk lamp",
+      "waterproof air fryer"
+    ]
+  },
+  {
+    "task_id": "ws_0082",
+    "goal": "Find a lightweight tablet stand and finish the order.",
+    "query": "tablet stand",
+    "target_item": "lightweight tablet stand",
+    "catalog": [
+      "stainless steel travel adapter",
+      "lightweight tablet stand",
+      "aluminum webcam",
+      "breathable rice cooker"
+    ]
+  },
+  {
+    "task_id": "ws_0083",
+    "goal": "Find a lightweight travel adapter and finish the order.",
+    "query": "travel adapter",
+    "target_item": "lightweight travel adapter",
+    "catalog": [
+      "noise reducing yoga mat",
+      "lightweight travel adapter",
+      "dual screen usb microphone",
+      "non slip power bank"
+    ]
+  },
+  {
+    "task_id": "ws_0084",
+    "goal": "Find a lightweight yoga mat and finish the order.",
+    "query": "yoga mat",
+    "target_item": "lightweight yoga mat",
+    "catalog": [
+      "fast charging laptop sleeve",
+      "lightweight yoga mat",
+      "minimalist hiking backpack",
+      "ultra slim phone stand"
+    ]
+  },
+  {
+    "task_id": "ws_0085",
+    "goal": "Find a lightweight laptop sleeve and finish the order.",
+    "query": "laptop sleeve",
+    "target_item": "lightweight laptop sleeve",
+    "catalog": [
+      "travel friendly desk lamp",
+      "lightweight laptop sleeve",
+      "heavy duty daily planner",
+      "magnetic mesh router"
+    ]
+  },
+  {
+    "task_id": "ws_0086",
+    "goal": "Find a lightweight desk lamp and finish the order.",
+    "query": "desk lamp",
+    "target_item": "lightweight desk lamp",
+    "catalog": [
+      "aluminum webcam",
+      "lightweight desk lamp",
+      "rechargeable blender",
+      "multi device wireless mouse"
+    ]
+  },
+  {
+    "task_id": "ws_0087",
+    "goal": "Find a lightweight webcam and finish the order.",
+    "query": "webcam",
+    "target_item": "lightweight webcam",
+    "catalog": [
+      "dual screen usb microphone",
+      "lightweight webcam",
+      "waterproof air fryer",
+      "low profile mechanical keyboard"
+    ]
+  },
+  {
+    "task_id": "ws_0088",
+    "goal": "Find a lightweight usb microphone and finish the order.",
+    "query": "usb microphone",
+    "target_item": "lightweight usb microphone",
+    "catalog": [
+      "minimalist hiking backpack",
+      "lightweight usb microphone",
+      "breathable rice cooker",
+      "anti glare water bottle"
+    ]
+  },
+  {
+    "task_id": "ws_0089",
+    "goal": "Find a lightweight hiking backpack and finish the order.",
+    "query": "hiking backpack",
+    "target_item": "lightweight hiking backpack",
+    "catalog": [
+      "heavy duty daily planner",
+      "lightweight hiking backpack",
+      "non slip power bank",
+      "temperature controlled running shoes"
+    ]
+  },
+  {
+    "task_id": "ws_0090",
+    "goal": "Find a lightweight daily planner and finish the order.",
+    "query": "daily planner",
+    "target_item": "lightweight daily planner",
+    "catalog": [
+      "rechargeable blender",
+      "lightweight daily planner",
+      "ultra slim phone stand",
+      "quick release coffee grinder"
+    ]
+  },
+  {
+    "task_id": "ws_0091",
+    "goal": "Find a lightweight blender and finish the order.",
+    "query": "blender",
+    "target_item": "lightweight blender",
+    "catalog": [
+      "waterproof air fryer",
+      "lightweight blender",
+      "magnetic mesh router",
+      "soft touch monitor arm"
+    ]
+  },
+  {
+    "task_id": "ws_0092",
+    "goal": "Find a lightweight air fryer and finish the order.",
+    "query": "air fryer",
+    "target_item": "lightweight air fryer",
+    "catalog": [
+      "breathable rice cooker",
+      "lightweight air fryer",
+      "multi device wireless mouse",
+      "ergonomic noise cancelling headphones"
+    ]
+  },
+  {
+    "task_id": "ws_0093",
+    "goal": "Find a lightweight rice cooker and finish the order.",
+    "query": "rice cooker",
+    "target_item": "lightweight rice cooker",
+    "catalog": [
+      "non slip power bank",
+      "lightweight rice cooker",
+      "low profile mechanical keyboard",
+      "portable air purifier"
+    ]
+  },
+  {
+    "task_id": "ws_0094",
+    "goal": "Find a lightweight power bank and finish the order.",
+    "query": "power bank",
+    "target_item": "lightweight power bank",
+    "catalog": [
+      "ultra slim phone stand",
+      "lightweight power bank",
+      "anti glare water bottle",
+      "compact office chair"
+    ]
+  },
+  {
+    "task_id": "ws_0095",
+    "goal": "Find a lightweight phone stand and finish the order.",
+    "query": "phone stand",
+    "target_item": "lightweight phone stand",
+    "catalog": [
+      "magnetic mesh router",
+      "lightweight phone stand",
+      "temperature controlled running shoes",
+      "lightweight tablet stand"
+    ]
+  },
+  {
+    "task_id": "ws_0096",
+    "goal": "Find a lightweight mesh router and finish the order.",
+    "query": "mesh router",
+    "target_item": "lightweight mesh router",
+    "catalog": [
+      "multi device wireless mouse",
+      "lightweight mesh router",
+      "quick release coffee grinder",
+      "premium travel adapter"
+    ]
+  },
+  {
+    "task_id": "ws_0097",
+    "goal": "Find a premium wireless mouse and finish the order.",
+    "query": "wireless mouse",
+    "target_item": "premium wireless mouse",
+    "catalog": [
+      "portable mechanical keyboard",
+      "premium wireless mouse",
+      "foldable monitor arm",
+      "noise reducing yoga mat"
+    ]
+  },
+  {
+    "task_id": "ws_0098",
+    "goal": "Find a premium mechanical keyboard and finish the order.",
+    "query": "mechanical keyboard",
+    "target_item": "premium mechanical keyboard",
+    "catalog": [
+      "compact water bottle",
+      "premium mechanical keyboard",
+      "smart noise cancelling headphones",
+      "fast charging laptop sleeve"
+    ]
+  },
+  {
+    "task_id": "ws_0099",
+    "goal": "Find a premium water bottle and finish the order.",
+    "query": "water bottle",
+    "target_item": "premium water bottle",
+    "catalog": [
+      "lightweight running shoes",
+      "premium water bottle",
+      "adjustable air purifier",
+      "travel friendly desk lamp"
+    ]
+  },
+  {
+    "task_id": "ws_0100",
+    "goal": "Find a premium running shoes and finish the order.",
+    "query": "running shoes",
+    "target_item": "premium running shoes",
+    "catalog": [
+      "premium coffee grinder",
+      "premium running shoes",
+      "insulated office chair",
+      "aluminum webcam"
+    ]
+  },
+  {
+    "task_id": "ws_0101",
+    "goal": "Find a premium coffee grinder and finish the order.",
+    "query": "coffee grinder",
+    "target_item": "premium coffee grinder",
+    "catalog": [
+      "foldable monitor arm",
+      "premium coffee grinder",
+      "wireless tablet stand",
+      "dual screen usb microphone"
+    ]
+  },
+  {
+    "task_id": "ws_0102",
+    "goal": "Find a premium monitor arm and finish the order.",
+    "query": "monitor arm",
+    "target_item": "premium monitor arm",
+    "catalog": [
+      "smart noise cancelling headphones",
+      "premium monitor arm",
+      "stainless steel travel adapter",
+      "minimalist hiking backpack"
+    ]
+  },
+  {
+    "task_id": "ws_0103",
+    "goal": "Find a premium noise cancelling headphones and finish the order.",
+    "query": "noise cancelling headphones",
+    "target_item": "premium noise cancelling headphones",
+    "catalog": [
+      "adjustable air purifier",
+      "premium noise cancelling headphones",
+      "noise reducing yoga mat",
+      "heavy duty daily planner"
+    ]
+  },
+  {
+    "task_id": "ws_0104",
+    "goal": "Find a premium air purifier and finish the order.",
+    "query": "air purifier",
+    "target_item": "premium air purifier",
+    "catalog": [
+      "insulated office chair",
+      "premium air purifier",
+      "fast charging laptop sleeve",
+      "rechargeable blender"
+    ]
+  },
+  {
+    "task_id": "ws_0105",
+    "goal": "Find a premium office chair and finish the order.",
+    "query": "office chair",
+    "target_item": "premium office chair",
+    "catalog": [
+      "wireless tablet stand",
+      "premium office chair",
+      "travel friendly desk lamp",
+      "waterproof air fryer"
+    ]
+  },
+  {
+    "task_id": "ws_0106",
+    "goal": "Find a premium tablet stand and finish the order.",
+    "query": "tablet stand",
+    "target_item": "premium tablet stand",
+    "catalog": [
+      "stainless steel travel adapter",
+      "premium tablet stand",
+      "aluminum webcam",
+      "breathable rice cooker"
+    ]
+  },
+  {
+    "task_id": "ws_0107",
+    "goal": "Find a premium travel adapter and finish the order.",
+    "query": "travel adapter",
+    "target_item": "premium travel adapter",
+    "catalog": [
+      "noise reducing yoga mat",
+      "premium travel adapter",
+      "dual screen usb microphone",
+      "non slip power bank"
+    ]
+  },
+  {
+    "task_id": "ws_0108",
+    "goal": "Find a premium yoga mat and finish the order.",
+    "query": "yoga mat",
+    "target_item": "premium yoga mat",
+    "catalog": [
+      "fast charging laptop sleeve",
+      "premium yoga mat",
+      "minimalist hiking backpack",
+      "ultra slim phone stand"
+    ]
+  },
+  {
+    "task_id": "ws_0109",
+    "goal": "Find a premium laptop sleeve and finish the order.",
+    "query": "laptop sleeve",
+    "target_item": "premium laptop sleeve",
+    "catalog": [
+      "travel friendly desk lamp",
+      "premium laptop sleeve",
+      "heavy duty daily planner",
+      "magnetic mesh router"
+    ]
+  },
+  {
+    "task_id": "ws_0110",
+    "goal": "Find a premium desk lamp and finish the order.",
+    "query": "desk lamp",
+    "target_item": "premium desk lamp",
+    "catalog": [
+      "aluminum webcam",
+      "premium desk lamp",
+      "rechargeable blender",
+      "multi device wireless mouse"
+    ]
+  },
+  {
+    "task_id": "ws_0111",
+    "goal": "Find a premium webcam and finish the order.",
+    "query": "webcam",
+    "target_item": "premium webcam",
+    "catalog": [
+      "dual screen usb microphone",
+      "premium webcam",
+      "waterproof air fryer",
+      "low profile mechanical keyboard"
+    ]
+  },
+  {
+    "task_id": "ws_0112",
+    "goal": "Find a premium usb microphone and finish the order.",
+    "query": "usb microphone",
+    "target_item": "premium usb microphone",
+    "catalog": [
+      "minimalist hiking backpack",
+      "premium usb microphone",
+      "breathable rice cooker",
+      "anti glare water bottle"
+    ]
+  },
+  {
+    "task_id": "ws_0113",
+    "goal": "Find a premium hiking backpack and finish the order.",
+    "query": "hiking backpack",
+    "target_item": "premium hiking backpack",
+    "catalog": [
+      "heavy duty daily planner",
+      "premium hiking backpack",
+      "non slip power bank",
+      "temperature controlled running shoes"
+    ]
+  },
+  {
+    "task_id": "ws_0114",
+    "goal": "Find a premium daily planner and finish the order.",
+    "query": "daily planner",
+    "target_item": "premium daily planner",
+    "catalog": [
+      "rechargeable blender",
+      "premium daily planner",
+      "ultra slim phone stand",
+      "quick release coffee grinder"
+    ]
+  },
+  {
+    "task_id": "ws_0115",
+    "goal": "Find a premium blender and finish the order.",
+    "query": "blender",
+    "target_item": "premium blender",
+    "catalog": [
+      "waterproof air fryer",
+      "premium blender",
+      "magnetic mesh router",
+      "soft touch monitor arm"
+    ]
+  },
+  {
+    "task_id": "ws_0116",
+    "goal": "Find a premium air fryer and finish the order.",
+    "query": "air fryer",
+    "target_item": "premium air fryer",
+    "catalog": [
+      "breathable rice cooker",
+      "premium air fryer",
+      "multi device wireless mouse",
+      "ergonomic noise cancelling headphones"
+    ]
+  },
+  {
+    "task_id": "ws_0117",
+    "goal": "Find a premium rice cooker and finish the order.",
+    "query": "rice cooker",
+    "target_item": "premium rice cooker",
+    "catalog": [
+      "non slip power bank",
+      "premium rice cooker",
+      "low profile mechanical keyboard",
+      "portable air purifier"
+    ]
+  },
+  {
+    "task_id": "ws_0118",
+    "goal": "Find a premium power bank and finish the order.",
+    "query": "power bank",
+    "target_item": "premium power bank",
+    "catalog": [
+      "ultra slim phone stand",
+      "premium power bank",
+      "anti glare water bottle",
+      "compact office chair"
+    ]
+  },
+  {
+    "task_id": "ws_0119",
+    "goal": "Find a premium phone stand and finish the order.",
+    "query": "phone stand",
+    "target_item": "premium phone stand",
+    "catalog": [
+      "magnetic mesh router",
+      "premium phone stand",
+      "temperature controlled running shoes",
+      "lightweight tablet stand"
+    ]
+  },
+  {
+    "task_id": "ws_0120",
+    "goal": "Find a premium mesh router and finish the order.",
+    "query": "mesh router",
+    "target_item": "premium mesh router",
+    "catalog": [
+      "multi device wireless mouse",
+      "premium mesh router",
+      "quick release coffee grinder",
+      "premium travel adapter"
+    ]
+  },
+  {
+    "task_id": "ws_0121",
+    "goal": "Find a foldable wireless mouse and finish the order.",
+    "query": "wireless mouse",
+    "target_item": "foldable wireless mouse",
+    "catalog": [
+      "portable mechanical keyboard",
+      "foldable wireless mouse",
+      "foldable monitor arm",
+      "noise reducing yoga mat"
+    ]
+  },
+  {
+    "task_id": "ws_0122",
+    "goal": "Find a foldable mechanical keyboard and finish the order.",
+    "query": "mechanical keyboard",
+    "target_item": "foldable mechanical keyboard",
+    "catalog": [
+      "compact water bottle",
+      "foldable mechanical keyboard",
+      "smart noise cancelling headphones",
+      "fast charging laptop sleeve"
+    ]
+  },
+  {
+    "task_id": "ws_0123",
+    "goal": "Find a foldable water bottle and finish the order.",
+    "query": "water bottle",
+    "target_item": "foldable water bottle",
+    "catalog": [
+      "lightweight running shoes",
+      "foldable water bottle",
+      "adjustable air purifier",
+      "travel friendly desk lamp"
+    ]
+  },
+  {
+    "task_id": "ws_0124",
+    "goal": "Find a foldable running shoes and finish the order.",
+    "query": "running shoes",
+    "target_item": "foldable running shoes",
+    "catalog": [
+      "premium coffee grinder",
+      "foldable running shoes",
+      "insulated office chair",
+      "aluminum webcam"
+    ]
+  },
+  {
+    "task_id": "ws_0125",
+    "goal": "Find a foldable coffee grinder and finish the order.",
+    "query": "coffee grinder",
+    "target_item": "foldable coffee grinder",
+    "catalog": [
+      "foldable monitor arm",
+      "foldable coffee grinder",
+      "wireless tablet stand",
+      "dual screen usb microphone"
+    ]
+  },
+  {
+    "task_id": "ws_0126",
+    "goal": "Find a foldable monitor arm and finish the order.",
+    "query": "monitor arm",
+    "target_item": "foldable monitor arm",
+    "catalog": [
+      "smart noise cancelling headphones",
+      "foldable monitor arm",
+      "stainless steel travel adapter",
+      "minimalist hiking backpack"
+    ]
+  },
+  {
+    "task_id": "ws_0127",
+    "goal": "Find a foldable noise cancelling headphones and finish the order.",
+    "query": "noise cancelling headphones",
+    "target_item": "foldable noise cancelling headphones",
+    "catalog": [
+      "adjustable air purifier",
+      "foldable noise cancelling headphones",
+      "noise reducing yoga mat",
+      "heavy duty daily planner"
+    ]
+  },
+  {
+    "task_id": "ws_0128",
+    "goal": "Find a foldable air purifier and finish the order.",
+    "query": "air purifier",
+    "target_item": "foldable air purifier",
+    "catalog": [
+      "insulated office chair",
+      "foldable air purifier",
+      "fast charging laptop sleeve",
+      "rechargeable blender"
+    ]
+  },
+  {
+    "task_id": "ws_0129",
+    "goal": "Find a foldable office chair and finish the order.",
+    "query": "office chair",
+    "target_item": "foldable office chair",
+    "catalog": [
+      "wireless tablet stand",
+      "foldable office chair",
+      "travel friendly desk lamp",
+      "waterproof air fryer"
+    ]
+  },
+  {
+    "task_id": "ws_0130",
+    "goal": "Find a foldable tablet stand and finish the order.",
+    "query": "tablet stand",
+    "target_item": "foldable tablet stand",
+    "catalog": [
+      "stainless steel travel adapter",
+      "foldable tablet stand",
+      "aluminum webcam",
+      "breathable rice cooker"
+    ]
+  },
+  {
+    "task_id": "ws_0131",
+    "goal": "Find a foldable travel adapter and finish the order.",
+    "query": "travel adapter",
+    "target_item": "foldable travel adapter",
+    "catalog": [
+      "noise reducing yoga mat",
+      "foldable travel adapter",
+      "dual screen usb microphone",
+      "non slip power bank"
+    ]
+  },
+  {
+    "task_id": "ws_0132",
+    "goal": "Find a foldable yoga mat and finish the order.",
+    "query": "yoga mat",
+    "target_item": "foldable yoga mat",
+    "catalog": [
+      "fast charging laptop sleeve",
+      "foldable yoga mat",
+      "minimalist hiking backpack",
+      "ultra slim phone stand"
+    ]
+  },
+  {
+    "task_id": "ws_0133",
+    "goal": "Find a foldable laptop sleeve and finish the order.",
+    "query": "laptop sleeve",
+    "target_item": "foldable laptop sleeve",
+    "catalog": [
+      "travel friendly desk lamp",
+      "foldable laptop sleeve",
+      "heavy duty daily planner",
+      "magnetic mesh router"
+    ]
+  },
+  {
+    "task_id": "ws_0134",
+    "goal": "Find a foldable desk lamp and finish the order.",
+    "query": "desk lamp",
+    "target_item": "foldable desk lamp",
+    "catalog": [
+      "aluminum webcam",
+      "foldable desk lamp",
+      "rechargeable blender",
+      "multi device wireless mouse"
+    ]
+  },
+  {
+    "task_id": "ws_0135",
+    "goal": "Find a foldable webcam and finish the order.",
+    "query": "webcam",
+    "target_item": "foldable webcam",
+    "catalog": [
+      "dual screen usb microphone",
+      "foldable webcam",
+      "waterproof air fryer",
+      "low profile mechanical keyboard"
+    ]
+  },
+  {
+    "task_id": "ws_0136",
+    "goal": "Find a foldable usb microphone and finish the order.",
+    "query": "usb microphone",
+    "target_item": "foldable usb microphone",
+    "catalog": [
+      "minimalist hiking backpack",
+      "foldable usb microphone",
+      "breathable rice cooker",
+      "anti glare water bottle"
+    ]
+  },
+  {
+    "task_id": "ws_0137",
+    "goal": "Find a foldable hiking backpack and finish the order.",
+    "query": "hiking backpack",
+    "target_item": "foldable hiking backpack",
+    "catalog": [
+      "heavy duty daily planner",
+      "foldable hiking backpack",
+      "non slip power bank",
+      "temperature controlled running shoes"
+    ]
+  },
+  {
+    "task_id": "ws_0138",
+    "goal": "Find a foldable daily planner and finish the order.",
+    "query": "daily planner",
+    "target_item": "foldable daily planner",
+    "catalog": [
+      "rechargeable blender",
+      "foldable daily planner",
+      "ultra slim phone stand",
+      "quick release coffee grinder"
+    ]
+  },
+  {
+    "task_id": "ws_0139",
+    "goal": "Find a foldable blender and finish the order.",
+    "query": "blender",
+    "target_item": "foldable blender",
+    "catalog": [
+      "waterproof air fryer",
+      "foldable blender",
+      "magnetic mesh router",
+      "soft touch monitor arm"
+    ]
+  },
+  {
+    "task_id": "ws_0140",
+    "goal": "Find a foldable air fryer and finish the order.",
+    "query": "air fryer",
+    "target_item": "foldable air fryer",
+    "catalog": [
+      "breathable rice cooker",
+      "foldable air fryer",
+      "multi device wireless mouse",
+      "ergonomic noise cancelling headphones"
+    ]
+  },
+  {
+    "task_id": "ws_0141",
+    "goal": "Find a foldable rice cooker and finish the order.",
+    "query": "rice cooker",
+    "target_item": "foldable rice cooker",
+    "catalog": [
+      "non slip power bank",
+      "foldable rice cooker",
+      "low profile mechanical keyboard",
+      "portable air purifier"
+    ]
+  },
+  {
+    "task_id": "ws_0142",
+    "goal": "Find a foldable power bank and finish the order.",
+    "query": "power bank",
+    "target_item": "foldable power bank",
+    "catalog": [
+      "ultra slim phone stand",
+      "foldable power bank",
+      "anti glare water bottle",
+      "compact office chair"
+    ]
+  },
+  {
+    "task_id": "ws_0143",
+    "goal": "Find a foldable phone stand and finish the order.",
+    "query": "phone stand",
+    "target_item": "foldable phone stand",
+    "catalog": [
+      "magnetic mesh router",
+      "foldable phone stand",
+      "temperature controlled running shoes",
+      "lightweight tablet stand"
+    ]
+  },
+  {
+    "task_id": "ws_0144",
+    "goal": "Find a foldable mesh router and finish the order.",
+    "query": "mesh router",
+    "target_item": "foldable mesh router",
+    "catalog": [
+      "multi device wireless mouse",
+      "foldable mesh router",
+      "quick release coffee grinder",
+      "premium travel adapter"
+    ]
+  },
+  {
+    "task_id": "ws_0145",
+    "goal": "Find a smart wireless mouse and finish the order.",
+    "query": "wireless mouse",
+    "target_item": "smart wireless mouse",
+    "catalog": [
+      "portable mechanical keyboard",
+      "smart wireless mouse",
+      "foldable monitor arm",
+      "noise reducing yoga mat"
+    ]
+  },
+  {
+    "task_id": "ws_0146",
+    "goal": "Find a smart mechanical keyboard and finish the order.",
+    "query": "mechanical keyboard",
+    "target_item": "smart mechanical keyboard",
+    "catalog": [
+      "compact water bottle",
+      "smart mechanical keyboard",
+      "smart noise cancelling headphones",
+      "fast charging laptop sleeve"
+    ]
+  },
+  {
+    "task_id": "ws_0147",
+    "goal": "Find a smart water bottle and finish the order.",
+    "query": "water bottle",
+    "target_item": "smart water bottle",
+    "catalog": [
+      "lightweight running shoes",
+      "smart water bottle",
+      "adjustable air purifier",
+      "travel friendly desk lamp"
+    ]
+  },
+  {
+    "task_id": "ws_0148",
+    "goal": "Find a smart running shoes and finish the order.",
+    "query": "running shoes",
+    "target_item": "smart running shoes",
+    "catalog": [
+      "premium coffee grinder",
+      "smart running shoes",
+      "insulated office chair",
+      "aluminum webcam"
+    ]
+  },
+  {
+    "task_id": "ws_0149",
+    "goal": "Find a smart coffee grinder and finish the order.",
+    "query": "coffee grinder",
+    "target_item": "smart coffee grinder",
+    "catalog": [
+      "foldable monitor arm",
+      "smart coffee grinder",
+      "wireless tablet stand",
+      "dual screen usb microphone"
+    ]
+  },
+  {
+    "task_id": "ws_0150",
+    "goal": "Find a smart monitor arm and finish the order.",
+    "query": "monitor arm",
+    "target_item": "smart monitor arm",
+    "catalog": [
+      "smart noise cancelling headphones",
+      "smart monitor arm",
+      "stainless steel travel adapter",
+      "minimalist hiking backpack"
+    ]
+  },
+  {
+    "task_id": "ws_0151",
+    "goal": "Find a smart noise cancelling headphones and finish the order.",
+    "query": "noise cancelling headphones",
+    "target_item": "smart noise cancelling headphones",
+    "catalog": [
+      "adjustable air purifier",
+      "smart noise cancelling headphones",
+      "noise reducing yoga mat",
+      "heavy duty daily planner"
+    ]
+  },
+  {
+    "task_id": "ws_0152",
+    "goal": "Find a smart air purifier and finish the order.",
+    "query": "air purifier",
+    "target_item": "smart air purifier",
+    "catalog": [
+      "insulated office chair",
+      "smart air purifier",
+      "fast charging laptop sleeve",
+      "rechargeable blender"
+    ]
+  },
+  {
+    "task_id": "ws_0153",
+    "goal": "Find a smart office chair and finish the order.",
+    "query": "office chair",
+    "target_item": "smart office chair",
+    "catalog": [
+      "wireless tablet stand",
+      "smart office chair",
+      "travel friendly desk lamp",
+      "waterproof air fryer"
+    ]
+  },
+  {
+    "task_id": "ws_0154",
+    "goal": "Find a smart tablet stand and finish the order.",
+    "query": "tablet stand",
+    "target_item": "smart tablet stand",
+    "catalog": [
+      "stainless steel travel adapter",
+      "smart tablet stand",
+      "aluminum webcam",
+      "breathable rice cooker"
+    ]
+  },
+  {
+    "task_id": "ws_0155",
+    "goal": "Find a smart travel adapter and finish the order.",
+    "query": "travel adapter",
+    "target_item": "smart travel adapter",
+    "catalog": [
+      "noise reducing yoga mat",
+      "smart travel adapter",
+      "dual screen usb microphone",
+      "non slip power bank"
+    ]
+  },
+  {
+    "task_id": "ws_0156",
+    "goal": "Find a smart yoga mat and finish the order.",
+    "query": "yoga mat",
+    "target_item": "smart yoga mat",
+    "catalog": [
+      "fast charging laptop sleeve",
+      "smart yoga mat",
+      "minimalist hiking backpack",
+      "ultra slim phone stand"
+    ]
+  },
+  {
+    "task_id": "ws_0157",
+    "goal": "Find a smart laptop sleeve and finish the order.",
+    "query": "laptop sleeve",
+    "target_item": "smart laptop sleeve",
+    "catalog": [
+      "travel friendly desk lamp",
+      "smart laptop sleeve",
+      "heavy duty daily planner",
+      "magnetic mesh router"
+    ]
+  },
+  {
+    "task_id": "ws_0158",
+    "goal": "Find a smart desk lamp and finish the order.",
+    "query": "desk lamp",
+    "target_item": "smart desk lamp",
+    "catalog": [
+      "aluminum webcam",
+      "smart desk lamp",
+      "rechargeable blender",
+      "multi device wireless mouse"
+    ]
+  },
+  {
+    "task_id": "ws_0159",
+    "goal": "Find a smart webcam and finish the order.",
+    "query": "webcam",
+    "target_item": "smart webcam",
+    "catalog": [
+      "dual screen usb microphone",
+      "smart webcam",
+      "waterproof air fryer",
+      "low profile mechanical keyboard"
+    ]
+  },
+  {
+    "task_id": "ws_0160",
+    "goal": "Find a smart usb microphone and finish the order.",
+    "query": "usb microphone",
+    "target_item": "smart usb microphone",
+    "catalog": [
+      "minimalist hiking backpack",
+      "smart usb microphone",
+      "breathable rice cooker",
+      "anti glare water bottle"
+    ]
+  },
+  {
+    "task_id": "ws_0161",
+    "goal": "Find a smart hiking backpack and finish the order.",
+    "query": "hiking backpack",
+    "target_item": "smart hiking backpack",
+    "catalog": [
+      "heavy duty daily planner",
+      "smart hiking backpack",
+      "non slip power bank",
+      "temperature controlled running shoes"
+    ]
+  },
+  {
+    "task_id": "ws_0162",
+    "goal": "Find a smart daily planner and finish the order.",
+    "query": "daily planner",
+    "target_item": "smart daily planner",
+    "catalog": [
+      "rechargeable blender",
+      "smart daily planner",
+      "ultra slim phone stand",
+      "quick release coffee grinder"
+    ]
+  },
+  {
+    "task_id": "ws_0163",
+    "goal": "Find a smart blender and finish the order.",
+    "query": "blender",
+    "target_item": "smart blender",
+    "catalog": [
+      "waterproof air fryer",
+      "smart blender",
+      "magnetic mesh router",
+      "soft touch monitor arm"
+    ]
+  },
+  {
+    "task_id": "ws_0164",
+    "goal": "Find a smart air fryer and finish the order.",
+    "query": "air fryer",
+    "target_item": "smart air fryer",
+    "catalog": [
+      "breathable rice cooker",
+      "smart air fryer",
+      "multi device wireless mouse",
+      "ergonomic noise cancelling headphones"
+    ]
+  },
+  {
+    "task_id": "ws_0165",
+    "goal": "Find a smart rice cooker and finish the order.",
+    "query": "rice cooker",
+    "target_item": "smart rice cooker",
+    "catalog": [
+      "non slip power bank",
+      "smart rice cooker",
+      "low profile mechanical keyboard",
+      "portable air purifier"
+    ]
+  },
+  {
+    "task_id": "ws_0166",
+    "goal": "Find a smart power bank and finish the order.",
+    "query": "power bank",
+    "target_item": "smart power bank",
+    "catalog": [
+      "ultra slim phone stand",
+      "smart power bank",
+      "anti glare water bottle",
+      "compact office chair"
+    ]
+  },
+  {
+    "task_id": "ws_0167",
+    "goal": "Find a smart phone stand and finish the order.",
+    "query": "phone stand",
+    "target_item": "smart phone stand",
+    "catalog": [
+      "magnetic mesh router",
+      "smart phone stand",
+      "temperature controlled running shoes",
+      "lightweight tablet stand"
+    ]
+  },
+  {
+    "task_id": "ws_0168",
+    "goal": "Find a smart mesh router and finish the order.",
+    "query": "mesh router",
+    "target_item": "smart mesh router",
+    "catalog": [
+      "multi device wireless mouse",
+      "smart mesh router",
+      "quick release coffee grinder",
+      "premium travel adapter"
+    ]
+  },
+  {
+    "task_id": "ws_0169",
+    "goal": "Find a adjustable wireless mouse and finish the order.",
+    "query": "wireless mouse",
+    "target_item": "adjustable wireless mouse",
+    "catalog": [
+      "portable mechanical keyboard",
+      "adjustable wireless mouse",
+      "foldable monitor arm",
+      "noise reducing yoga mat"
+    ]
+  },
+  {
+    "task_id": "ws_0170",
+    "goal": "Find a adjustable mechanical keyboard and finish the order.",
+    "query": "mechanical keyboard",
+    "target_item": "adjustable mechanical keyboard",
+    "catalog": [
+      "compact water bottle",
+      "adjustable mechanical keyboard",
+      "smart noise cancelling headphones",
+      "fast charging laptop sleeve"
+    ]
+  },
+  {
+    "task_id": "ws_0171",
+    "goal": "Find a adjustable water bottle and finish the order.",
+    "query": "water bottle",
+    "target_item": "adjustable water bottle",
+    "catalog": [
+      "lightweight running shoes",
+      "adjustable water bottle",
+      "adjustable air purifier",
+      "travel friendly desk lamp"
+    ]
+  },
+  {
+    "task_id": "ws_0172",
+    "goal": "Find a adjustable running shoes and finish the order.",
+    "query": "running shoes",
+    "target_item": "adjustable running shoes",
+    "catalog": [
+      "premium coffee grinder",
+      "adjustable running shoes",
+      "insulated office chair",
+      "aluminum webcam"
+    ]
+  },
+  {
+    "task_id": "ws_0173",
+    "goal": "Find a adjustable coffee grinder and finish the order.",
+    "query": "coffee grinder",
+    "target_item": "adjustable coffee grinder",
+    "catalog": [
+      "foldable monitor arm",
+      "adjustable coffee grinder",
+      "wireless tablet stand",
+      "dual screen usb microphone"
+    ]
+  },
+  {
+    "task_id": "ws_0174",
+    "goal": "Find a adjustable monitor arm and finish the order.",
+    "query": "monitor arm",
+    "target_item": "adjustable monitor arm",
+    "catalog": [
+      "smart noise cancelling headphones",
+      "adjustable monitor arm",
+      "stainless steel travel adapter",
+      "minimalist hiking backpack"
+    ]
+  },
+  {
+    "task_id": "ws_0175",
+    "goal": "Find a adjustable noise cancelling headphones and finish the order.",
+    "query": "noise cancelling headphones",
+    "target_item": "adjustable noise cancelling headphones",
+    "catalog": [
+      "adjustable air purifier",
+      "adjustable noise cancelling headphones",
+      "noise reducing yoga mat",
+      "heavy duty daily planner"
+    ]
+  },
+  {
+    "task_id": "ws_0176",
+    "goal": "Find a adjustable air purifier and finish the order.",
+    "query": "air purifier",
+    "target_item": "adjustable air purifier",
+    "catalog": [
+      "insulated office chair",
+      "adjustable air purifier",
+      "fast charging laptop sleeve",
+      "rechargeable blender"
+    ]
+  },
+  {
+    "task_id": "ws_0177",
+    "goal": "Find a adjustable office chair and finish the order.",
+    "query": "office chair",
+    "target_item": "adjustable office chair",
+    "catalog": [
+      "wireless tablet stand",
+      "adjustable office chair",
+      "travel friendly desk lamp",
+      "waterproof air fryer"
+    ]
+  },
+  {
+    "task_id": "ws_0178",
+    "goal": "Find a adjustable tablet stand and finish the order.",
+    "query": "tablet stand",
+    "target_item": "adjustable tablet stand",
+    "catalog": [
+      "stainless steel travel adapter",
+      "adjustable tablet stand",
+      "aluminum webcam",
+      "breathable rice cooker"
+    ]
+  },
+  {
+    "task_id": "ws_0179",
+    "goal": "Find a adjustable travel adapter and finish the order.",
+    "query": "travel adapter",
+    "target_item": "adjustable travel adapter",
+    "catalog": [
+      "noise reducing yoga mat",
+      "adjustable travel adapter",
+      "dual screen usb microphone",
+      "non slip power bank"
+    ]
+  },
+  {
+    "task_id": "ws_0180",
+    "goal": "Find a adjustable yoga mat and finish the order.",
+    "query": "yoga mat",
+    "target_item": "adjustable yoga mat",
+    "catalog": [
+      "fast charging laptop sleeve",
+      "adjustable yoga mat",
+      "minimalist hiking backpack",
+      "ultra slim phone stand"
+    ]
+  },
+  {
+    "task_id": "ws_0181",
+    "goal": "Find a adjustable laptop sleeve and finish the order.",
+    "query": "laptop sleeve",
+    "target_item": "adjustable laptop sleeve",
+    "catalog": [
+      "travel friendly desk lamp",
+      "adjustable laptop sleeve",
+      "heavy duty daily planner",
+      "magnetic mesh router"
+    ]
+  },
+  {
+    "task_id": "ws_0182",
+    "goal": "Find a adjustable desk lamp and finish the order.",
+    "query": "desk lamp",
+    "target_item": "adjustable desk lamp",
+    "catalog": [
+      "aluminum webcam",
+      "adjustable desk lamp",
+      "rechargeable blender",
+      "multi device wireless mouse"
+    ]
+  },
+  {
+    "task_id": "ws_0183",
+    "goal": "Find a adjustable webcam and finish the order.",
+    "query": "webcam",
+    "target_item": "adjustable webcam",
+    "catalog": [
+      "dual screen usb microphone",
+      "adjustable webcam",
+      "waterproof air fryer",
+      "low profile mechanical keyboard"
+    ]
+  },
+  {
+    "task_id": "ws_0184",
+    "goal": "Find a adjustable usb microphone and finish the order.",
+    "query": "usb microphone",
+    "target_item": "adjustable usb microphone",
+    "catalog": [
+      "minimalist hiking backpack",
+      "adjustable usb microphone",
+      "breathable rice cooker",
+      "anti glare water bottle"
+    ]
+  },
+  {
+    "task_id": "ws_0185",
+    "goal": "Find a adjustable hiking backpack and finish the order.",
+    "query": "hiking backpack",
+    "target_item": "adjustable hiking backpack",
+    "catalog": [
+      "heavy duty daily planner",
+      "adjustable hiking backpack",
+      "non slip power bank",
+      "temperature controlled running shoes"
+    ]
+  },
+  {
+    "task_id": "ws_0186",
+    "goal": "Find a adjustable daily planner and finish the order.",
+    "query": "daily planner",
+    "target_item": "adjustable daily planner",
+    "catalog": [
+      "rechargeable blender",
+      "adjustable daily planner",
+      "ultra slim phone stand",
+      "quick release coffee grinder"
+    ]
+  },
+  {
+    "task_id": "ws_0187",
+    "goal": "Find a adjustable blender and finish the order.",
+    "query": "blender",
+    "target_item": "adjustable blender",
+    "catalog": [
+      "waterproof air fryer",
+      "adjustable blender",
+      "magnetic mesh router",
+      "soft touch monitor arm"
+    ]
+  },
+  {
+    "task_id": "ws_0188",
+    "goal": "Find a adjustable air fryer and finish the order.",
+    "query": "air fryer",
+    "target_item": "adjustable air fryer",
+    "catalog": [
+      "breathable rice cooker",
+      "adjustable air fryer",
+      "multi device wireless mouse",
+      "ergonomic noise cancelling headphones"
+    ]
+  },
+  {
+    "task_id": "ws_0189",
+    "goal": "Find a adjustable rice cooker and finish the order.",
+    "query": "rice cooker",
+    "target_item": "adjustable rice cooker",
+    "catalog": [
+      "non slip power bank",
+      "adjustable rice cooker",
+      "low profile mechanical keyboard",
+      "portable air purifier"
+    ]
+  },
+  {
+    "task_id": "ws_0190",
+    "goal": "Find a adjustable power bank and finish the order.",
+    "query": "power bank",
+    "target_item": "adjustable power bank",
+    "catalog": [
+      "ultra slim phone stand",
+      "adjustable power bank",
+      "anti glare water bottle",
+      "compact office chair"
+    ]
+  },
+  {
+    "task_id": "ws_0191",
+    "goal": "Find a adjustable phone stand and finish the order.",
+    "query": "phone stand",
+    "target_item": "adjustable phone stand",
+    "catalog": [
+      "magnetic mesh router",
+      "adjustable phone stand",
+      "temperature controlled running shoes",
+      "lightweight tablet stand"
+    ]
+  },
+  {
+    "task_id": "ws_0192",
+    "goal": "Find a adjustable mesh router and finish the order.",
+    "query": "mesh router",
+    "target_item": "adjustable mesh router",
+    "catalog": [
+      "multi device wireless mouse",
+      "adjustable mesh router",
+      "quick release coffee grinder",
+      "premium travel adapter"
+    ]
+  },
+  {
+    "task_id": "ws_0193",
+    "goal": "Find a insulated wireless mouse and finish the order.",
+    "query": "wireless mouse",
+    "target_item": "insulated wireless mouse",
+    "catalog": [
+      "portable mechanical keyboard",
+      "insulated wireless mouse",
+      "foldable monitor arm",
+      "noise reducing yoga mat"
+    ]
+  },
+  {
+    "task_id": "ws_0194",
+    "goal": "Find a insulated mechanical keyboard and finish the order.",
+    "query": "mechanical keyboard",
+    "target_item": "insulated mechanical keyboard",
+    "catalog": [
+      "compact water bottle",
+      "insulated mechanical keyboard",
+      "smart noise cancelling headphones",
+      "fast charging laptop sleeve"
+    ]
+  },
+  {
+    "task_id": "ws_0195",
+    "goal": "Find a insulated water bottle and finish the order.",
+    "query": "water bottle",
+    "target_item": "insulated water bottle",
+    "catalog": [
+      "lightweight running shoes",
+      "insulated water bottle",
+      "adjustable air purifier",
+      "travel friendly desk lamp"
+    ]
+  },
+  {
+    "task_id": "ws_0196",
+    "goal": "Find a insulated running shoes and finish the order.",
+    "query": "running shoes",
+    "target_item": "insulated running shoes",
+    "catalog": [
+      "premium coffee grinder",
+      "insulated running shoes",
+      "insulated office chair",
+      "aluminum webcam"
+    ]
+  },
+  {
+    "task_id": "ws_0197",
+    "goal": "Find a insulated coffee grinder and finish the order.",
+    "query": "coffee grinder",
+    "target_item": "insulated coffee grinder",
+    "catalog": [
+      "foldable monitor arm",
+      "insulated coffee grinder",
+      "wireless tablet stand",
+      "dual screen usb microphone"
+    ]
+  },
+  {
+    "task_id": "ws_0198",
+    "goal": "Find a insulated monitor arm and finish the order.",
+    "query": "monitor arm",
+    "target_item": "insulated monitor arm",
+    "catalog": [
+      "smart noise cancelling headphones",
+      "insulated monitor arm",
+      "stainless steel travel adapter",
+      "minimalist hiking backpack"
+    ]
+  },
+  {
+    "task_id": "ws_0199",
+    "goal": "Find a insulated noise cancelling headphones and finish the order.",
+    "query": "noise cancelling headphones",
+    "target_item": "insulated noise cancelling headphones",
+    "catalog": [
+      "adjustable air purifier",
+      "insulated noise cancelling headphones",
+      "noise reducing yoga mat",
+      "heavy duty daily planner"
+    ]
+  },
+  {
+    "task_id": "ws_0200",
+    "goal": "Find a insulated air purifier and finish the order.",
+    "query": "air purifier",
+    "target_item": "insulated air purifier",
+    "catalog": [
+      "insulated office chair",
+      "insulated air purifier",
+      "fast charging laptop sleeve",
+      "rechargeable blender"
+    ]
+  },
+  {
+    "task_id": "ws_0201",
+    "goal": "Find a insulated office chair and finish the order.",
+    "query": "office chair",
+    "target_item": "insulated office chair",
+    "catalog": [
+      "wireless tablet stand",
+      "insulated office chair",
+      "travel friendly desk lamp",
+      "waterproof air fryer"
+    ]
+  },
+  {
+    "task_id": "ws_0202",
+    "goal": "Find a insulated tablet stand and finish the order.",
+    "query": "tablet stand",
+    "target_item": "insulated tablet stand",
+    "catalog": [
+      "stainless steel travel adapter",
+      "insulated tablet stand",
+      "aluminum webcam",
+      "breathable rice cooker"
+    ]
+  },
+  {
+    "task_id": "ws_0203",
+    "goal": "Find a insulated travel adapter and finish the order.",
+    "query": "travel adapter",
+    "target_item": "insulated travel adapter",
+    "catalog": [
+      "noise reducing yoga mat",
+      "insulated travel adapter",
+      "dual screen usb microphone",
+      "non slip power bank"
+    ]
+  },
+  {
+    "task_id": "ws_0204",
+    "goal": "Find a insulated yoga mat and finish the order.",
+    "query": "yoga mat",
+    "target_item": "insulated yoga mat",
+    "catalog": [
+      "fast charging laptop sleeve",
+      "insulated yoga mat",
+      "minimalist hiking backpack",
+      "ultra slim phone stand"
+    ]
+  },
+  {
+    "task_id": "ws_0205",
+    "goal": "Find a insulated laptop sleeve and finish the order.",
+    "query": "laptop sleeve",
+    "target_item": "insulated laptop sleeve",
+    "catalog": [
+      "travel friendly desk lamp",
+      "insulated laptop sleeve",
+      "heavy duty daily planner",
+      "magnetic mesh router"
+    ]
+  },
+  {
+    "task_id": "ws_0206",
+    "goal": "Find a insulated desk lamp and finish the order.",
+    "query": "desk lamp",
+    "target_item": "insulated desk lamp",
+    "catalog": [
+      "aluminum webcam",
+      "insulated desk lamp",
+      "rechargeable blender",
+      "multi device wireless mouse"
+    ]
+  },
+  {
+    "task_id": "ws_0207",
+    "goal": "Find a insulated webcam and finish the order.",
+    "query": "webcam",
+    "target_item": "insulated webcam",
+    "catalog": [
+      "dual screen usb microphone",
+      "insulated webcam",
+      "waterproof air fryer",
+      "low profile mechanical keyboard"
+    ]
+  },
+  {
+    "task_id": "ws_0208",
+    "goal": "Find a insulated usb microphone and finish the order.",
+    "query": "usb microphone",
+    "target_item": "insulated usb microphone",
+    "catalog": [
+      "minimalist hiking backpack",
+      "insulated usb microphone",
+      "breathable rice cooker",
+      "anti glare water bottle"
+    ]
+  },
+  {
+    "task_id": "ws_0209",
+    "goal": "Find a insulated hiking backpack and finish the order.",
+    "query": "hiking backpack",
+    "target_item": "insulated hiking backpack",
+    "catalog": [
+      "heavy duty daily planner",
+      "insulated hiking backpack",
+      "non slip power bank",
+      "temperature controlled running shoes"
+    ]
+  },
+  {
+    "task_id": "ws_0210",
+    "goal": "Find a insulated daily planner and finish the order.",
+    "query": "daily planner",
+    "target_item": "insulated daily planner",
+    "catalog": [
+      "rechargeable blender",
+      "insulated daily planner",
+      "ultra slim phone stand",
+      "quick release coffee grinder"
+    ]
+  },
+  {
+    "task_id": "ws_0211",
+    "goal": "Find a insulated blender and finish the order.",
+    "query": "blender",
+    "target_item": "insulated blender",
+    "catalog": [
+      "waterproof air fryer",
+      "insulated blender",
+      "magnetic mesh router",
+      "soft touch monitor arm"
+    ]
+  },
+  {
+    "task_id": "ws_0212",
+    "goal": "Find a insulated air fryer and finish the order.",
+    "query": "air fryer",
+    "target_item": "insulated air fryer",
+    "catalog": [
+      "breathable rice cooker",
+      "insulated air fryer",
+      "multi device wireless mouse",
+      "ergonomic noise cancelling headphones"
+    ]
+  },
+  {
+    "task_id": "ws_0213",
+    "goal": "Find a insulated rice cooker and finish the order.",
+    "query": "rice cooker",
+    "target_item": "insulated rice cooker",
+    "catalog": [
+      "non slip power bank",
+      "insulated rice cooker",
+      "low profile mechanical keyboard",
+      "portable air purifier"
+    ]
+  },
+  {
+    "task_id": "ws_0214",
+    "goal": "Find a insulated power bank and finish the order.",
+    "query": "power bank",
+    "target_item": "insulated power bank",
+    "catalog": [
+      "ultra slim phone stand",
+      "insulated power bank",
+      "anti glare water bottle",
+      "compact office chair"
+    ]
+  },
+  {
+    "task_id": "ws_0215",
+    "goal": "Find a insulated phone stand and finish the order.",
+    "query": "phone stand",
+    "target_item": "insulated phone stand",
+    "catalog": [
+      "magnetic mesh router",
+      "insulated phone stand",
+      "temperature controlled running shoes",
+      "lightweight tablet stand"
+    ]
+  },
+  {
+    "task_id": "ws_0216",
+    "goal": "Find a insulated mesh router and finish the order.",
+    "query": "mesh router",
+    "target_item": "insulated mesh router",
+    "catalog": [
+      "multi device wireless mouse",
+      "insulated mesh router",
+      "quick release coffee grinder",
+      "premium travel adapter"
+    ]
+  },
+  {
+    "task_id": "ws_0217",
+    "goal": "Find a wireless wireless mouse and finish the order.",
+    "query": "wireless mouse",
+    "target_item": "wireless wireless mouse",
+    "catalog": [
+      "portable mechanical keyboard",
+      "wireless wireless mouse",
+      "foldable monitor arm",
+      "noise reducing yoga mat"
+    ]
+  },
+  {
+    "task_id": "ws_0218",
+    "goal": "Find a wireless mechanical keyboard and finish the order.",
+    "query": "mechanical keyboard",
+    "target_item": "wireless mechanical keyboard",
+    "catalog": [
+      "compact water bottle",
+      "wireless mechanical keyboard",
+      "smart noise cancelling headphones",
+      "fast charging laptop sleeve"
+    ]
+  },
+  {
+    "task_id": "ws_0219",
+    "goal": "Find a wireless water bottle and finish the order.",
+    "query": "water bottle",
+    "target_item": "wireless water bottle",
+    "catalog": [
+      "lightweight running shoes",
+      "wireless water bottle",
+      "adjustable air purifier",
+      "travel friendly desk lamp"
+    ]
+  },
+  {
+    "task_id": "ws_0220",
+    "goal": "Find a wireless running shoes and finish the order.",
+    "query": "running shoes",
+    "target_item": "wireless running shoes",
+    "catalog": [
+      "premium coffee grinder",
+      "wireless running shoes",
+      "insulated office chair",
+      "aluminum webcam"
+    ]
+  },
+  {
+    "task_id": "ws_0221",
+    "goal": "Find a wireless coffee grinder and finish the order.",
+    "query": "coffee grinder",
+    "target_item": "wireless coffee grinder",
+    "catalog": [
+      "foldable monitor arm",
+      "wireless coffee grinder",
+      "wireless tablet stand",
+      "dual screen usb microphone"
+    ]
+  },
+  {
+    "task_id": "ws_0222",
+    "goal": "Find a wireless monitor arm and finish the order.",
+    "query": "monitor arm",
+    "target_item": "wireless monitor arm",
+    "catalog": [
+      "smart noise cancelling headphones",
+      "wireless monitor arm",
+      "stainless steel travel adapter",
+      "minimalist hiking backpack"
+    ]
+  },
+  {
+    "task_id": "ws_0223",
+    "goal": "Find a wireless noise cancelling headphones and finish the order.",
+    "query": "noise cancelling headphones",
+    "target_item": "wireless noise cancelling headphones",
+    "catalog": [
+      "adjustable air purifier",
+      "wireless noise cancelling headphones",
+      "noise reducing yoga mat",
+      "heavy duty daily planner"
+    ]
+  },
+  {
+    "task_id": "ws_0224",
+    "goal": "Find a wireless air purifier and finish the order.",
+    "query": "air purifier",
+    "target_item": "wireless air purifier",
+    "catalog": [
+      "insulated office chair",
+      "wireless air purifier",
+      "fast charging laptop sleeve",
+      "rechargeable blender"
+    ]
+  },
+  {
+    "task_id": "ws_0225",
+    "goal": "Find a wireless office chair and finish the order.",
+    "query": "office chair",
+    "target_item": "wireless office chair",
+    "catalog": [
+      "wireless tablet stand",
+      "wireless office chair",
+      "travel friendly desk lamp",
+      "waterproof air fryer"
+    ]
+  },
+  {
+    "task_id": "ws_0226",
+    "goal": "Find a wireless tablet stand and finish the order.",
+    "query": "tablet stand",
+    "target_item": "wireless tablet stand",
+    "catalog": [
+      "stainless steel travel adapter",
+      "wireless tablet stand",
+      "aluminum webcam",
+      "breathable rice cooker"
+    ]
+  },
+  {
+    "task_id": "ws_0227",
+    "goal": "Find a wireless travel adapter and finish the order.",
+    "query": "travel adapter",
+    "target_item": "wireless travel adapter",
+    "catalog": [
+      "noise reducing yoga mat",
+      "wireless travel adapter",
+      "dual screen usb microphone",
+      "non slip power bank"
+    ]
+  },
+  {
+    "task_id": "ws_0228",
+    "goal": "Find a wireless yoga mat and finish the order.",
+    "query": "yoga mat",
+    "target_item": "wireless yoga mat",
+    "catalog": [
+      "fast charging laptop sleeve",
+      "wireless yoga mat",
+      "minimalist hiking backpack",
+      "ultra slim phone stand"
+    ]
+  },
+  {
+    "task_id": "ws_0229",
+    "goal": "Find a wireless laptop sleeve and finish the order.",
+    "query": "laptop sleeve",
+    "target_item": "wireless laptop sleeve",
+    "catalog": [
+      "travel friendly desk lamp",
+      "wireless laptop sleeve",
+      "heavy duty daily planner",
+      "magnetic mesh router"
+    ]
+  },
+  {
+    "task_id": "ws_0230",
+    "goal": "Find a wireless desk lamp and finish the order.",
+    "query": "desk lamp",
+    "target_item": "wireless desk lamp",
+    "catalog": [
+      "aluminum webcam",
+      "wireless desk lamp",
+      "rechargeable blender",
+      "multi device wireless mouse"
+    ]
+  },
+  {
+    "task_id": "ws_0231",
+    "goal": "Find a wireless webcam and finish the order.",
+    "query": "webcam",
+    "target_item": "wireless webcam",
+    "catalog": [
+      "dual screen usb microphone",
+      "wireless webcam",
+      "waterproof air fryer",
+      "low profile mechanical keyboard"
+    ]
+  },
+  {
+    "task_id": "ws_0232",
+    "goal": "Find a wireless usb microphone and finish the order.",
+    "query": "usb microphone",
+    "target_item": "wireless usb microphone",
+    "catalog": [
+      "minimalist hiking backpack",
+      "wireless usb microphone",
+      "breathable rice cooker",
+      "anti glare water bottle"
+    ]
+  },
+  {
+    "task_id": "ws_0233",
+    "goal": "Find a wireless hiking backpack and finish the order.",
+    "query": "hiking backpack",
+    "target_item": "wireless hiking backpack",
+    "catalog": [
+      "heavy duty daily planner",
+      "wireless hiking backpack",
+      "non slip power bank",
+      "temperature controlled running shoes"
+    ]
+  },
+  {
+    "task_id": "ws_0234",
+    "goal": "Find a wireless daily planner and finish the order.",
+    "query": "daily planner",
+    "target_item": "wireless daily planner",
+    "catalog": [
+      "rechargeable blender",
+      "wireless daily planner",
+      "ultra slim phone stand",
+      "quick release coffee grinder"
+    ]
+  },
+  {
+    "task_id": "ws_0235",
+    "goal": "Find a wireless blender and finish the order.",
+    "query": "blender",
+    "target_item": "wireless blender",
+    "catalog": [
+      "waterproof air fryer",
+      "wireless blender",
+      "magnetic mesh router",
+      "soft touch monitor arm"
+    ]
+  },
+  {
+    "task_id": "ws_0236",
+    "goal": "Find a wireless air fryer and finish the order.",
+    "query": "air fryer",
+    "target_item": "wireless air fryer",
+    "catalog": [
+      "breathable rice cooker",
+      "wireless air fryer",
+      "multi device wireless mouse",
+      "ergonomic noise cancelling headphones"
+    ]
+  },
+  {
+    "task_id": "ws_0237",
+    "goal": "Find a wireless rice cooker and finish the order.",
+    "query": "rice cooker",
+    "target_item": "wireless rice cooker",
+    "catalog": [
+      "non slip power bank",
+      "wireless rice cooker",
+      "low profile mechanical keyboard",
+      "portable air purifier"
+    ]
+  },
+  {
+    "task_id": "ws_0238",
+    "goal": "Find a wireless power bank and finish the order.",
+    "query": "power bank",
+    "target_item": "wireless power bank",
+    "catalog": [
+      "ultra slim phone stand",
+      "wireless power bank",
+      "anti glare water bottle",
+      "compact office chair"
+    ]
+  },
+  {
+    "task_id": "ws_0239",
+    "goal": "Find a wireless phone stand and finish the order.",
+    "query": "phone stand",
+    "target_item": "wireless phone stand",
+    "catalog": [
+      "magnetic mesh router",
+      "wireless phone stand",
+      "temperature controlled running shoes",
+      "lightweight tablet stand"
+    ]
+  },
+  {
+    "task_id": "ws_0240",
+    "goal": "Find a wireless mesh router and finish the order.",
+    "query": "mesh router",
+    "target_item": "wireless mesh router",
+    "catalog": [
+      "multi device wireless mouse",
+      "wireless mesh router",
+      "quick release coffee grinder",
+      "premium travel adapter"
+    ]
+  },
+  {
+    "task_id": "ws_0241",
+    "goal": "Find a stainless steel wireless mouse and finish the order.",
+    "query": "wireless mouse",
+    "target_item": "stainless steel wireless mouse",
+    "catalog": [
+      "portable mechanical keyboard",
+      "stainless steel wireless mouse",
+      "foldable monitor arm",
+      "noise reducing yoga mat"
+    ]
+  },
+  {
+    "task_id": "ws_0242",
+    "goal": "Find a stainless steel mechanical keyboard and finish the order.",
+    "query": "mechanical keyboard",
+    "target_item": "stainless steel mechanical keyboard",
+    "catalog": [
+      "compact water bottle",
+      "stainless steel mechanical keyboard",
+      "smart noise cancelling headphones",
+      "fast charging laptop sleeve"
+    ]
+  },
+  {
+    "task_id": "ws_0243",
+    "goal": "Find a stainless steel water bottle and finish the order.",
+    "query": "water bottle",
+    "target_item": "stainless steel water bottle",
+    "catalog": [
+      "lightweight running shoes",
+      "stainless steel water bottle",
+      "adjustable air purifier",
+      "travel friendly desk lamp"
+    ]
+  },
+  {
+    "task_id": "ws_0244",
+    "goal": "Find a stainless steel running shoes and finish the order.",
+    "query": "running shoes",
+    "target_item": "stainless steel running shoes",
+    "catalog": [
+      "premium coffee grinder",
+      "stainless steel running shoes",
+      "insulated office chair",
+      "aluminum webcam"
+    ]
+  },
+  {
+    "task_id": "ws_0245",
+    "goal": "Find a stainless steel coffee grinder and finish the order.",
+    "query": "coffee grinder",
+    "target_item": "stainless steel coffee grinder",
+    "catalog": [
+      "foldable monitor arm",
+      "stainless steel coffee grinder",
+      "wireless tablet stand",
+      "dual screen usb microphone"
+    ]
+  },
+  {
+    "task_id": "ws_0246",
+    "goal": "Find a stainless steel monitor arm and finish the order.",
+    "query": "monitor arm",
+    "target_item": "stainless steel monitor arm",
+    "catalog": [
+      "smart noise cancelling headphones",
+      "stainless steel monitor arm",
+      "stainless steel travel adapter",
+      "minimalist hiking backpack"
+    ]
+  },
+  {
+    "task_id": "ws_0247",
+    "goal": "Find a stainless steel noise cancelling headphones and finish the order.",
+    "query": "noise cancelling headphones",
+    "target_item": "stainless steel noise cancelling headphones",
+    "catalog": [
+      "adjustable air purifier",
+      "stainless steel noise cancelling headphones",
+      "noise reducing yoga mat",
+      "heavy duty daily planner"
+    ]
+  },
+  {
+    "task_id": "ws_0248",
+    "goal": "Find a stainless steel air purifier and finish the order.",
+    "query": "air purifier",
+    "target_item": "stainless steel air purifier",
+    "catalog": [
+      "insulated office chair",
+      "stainless steel air purifier",
+      "fast charging laptop sleeve",
+      "rechargeable blender"
+    ]
+  },
+  {
+    "task_id": "ws_0249",
+    "goal": "Find a stainless steel office chair and finish the order.",
+    "query": "office chair",
+    "target_item": "stainless steel office chair",
+    "catalog": [
+      "wireless tablet stand",
+      "stainless steel office chair",
+      "travel friendly desk lamp",
+      "waterproof air fryer"
+    ]
+  },
+  {
+    "task_id": "ws_0250",
+    "goal": "Find a stainless steel tablet stand and finish the order.",
+    "query": "tablet stand",
+    "target_item": "stainless steel tablet stand",
+    "catalog": [
+      "stainless steel travel adapter",
+      "stainless steel tablet stand",
+      "aluminum webcam",
+      "breathable rice cooker"
+    ]
+  },
+  {
+    "task_id": "ws_0251",
+    "goal": "Find a stainless steel travel adapter and finish the order.",
+    "query": "travel adapter",
+    "target_item": "stainless steel travel adapter",
+    "catalog": [
+      "noise reducing yoga mat",
+      "stainless steel travel adapter",
+      "dual screen usb microphone",
+      "non slip power bank"
+    ]
+  },
+  {
+    "task_id": "ws_0252",
+    "goal": "Find a stainless steel yoga mat and finish the order.",
+    "query": "yoga mat",
+    "target_item": "stainless steel yoga mat",
+    "catalog": [
+      "fast charging laptop sleeve",
+      "stainless steel yoga mat",
+      "minimalist hiking backpack",
+      "ultra slim phone stand"
+    ]
+  },
+  {
+    "task_id": "ws_0253",
+    "goal": "Find a stainless steel laptop sleeve and finish the order.",
+    "query": "laptop sleeve",
+    "target_item": "stainless steel laptop sleeve",
+    "catalog": [
+      "travel friendly desk lamp",
+      "stainless steel laptop sleeve",
+      "heavy duty daily planner",
+      "magnetic mesh router"
+    ]
+  },
+  {
+    "task_id": "ws_0254",
+    "goal": "Find a stainless steel desk lamp and finish the order.",
+    "query": "desk lamp",
+    "target_item": "stainless steel desk lamp",
+    "catalog": [
+      "aluminum webcam",
+      "stainless steel desk lamp",
+      "rechargeable blender",
+      "multi device wireless mouse"
+    ]
+  },
+  {
+    "task_id": "ws_0255",
+    "goal": "Find a stainless steel webcam and finish the order.",
+    "query": "webcam",
+    "target_item": "stainless steel webcam",
+    "catalog": [
+      "dual screen usb microphone",
+      "stainless steel webcam",
+      "waterproof air fryer",
+      "low profile mechanical keyboard"
+    ]
+  },
+  {
+    "task_id": "ws_0256",
+    "goal": "Find a stainless steel usb microphone and finish the order.",
+    "query": "usb microphone",
+    "target_item": "stainless steel usb microphone",
+    "catalog": [
+      "minimalist hiking backpack",
+      "stainless steel usb microphone",
+      "breathable rice cooker",
+      "anti glare water bottle"
+    ]
+  },
+  {
+    "task_id": "ws_0257",
+    "goal": "Find a stainless steel hiking backpack and finish the order.",
+    "query": "hiking backpack",
+    "target_item": "stainless steel hiking backpack",
+    "catalog": [
+      "heavy duty daily planner",
+      "stainless steel hiking backpack",
+      "non slip power bank",
+      "temperature controlled running shoes"
+    ]
+  },
+  {
+    "task_id": "ws_0258",
+    "goal": "Find a stainless steel daily planner and finish the order.",
+    "query": "daily planner",
+    "target_item": "stainless steel daily planner",
+    "catalog": [
+      "rechargeable blender",
+      "stainless steel daily planner",
+      "ultra slim phone stand",
+      "quick release coffee grinder"
+    ]
+  },
+  {
+    "task_id": "ws_0259",
+    "goal": "Find a stainless steel blender and finish the order.",
+    "query": "blender",
+    "target_item": "stainless steel blender",
+    "catalog": [
+      "waterproof air fryer",
+      "stainless steel blender",
+      "magnetic mesh router",
+      "soft touch monitor arm"
+    ]
+  },
+  {
+    "task_id": "ws_0260",
+    "goal": "Find a stainless steel air fryer and finish the order.",
+    "query": "air fryer",
+    "target_item": "stainless steel air fryer",
+    "catalog": [
+      "breathable rice cooker",
+      "stainless steel air fryer",
+      "multi device wireless mouse",
+      "ergonomic noise cancelling headphones"
+    ]
+  },
+  {
+    "task_id": "ws_0261",
+    "goal": "Find a stainless steel rice cooker and finish the order.",
+    "query": "rice cooker",
+    "target_item": "stainless steel rice cooker",
+    "catalog": [
+      "non slip power bank",
+      "stainless steel rice cooker",
+      "low profile mechanical keyboard",
+      "portable air purifier"
+    ]
+  },
+  {
+    "task_id": "ws_0262",
+    "goal": "Find a stainless steel power bank and finish the order.",
+    "query": "power bank",
+    "target_item": "stainless steel power bank",
+    "catalog": [
+      "ultra slim phone stand",
+      "stainless steel power bank",
+      "anti glare water bottle",
+      "compact office chair"
+    ]
+  },
+  {
+    "task_id": "ws_0263",
+    "goal": "Find a stainless steel phone stand and finish the order.",
+    "query": "phone stand",
+    "target_item": "stainless steel phone stand",
+    "catalog": [
+      "magnetic mesh router",
+      "stainless steel phone stand",
+      "temperature controlled running shoes",
+      "lightweight tablet stand"
+    ]
+  },
+  {
+    "task_id": "ws_0264",
+    "goal": "Find a stainless steel mesh router and finish the order.",
+    "query": "mesh router",
+    "target_item": "stainless steel mesh router",
+    "catalog": [
+      "multi device wireless mouse",
+      "stainless steel mesh router",
+      "quick release coffee grinder",
+      "premium travel adapter"
+    ]
+  },
+  {
+    "task_id": "ws_0265",
+    "goal": "Find a noise reducing wireless mouse and finish the order.",
+    "query": "wireless mouse",
+    "target_item": "noise reducing wireless mouse",
+    "catalog": [
+      "portable mechanical keyboard",
+      "noise reducing wireless mouse",
+      "foldable monitor arm",
+      "noise reducing yoga mat"
+    ]
+  },
+  {
+    "task_id": "ws_0266",
+    "goal": "Find a noise reducing mechanical keyboard and finish the order.",
+    "query": "mechanical keyboard",
+    "target_item": "noise reducing mechanical keyboard",
+    "catalog": [
+      "compact water bottle",
+      "noise reducing mechanical keyboard",
+      "smart noise cancelling headphones",
+      "fast charging laptop sleeve"
+    ]
+  },
+  {
+    "task_id": "ws_0267",
+    "goal": "Find a noise reducing water bottle and finish the order.",
+    "query": "water bottle",
+    "target_item": "noise reducing water bottle",
+    "catalog": [
+      "lightweight running shoes",
+      "noise reducing water bottle",
+      "adjustable air purifier",
+      "travel friendly desk lamp"
+    ]
+  },
+  {
+    "task_id": "ws_0268",
+    "goal": "Find a noise reducing running shoes and finish the order.",
+    "query": "running shoes",
+    "target_item": "noise reducing running shoes",
+    "catalog": [
+      "premium coffee grinder",
+      "noise reducing running shoes",
+      "insulated office chair",
+      "aluminum webcam"
+    ]
+  },
+  {
+    "task_id": "ws_0269",
+    "goal": "Find a noise reducing coffee grinder and finish the order.",
+    "query": "coffee grinder",
+    "target_item": "noise reducing coffee grinder",
+    "catalog": [
+      "foldable monitor arm",
+      "noise reducing coffee grinder",
+      "wireless tablet stand",
+      "dual screen usb microphone"
+    ]
+  },
+  {
+    "task_id": "ws_0270",
+    "goal": "Find a noise reducing monitor arm and finish the order.",
+    "query": "monitor arm",
+    "target_item": "noise reducing monitor arm",
+    "catalog": [
+      "smart noise cancelling headphones",
+      "noise reducing monitor arm",
+      "stainless steel travel adapter",
+      "minimalist hiking backpack"
+    ]
+  },
+  {
+    "task_id": "ws_0271",
+    "goal": "Find a noise reducing noise cancelling headphones and finish the order.",
+    "query": "noise cancelling headphones",
+    "target_item": "noise reducing noise cancelling headphones",
+    "catalog": [
+      "adjustable air purifier",
+      "noise reducing noise cancelling headphones",
+      "noise reducing yoga mat",
+      "heavy duty daily planner"
+    ]
+  },
+  {
+    "task_id": "ws_0272",
+    "goal": "Find a noise reducing air purifier and finish the order.",
+    "query": "air purifier",
+    "target_item": "noise reducing air purifier",
+    "catalog": [
+      "insulated office chair",
+      "noise reducing air purifier",
+      "fast charging laptop sleeve",
+      "rechargeable blender"
+    ]
+  },
+  {
+    "task_id": "ws_0273",
+    "goal": "Find a noise reducing office chair and finish the order.",
+    "query": "office chair",
+    "target_item": "noise reducing office chair",
+    "catalog": [
+      "wireless tablet stand",
+      "noise reducing office chair",
+      "travel friendly desk lamp",
+      "waterproof air fryer"
+    ]
+  },
+  {
+    "task_id": "ws_0274",
+    "goal": "Find a noise reducing tablet stand and finish the order.",
+    "query": "tablet stand",
+    "target_item": "noise reducing tablet stand",
+    "catalog": [
+      "stainless steel travel adapter",
+      "noise reducing tablet stand",
+      "aluminum webcam",
+      "breathable rice cooker"
+    ]
+  },
+  {
+    "task_id": "ws_0275",
+    "goal": "Find a noise reducing travel adapter and finish the order.",
+    "query": "travel adapter",
+    "target_item": "noise reducing travel adapter",
+    "catalog": [
+      "noise reducing yoga mat",
+      "noise reducing travel adapter",
+      "dual screen usb microphone",
+      "non slip power bank"
+    ]
+  },
+  {
+    "task_id": "ws_0276",
+    "goal": "Find a noise reducing yoga mat and finish the order.",
+    "query": "yoga mat",
+    "target_item": "noise reducing yoga mat",
+    "catalog": [
+      "fast charging laptop sleeve",
+      "noise reducing yoga mat",
+      "minimalist hiking backpack",
+      "ultra slim phone stand"
+    ]
+  },
+  {
+    "task_id": "ws_0277",
+    "goal": "Find a noise reducing laptop sleeve and finish the order.",
+    "query": "laptop sleeve",
+    "target_item": "noise reducing laptop sleeve",
+    "catalog": [
+      "travel friendly desk lamp",
+      "noise reducing laptop sleeve",
+      "heavy duty daily planner",
+      "magnetic mesh router"
+    ]
+  },
+  {
+    "task_id": "ws_0278",
+    "goal": "Find a noise reducing desk lamp and finish the order.",
+    "query": "desk lamp",
+    "target_item": "noise reducing desk lamp",
+    "catalog": [
+      "aluminum webcam",
+      "noise reducing desk lamp",
+      "rechargeable blender",
+      "multi device wireless mouse"
+    ]
+  },
+  {
+    "task_id": "ws_0279",
+    "goal": "Find a noise reducing webcam and finish the order.",
+    "query": "webcam",
+    "target_item": "noise reducing webcam",
+    "catalog": [
+      "dual screen usb microphone",
+      "noise reducing webcam",
+      "waterproof air fryer",
+      "low profile mechanical keyboard"
+    ]
+  },
+  {
+    "task_id": "ws_0280",
+    "goal": "Find a noise reducing usb microphone and finish the order.",
+    "query": "usb microphone",
+    "target_item": "noise reducing usb microphone",
+    "catalog": [
+      "minimalist hiking backpack",
+      "noise reducing usb microphone",
+      "breathable rice cooker",
+      "anti glare water bottle"
+    ]
+  },
+  {
+    "task_id": "ws_0281",
+    "goal": "Find a noise reducing hiking backpack and finish the order.",
+    "query": "hiking backpack",
+    "target_item": "noise reducing hiking backpack",
+    "catalog": [
+      "heavy duty daily planner",
+      "noise reducing hiking backpack",
+      "non slip power bank",
+      "temperature controlled running shoes"
+    ]
+  },
+  {
+    "task_id": "ws_0282",
+    "goal": "Find a noise reducing daily planner and finish the order.",
+    "query": "daily planner",
+    "target_item": "noise reducing daily planner",
+    "catalog": [
+      "rechargeable blender",
+      "noise reducing daily planner",
+      "ultra slim phone stand",
+      "quick release coffee grinder"
+    ]
+  },
+  {
+    "task_id": "ws_0283",
+    "goal": "Find a noise reducing blender and finish the order.",
+    "query": "blender",
+    "target_item": "noise reducing blender",
+    "catalog": [
+      "waterproof air fryer",
+      "noise reducing blender",
+      "magnetic mesh router",
+      "soft touch monitor arm"
+    ]
+  },
+  {
+    "task_id": "ws_0284",
+    "goal": "Find a noise reducing air fryer and finish the order.",
+    "query": "air fryer",
+    "target_item": "noise reducing air fryer",
+    "catalog": [
+      "breathable rice cooker",
+      "noise reducing air fryer",
+      "multi device wireless mouse",
+      "ergonomic noise cancelling headphones"
+    ]
+  },
+  {
+    "task_id": "ws_0285",
+    "goal": "Find a noise reducing rice cooker and finish the order.",
+    "query": "rice cooker",
+    "target_item": "noise reducing rice cooker",
+    "catalog": [
+      "non slip power bank",
+      "noise reducing rice cooker",
+      "low profile mechanical keyboard",
+      "portable air purifier"
+    ]
+  },
+  {
+    "task_id": "ws_0286",
+    "goal": "Find a noise reducing power bank and finish the order.",
+    "query": "power bank",
+    "target_item": "noise reducing power bank",
+    "catalog": [
+      "ultra slim phone stand",
+      "noise reducing power bank",
+      "anti glare water bottle",
+      "compact office chair"
+    ]
+  },
+  {
+    "task_id": "ws_0287",
+    "goal": "Find a noise reducing phone stand and finish the order.",
+    "query": "phone stand",
+    "target_item": "noise reducing phone stand",
+    "catalog": [
+      "magnetic mesh router",
+      "noise reducing phone stand",
+      "temperature controlled running shoes",
+      "lightweight tablet stand"
+    ]
+  },
+  {
+    "task_id": "ws_0288",
+    "goal": "Find a noise reducing mesh router and finish the order.",
+    "query": "mesh router",
+    "target_item": "noise reducing mesh router",
+    "catalog": [
+      "multi device wireless mouse",
+      "noise reducing mesh router",
+      "quick release coffee grinder",
+      "premium travel adapter"
+    ]
+  },
+  {
+    "task_id": "ws_0289",
+    "goal": "Find a fast charging wireless mouse and finish the order.",
+    "query": "wireless mouse",
+    "target_item": "fast charging wireless mouse",
+    "catalog": [
+      "portable mechanical keyboard",
+      "fast charging wireless mouse",
+      "foldable monitor arm",
+      "noise reducing yoga mat"
+    ]
+  },
+  {
+    "task_id": "ws_0290",
+    "goal": "Find a fast charging mechanical keyboard and finish the order.",
+    "query": "mechanical keyboard",
+    "target_item": "fast charging mechanical keyboard",
+    "catalog": [
+      "compact water bottle",
+      "fast charging mechanical keyboard",
+      "smart noise cancelling headphones",
+      "fast charging laptop sleeve"
+    ]
+  },
+  {
+    "task_id": "ws_0291",
+    "goal": "Find a fast charging water bottle and finish the order.",
+    "query": "water bottle",
+    "target_item": "fast charging water bottle",
+    "catalog": [
+      "lightweight running shoes",
+      "fast charging water bottle",
+      "adjustable air purifier",
+      "travel friendly desk lamp"
+    ]
+  },
+  {
+    "task_id": "ws_0292",
+    "goal": "Find a fast charging running shoes and finish the order.",
+    "query": "running shoes",
+    "target_item": "fast charging running shoes",
+    "catalog": [
+      "premium coffee grinder",
+      "fast charging running shoes",
+      "insulated office chair",
+      "aluminum webcam"
+    ]
+  },
+  {
+    "task_id": "ws_0293",
+    "goal": "Find a fast charging coffee grinder and finish the order.",
+    "query": "coffee grinder",
+    "target_item": "fast charging coffee grinder",
+    "catalog": [
+      "foldable monitor arm",
+      "fast charging coffee grinder",
+      "wireless tablet stand",
+      "dual screen usb microphone"
+    ]
+  },
+  {
+    "task_id": "ws_0294",
+    "goal": "Find a fast charging monitor arm and finish the order.",
+    "query": "monitor arm",
+    "target_item": "fast charging monitor arm",
+    "catalog": [
+      "smart noise cancelling headphones",
+      "fast charging monitor arm",
+      "stainless steel travel adapter",
+      "minimalist hiking backpack"
+    ]
+  },
+  {
+    "task_id": "ws_0295",
+    "goal": "Find a fast charging noise cancelling headphones and finish the order.",
+    "query": "noise cancelling headphones",
+    "target_item": "fast charging noise cancelling headphones",
+    "catalog": [
+      "adjustable air purifier",
+      "fast charging noise cancelling headphones",
+      "noise reducing yoga mat",
+      "heavy duty daily planner"
+    ]
+  },
+  {
+    "task_id": "ws_0296",
+    "goal": "Find a fast charging air purifier and finish the order.",
+    "query": "air purifier",
+    "target_item": "fast charging air purifier",
+    "catalog": [
+      "insulated office chair",
+      "fast charging air purifier",
+      "fast charging laptop sleeve",
+      "rechargeable blender"
+    ]
+  },
+  {
+    "task_id": "ws_0297",
+    "goal": "Find a fast charging office chair and finish the order.",
+    "query": "office chair",
+    "target_item": "fast charging office chair",
+    "catalog": [
+      "wireless tablet stand",
+      "fast charging office chair",
+      "travel friendly desk lamp",
+      "waterproof air fryer"
+    ]
+  },
+  {
+    "task_id": "ws_0298",
+    "goal": "Find a fast charging tablet stand and finish the order.",
+    "query": "tablet stand",
+    "target_item": "fast charging tablet stand",
+    "catalog": [
+      "stainless steel travel adapter",
+      "fast charging tablet stand",
+      "aluminum webcam",
+      "breathable rice cooker"
+    ]
+  },
+  {
+    "task_id": "ws_0299",
+    "goal": "Find a fast charging travel adapter and finish the order.",
+    "query": "travel adapter",
+    "target_item": "fast charging travel adapter",
+    "catalog": [
+      "noise reducing yoga mat",
+      "fast charging travel adapter",
+      "dual screen usb microphone",
+      "non slip power bank"
+    ]
+  },
+  {
+    "task_id": "ws_0300",
+    "goal": "Find a fast charging yoga mat and finish the order.",
+    "query": "yoga mat",
+    "target_item": "fast charging yoga mat",
+    "catalog": [
+      "fast charging laptop sleeve",
+      "fast charging yoga mat",
+      "minimalist hiking backpack",
+      "ultra slim phone stand"
+    ]
+  },
+  {
+    "task_id": "ws_0301",
+    "goal": "Find a fast charging laptop sleeve and finish the order.",
+    "query": "laptop sleeve",
+    "target_item": "fast charging laptop sleeve",
+    "catalog": [
+      "travel friendly desk lamp",
+      "fast charging laptop sleeve",
+      "heavy duty daily planner",
+      "magnetic mesh router"
+    ]
+  },
+  {
+    "task_id": "ws_0302",
+    "goal": "Find a fast charging desk lamp and finish the order.",
+    "query": "desk lamp",
+    "target_item": "fast charging desk lamp",
+    "catalog": [
+      "aluminum webcam",
+      "fast charging desk lamp",
+      "rechargeable blender",
+      "multi device wireless mouse"
+    ]
+  },
+  {
+    "task_id": "ws_0303",
+    "goal": "Find a fast charging webcam and finish the order.",
+    "query": "webcam",
+    "target_item": "fast charging webcam",
+    "catalog": [
+      "dual screen usb microphone",
+      "fast charging webcam",
+      "waterproof air fryer",
+      "low profile mechanical keyboard"
+    ]
+  },
+  {
+    "task_id": "ws_0304",
+    "goal": "Find a fast charging usb microphone and finish the order.",
+    "query": "usb microphone",
+    "target_item": "fast charging usb microphone",
+    "catalog": [
+      "minimalist hiking backpack",
+      "fast charging usb microphone",
+      "breathable rice cooker",
+      "anti glare water bottle"
+    ]
+  },
+  {
+    "task_id": "ws_0305",
+    "goal": "Find a fast charging hiking backpack and finish the order.",
+    "query": "hiking backpack",
+    "target_item": "fast charging hiking backpack",
+    "catalog": [
+      "heavy duty daily planner",
+      "fast charging hiking backpack",
+      "non slip power bank",
+      "temperature controlled running shoes"
+    ]
+  },
+  {
+    "task_id": "ws_0306",
+    "goal": "Find a fast charging daily planner and finish the order.",
+    "query": "daily planner",
+    "target_item": "fast charging daily planner",
+    "catalog": [
+      "rechargeable blender",
+      "fast charging daily planner",
+      "ultra slim phone stand",
+      "quick release coffee grinder"
+    ]
+  },
+  {
+    "task_id": "ws_0307",
+    "goal": "Find a fast charging blender and finish the order.",
+    "query": "blender",
+    "target_item": "fast charging blender",
+    "catalog": [
+      "waterproof air fryer",
+      "fast charging blender",
+      "magnetic mesh router",
+      "soft touch monitor arm"
+    ]
+  },
+  {
+    "task_id": "ws_0308",
+    "goal": "Find a fast charging air fryer and finish the order.",
+    "query": "air fryer",
+    "target_item": "fast charging air fryer",
+    "catalog": [
+      "breathable rice cooker",
+      "fast charging air fryer",
+      "multi device wireless mouse",
+      "ergonomic noise cancelling headphones"
+    ]
+  },
+  {
+    "task_id": "ws_0309",
+    "goal": "Find a fast charging rice cooker and finish the order.",
+    "query": "rice cooker",
+    "target_item": "fast charging rice cooker",
+    "catalog": [
+      "non slip power bank",
+      "fast charging rice cooker",
+      "low profile mechanical keyboard",
+      "portable air purifier"
+    ]
+  },
+  {
+    "task_id": "ws_0310",
+    "goal": "Find a fast charging power bank and finish the order.",
+    "query": "power bank",
+    "target_item": "fast charging power bank",
+    "catalog": [
+      "ultra slim phone stand",
+      "fast charging power bank",
+      "anti glare water bottle",
+      "compact office chair"
+    ]
+  },
+  {
+    "task_id": "ws_0311",
+    "goal": "Find a fast charging phone stand and finish the order.",
+    "query": "phone stand",
+    "target_item": "fast charging phone stand",
+    "catalog": [
+      "magnetic mesh router",
+      "fast charging phone stand",
+      "temperature controlled running shoes",
+      "lightweight tablet stand"
+    ]
+  },
+  {
+    "task_id": "ws_0312",
+    "goal": "Find a fast charging mesh router and finish the order.",
+    "query": "mesh router",
+    "target_item": "fast charging mesh router",
+    "catalog": [
+      "multi device wireless mouse",
+      "fast charging mesh router",
+      "quick release coffee grinder",
+      "premium travel adapter"
+    ]
+  },
+  {
+    "task_id": "ws_0313",
+    "goal": "Find a travel friendly wireless mouse and finish the order.",
+    "query": "wireless mouse",
+    "target_item": "travel friendly wireless mouse",
+    "catalog": [
+      "portable mechanical keyboard",
+      "travel friendly wireless mouse",
+      "foldable monitor arm",
+      "noise reducing yoga mat"
+    ]
+  },
+  {
+    "task_id": "ws_0314",
+    "goal": "Find a travel friendly mechanical keyboard and finish the order.",
+    "query": "mechanical keyboard",
+    "target_item": "travel friendly mechanical keyboard",
+    "catalog": [
+      "compact water bottle",
+      "travel friendly mechanical keyboard",
+      "smart noise cancelling headphones",
+      "fast charging laptop sleeve"
+    ]
+  },
+  {
+    "task_id": "ws_0315",
+    "goal": "Find a travel friendly water bottle and finish the order.",
+    "query": "water bottle",
+    "target_item": "travel friendly water bottle",
+    "catalog": [
+      "lightweight running shoes",
+      "travel friendly water bottle",
+      "adjustable air purifier",
+      "travel friendly desk lamp"
+    ]
+  },
+  {
+    "task_id": "ws_0316",
+    "goal": "Find a travel friendly running shoes and finish the order.",
+    "query": "running shoes",
+    "target_item": "travel friendly running shoes",
+    "catalog": [
+      "premium coffee grinder",
+      "travel friendly running shoes",
+      "insulated office chair",
+      "aluminum webcam"
+    ]
+  },
+  {
+    "task_id": "ws_0317",
+    "goal": "Find a travel friendly coffee grinder and finish the order.",
+    "query": "coffee grinder",
+    "target_item": "travel friendly coffee grinder",
+    "catalog": [
+      "foldable monitor arm",
+      "travel friendly coffee grinder",
+      "wireless tablet stand",
+      "dual screen usb microphone"
+    ]
+  },
+  {
+    "task_id": "ws_0318",
+    "goal": "Find a travel friendly monitor arm and finish the order.",
+    "query": "monitor arm",
+    "target_item": "travel friendly monitor arm",
+    "catalog": [
+      "smart noise cancelling headphones",
+      "travel friendly monitor arm",
+      "stainless steel travel adapter",
+      "minimalist hiking backpack"
+    ]
+  },
+  {
+    "task_id": "ws_0319",
+    "goal": "Find a travel friendly noise cancelling headphones and finish the order.",
+    "query": "noise cancelling headphones",
+    "target_item": "travel friendly noise cancelling headphones",
+    "catalog": [
+      "adjustable air purifier",
+      "travel friendly noise cancelling headphones",
+      "noise reducing yoga mat",
+      "heavy duty daily planner"
+    ]
+  },
+  {
+    "task_id": "ws_0320",
+    "goal": "Find a travel friendly air purifier and finish the order.",
+    "query": "air purifier",
+    "target_item": "travel friendly air purifier",
+    "catalog": [
+      "insulated office chair",
+      "travel friendly air purifier",
+      "fast charging laptop sleeve",
+      "rechargeable blender"
+    ]
+  },
+  {
+    "task_id": "ws_0321",
+    "goal": "Find a travel friendly office chair and finish the order.",
+    "query": "office chair",
+    "target_item": "travel friendly office chair",
+    "catalog": [
+      "wireless tablet stand",
+      "travel friendly office chair",
+      "travel friendly desk lamp",
+      "waterproof air fryer"
+    ]
+  },
+  {
+    "task_id": "ws_0322",
+    "goal": "Find a travel friendly tablet stand and finish the order.",
+    "query": "tablet stand",
+    "target_item": "travel friendly tablet stand",
+    "catalog": [
+      "stainless steel travel adapter",
+      "travel friendly tablet stand",
+      "aluminum webcam",
+      "breathable rice cooker"
+    ]
+  },
+  {
+    "task_id": "ws_0323",
+    "goal": "Find a travel friendly travel adapter and finish the order.",
+    "query": "travel adapter",
+    "target_item": "travel friendly travel adapter",
+    "catalog": [
+      "noise reducing yoga mat",
+      "travel friendly travel adapter",
+      "dual screen usb microphone",
+      "non slip power bank"
+    ]
+  },
+  {
+    "task_id": "ws_0324",
+    "goal": "Find a travel friendly yoga mat and finish the order.",
+    "query": "yoga mat",
+    "target_item": "travel friendly yoga mat",
+    "catalog": [
+      "fast charging laptop sleeve",
+      "travel friendly yoga mat",
+      "minimalist hiking backpack",
+      "ultra slim phone stand"
+    ]
+  },
+  {
+    "task_id": "ws_0325",
+    "goal": "Find a travel friendly laptop sleeve and finish the order.",
+    "query": "laptop sleeve",
+    "target_item": "travel friendly laptop sleeve",
+    "catalog": [
+      "travel friendly desk lamp",
+      "travel friendly laptop sleeve",
+      "heavy duty daily planner",
+      "magnetic mesh router"
+    ]
+  },
+  {
+    "task_id": "ws_0326",
+    "goal": "Find a travel friendly desk lamp and finish the order.",
+    "query": "desk lamp",
+    "target_item": "travel friendly desk lamp",
+    "catalog": [
+      "aluminum webcam",
+      "travel friendly desk lamp",
+      "rechargeable blender",
+      "multi device wireless mouse"
+    ]
+  },
+  {
+    "task_id": "ws_0327",
+    "goal": "Find a travel friendly webcam and finish the order.",
+    "query": "webcam",
+    "target_item": "travel friendly webcam",
+    "catalog": [
+      "dual screen usb microphone",
+      "travel friendly webcam",
+      "waterproof air fryer",
+      "low profile mechanical keyboard"
+    ]
+  },
+  {
+    "task_id": "ws_0328",
+    "goal": "Find a travel friendly usb microphone and finish the order.",
+    "query": "usb microphone",
+    "target_item": "travel friendly usb microphone",
+    "catalog": [
+      "minimalist hiking backpack",
+      "travel friendly usb microphone",
+      "breathable rice cooker",
+      "anti glare water bottle"
+    ]
+  },
+  {
+    "task_id": "ws_0329",
+    "goal": "Find a travel friendly hiking backpack and finish the order.",
+    "query": "hiking backpack",
+    "target_item": "travel friendly hiking backpack",
+    "catalog": [
+      "heavy duty daily planner",
+      "travel friendly hiking backpack",
+      "non slip power bank",
+      "temperature controlled running shoes"
+    ]
+  },
+  {
+    "task_id": "ws_0330",
+    "goal": "Find a travel friendly daily planner and finish the order.",
+    "query": "daily planner",
+    "target_item": "travel friendly daily planner",
+    "catalog": [
+      "rechargeable blender",
+      "travel friendly daily planner",
+      "ultra slim phone stand",
+      "quick release coffee grinder"
+    ]
+  },
+  {
+    "task_id": "ws_0331",
+    "goal": "Find a travel friendly blender and finish the order.",
+    "query": "blender",
+    "target_item": "travel friendly blender",
+    "catalog": [
+      "waterproof air fryer",
+      "travel friendly blender",
+      "magnetic mesh router",
+      "soft touch monitor arm"
+    ]
+  },
+  {
+    "task_id": "ws_0332",
+    "goal": "Find a travel friendly air fryer and finish the order.",
+    "query": "air fryer",
+    "target_item": "travel friendly air fryer",
+    "catalog": [
+      "breathable rice cooker",
+      "travel friendly air fryer",
+      "multi device wireless mouse",
+      "ergonomic noise cancelling headphones"
+    ]
+  },
+  {
+    "task_id": "ws_0333",
+    "goal": "Find a travel friendly rice cooker and finish the order.",
+    "query": "rice cooker",
+    "target_item": "travel friendly rice cooker",
+    "catalog": [
+      "non slip power bank",
+      "travel friendly rice cooker",
+      "low profile mechanical keyboard",
+      "portable air purifier"
+    ]
+  },
+  {
+    "task_id": "ws_0334",
+    "goal": "Find a travel friendly power bank and finish the order.",
+    "query": "power bank",
+    "target_item": "travel friendly power bank",
+    "catalog": [
+      "ultra slim phone stand",
+      "travel friendly power bank",
+      "anti glare water bottle",
+      "compact office chair"
+    ]
+  },
+  {
+    "task_id": "ws_0335",
+    "goal": "Find a travel friendly phone stand and finish the order.",
+    "query": "phone stand",
+    "target_item": "travel friendly phone stand",
+    "catalog": [
+      "magnetic mesh router",
+      "travel friendly phone stand",
+      "temperature controlled running shoes",
+      "lightweight tablet stand"
+    ]
+  },
+  {
+    "task_id": "ws_0336",
+    "goal": "Find a travel friendly mesh router and finish the order.",
+    "query": "mesh router",
+    "target_item": "travel friendly mesh router",
+    "catalog": [
+      "multi device wireless mouse",
+      "travel friendly mesh router",
+      "quick release coffee grinder",
+      "premium travel adapter"
+    ]
+  },
+  {
+    "task_id": "ws_0337",
+    "goal": "Find a aluminum wireless mouse and finish the order.",
+    "query": "wireless mouse",
+    "target_item": "aluminum wireless mouse",
+    "catalog": [
+      "portable mechanical keyboard",
+      "aluminum wireless mouse",
+      "foldable monitor arm",
+      "noise reducing yoga mat"
+    ]
+  },
+  {
+    "task_id": "ws_0338",
+    "goal": "Find a aluminum mechanical keyboard and finish the order.",
+    "query": "mechanical keyboard",
+    "target_item": "aluminum mechanical keyboard",
+    "catalog": [
+      "compact water bottle",
+      "aluminum mechanical keyboard",
+      "smart noise cancelling headphones",
+      "fast charging laptop sleeve"
+    ]
+  },
+  {
+    "task_id": "ws_0339",
+    "goal": "Find a aluminum water bottle and finish the order.",
+    "query": "water bottle",
+    "target_item": "aluminum water bottle",
+    "catalog": [
+      "lightweight running shoes",
+      "aluminum water bottle",
+      "adjustable air purifier",
+      "travel friendly desk lamp"
+    ]
+  },
+  {
+    "task_id": "ws_0340",
+    "goal": "Find a aluminum running shoes and finish the order.",
+    "query": "running shoes",
+    "target_item": "aluminum running shoes",
+    "catalog": [
+      "premium coffee grinder",
+      "aluminum running shoes",
+      "insulated office chair",
+      "aluminum webcam"
+    ]
+  },
+  {
+    "task_id": "ws_0341",
+    "goal": "Find a aluminum coffee grinder and finish the order.",
+    "query": "coffee grinder",
+    "target_item": "aluminum coffee grinder",
+    "catalog": [
+      "foldable monitor arm",
+      "aluminum coffee grinder",
+      "wireless tablet stand",
+      "dual screen usb microphone"
+    ]
+  },
+  {
+    "task_id": "ws_0342",
+    "goal": "Find a aluminum monitor arm and finish the order.",
+    "query": "monitor arm",
+    "target_item": "aluminum monitor arm",
+    "catalog": [
+      "smart noise cancelling headphones",
+      "aluminum monitor arm",
+      "stainless steel travel adapter",
+      "minimalist hiking backpack"
+    ]
+  },
+  {
+    "task_id": "ws_0343",
+    "goal": "Find a aluminum noise cancelling headphones and finish the order.",
+    "query": "noise cancelling headphones",
+    "target_item": "aluminum noise cancelling headphones",
+    "catalog": [
+      "adjustable air purifier",
+      "aluminum noise cancelling headphones",
+      "noise reducing yoga mat",
+      "heavy duty daily planner"
+    ]
+  },
+  {
+    "task_id": "ws_0344",
+    "goal": "Find a aluminum air purifier and finish the order.",
+    "query": "air purifier",
+    "target_item": "aluminum air purifier",
+    "catalog": [
+      "insulated office chair",
+      "aluminum air purifier",
+      "fast charging laptop sleeve",
+      "rechargeable blender"
+    ]
+  },
+  {
+    "task_id": "ws_0345",
+    "goal": "Find a aluminum office chair and finish the order.",
+    "query": "office chair",
+    "target_item": "aluminum office chair",
+    "catalog": [
+      "wireless tablet stand",
+      "aluminum office chair",
+      "travel friendly desk lamp",
+      "waterproof air fryer"
+    ]
+  },
+  {
+    "task_id": "ws_0346",
+    "goal": "Find a aluminum tablet stand and finish the order.",
+    "query": "tablet stand",
+    "target_item": "aluminum tablet stand",
+    "catalog": [
+      "stainless steel travel adapter",
+      "aluminum tablet stand",
+      "aluminum webcam",
+      "breathable rice cooker"
+    ]
+  },
+  {
+    "task_id": "ws_0347",
+    "goal": "Find a aluminum travel adapter and finish the order.",
+    "query": "travel adapter",
+    "target_item": "aluminum travel adapter",
+    "catalog": [
+      "noise reducing yoga mat",
+      "aluminum travel adapter",
+      "dual screen usb microphone",
+      "non slip power bank"
+    ]
+  },
+  {
+    "task_id": "ws_0348",
+    "goal": "Find a aluminum yoga mat and finish the order.",
+    "query": "yoga mat",
+    "target_item": "aluminum yoga mat",
+    "catalog": [
+      "fast charging laptop sleeve",
+      "aluminum yoga mat",
+      "minimalist hiking backpack",
+      "ultra slim phone stand"
+    ]
+  },
+  {
+    "task_id": "ws_0349",
+    "goal": "Find a aluminum laptop sleeve and finish the order.",
+    "query": "laptop sleeve",
+    "target_item": "aluminum laptop sleeve",
+    "catalog": [
+      "travel friendly desk lamp",
+      "aluminum laptop sleeve",
+      "heavy duty daily planner",
+      "magnetic mesh router"
+    ]
+  },
+  {
+    "task_id": "ws_0350",
+    "goal": "Find a aluminum desk lamp and finish the order.",
+    "query": "desk lamp",
+    "target_item": "aluminum desk lamp",
+    "catalog": [
+      "aluminum webcam",
+      "aluminum desk lamp",
+      "rechargeable blender",
+      "multi device wireless mouse"
+    ]
+  },
+  {
+    "task_id": "ws_0351",
+    "goal": "Find a aluminum webcam and finish the order.",
+    "query": "webcam",
+    "target_item": "aluminum webcam",
+    "catalog": [
+      "dual screen usb microphone",
+      "aluminum webcam",
+      "waterproof air fryer",
+      "low profile mechanical keyboard"
+    ]
+  },
+  {
+    "task_id": "ws_0352",
+    "goal": "Find a aluminum usb microphone and finish the order.",
+    "query": "usb microphone",
+    "target_item": "aluminum usb microphone",
+    "catalog": [
+      "minimalist hiking backpack",
+      "aluminum usb microphone",
+      "breathable rice cooker",
+      "anti glare water bottle"
+    ]
+  },
+  {
+    "task_id": "ws_0353",
+    "goal": "Find a aluminum hiking backpack and finish the order.",
+    "query": "hiking backpack",
+    "target_item": "aluminum hiking backpack",
+    "catalog": [
+      "heavy duty daily planner",
+      "aluminum hiking backpack",
+      "non slip power bank",
+      "temperature controlled running shoes"
+    ]
+  },
+  {
+    "task_id": "ws_0354",
+    "goal": "Find a aluminum daily planner and finish the order.",
+    "query": "daily planner",
+    "target_item": "aluminum daily planner",
+    "catalog": [
+      "rechargeable blender",
+      "aluminum daily planner",
+      "ultra slim phone stand",
+      "quick release coffee grinder"
+    ]
+  },
+  {
+    "task_id": "ws_0355",
+    "goal": "Find a aluminum blender and finish the order.",
+    "query": "blender",
+    "target_item": "aluminum blender",
+    "catalog": [
+      "waterproof air fryer",
+      "aluminum blender",
+      "magnetic mesh router",
+      "soft touch monitor arm"
+    ]
+  },
+  {
+    "task_id": "ws_0356",
+    "goal": "Find a aluminum air fryer and finish the order.",
+    "query": "air fryer",
+    "target_item": "aluminum air fryer",
+    "catalog": [
+      "breathable rice cooker",
+      "aluminum air fryer",
+      "multi device wireless mouse",
+      "ergonomic noise cancelling headphones"
+    ]
+  },
+  {
+    "task_id": "ws_0357",
+    "goal": "Find a aluminum rice cooker and finish the order.",
+    "query": "rice cooker",
+    "target_item": "aluminum rice cooker",
+    "catalog": [
+      "non slip power bank",
+      "aluminum rice cooker",
+      "low profile mechanical keyboard",
+      "portable air purifier"
+    ]
+  },
+  {
+    "task_id": "ws_0358",
+    "goal": "Find a aluminum power bank and finish the order.",
+    "query": "power bank",
+    "target_item": "aluminum power bank",
+    "catalog": [
+      "ultra slim phone stand",
+      "aluminum power bank",
+      "anti glare water bottle",
+      "compact office chair"
+    ]
+  },
+  {
+    "task_id": "ws_0359",
+    "goal": "Find a aluminum phone stand and finish the order.",
+    "query": "phone stand",
+    "target_item": "aluminum phone stand",
+    "catalog": [
+      "magnetic mesh router",
+      "aluminum phone stand",
+      "temperature controlled running shoes",
+      "lightweight tablet stand"
+    ]
+  },
+  {
+    "task_id": "ws_0360",
+    "goal": "Find a aluminum mesh router and finish the order.",
+    "query": "mesh router",
+    "target_item": "aluminum mesh router",
+    "catalog": [
+      "multi device wireless mouse",
+      "aluminum mesh router",
+      "quick release coffee grinder",
+      "premium travel adapter"
+    ]
+  }
+]

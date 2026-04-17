@@ -1,0 +1,210 @@
+[
+  {
+    "task_id": "ws_hard_0009",
+    "goal": "Buy a office chair for a demanding customer. It must be green, stay within $63, have rating >= 4.4, arrive within 4 days, and must not be refurbished. Search, inspect the candidate details, add the correct item to cart, and only then finish the order.",
+    "query": "office chair",
+    "target_item": "Apex ergonomic green office chair",
+    "search_queries": [
+      "office chair",
+      "green office chair",
+      "Apex green office chair",
+      "ergonomic green office chair"
+    ],
+    "constraints": {
+      "required_color": "green",
+      "required_brand": "Apex",
+      "max_price": 63,
+      "min_rating": 4.4,
+      "max_shipping_days": 4,
+      "forbidden_condition": "refurbished"
+    },
+    "catalog": [
+      {
+        "title": "Apex ergonomic green office chair pro",
+        "brand": "Apex",
+        "color": "green",
+        "price": 89,
+        "rating": 4.8,
+        "shipping_days": 4,
+        "condition": "new",
+        "features": [
+          "ergonomic",
+          "carbon filter",
+          "premium shell"
+        ]
+      },
+      {
+        "title": "Apex ergonomic blue office chair",
+        "brand": "Apex",
+        "color": "blue",
+        "price": 57,
+        "rating": 4.6,
+        "shipping_days": 7,
+        "condition": "new",
+        "features": [
+          "ergonomic",
+          "usb-c",
+          "bundle kit"
+        ]
+      },
+      {
+        "title": "Apex ergonomic green office chair",
+        "brand": "Apex",
+        "color": "green",
+        "price": 59,
+        "rating": 4.7,
+        "shipping_days": 3,
+        "condition": "new",
+        "features": [
+          "ergonomic",
+          "carbon filter",
+          "usb-c"
+        ]
+      },
+      {
+        "title": "Summit ergonomic green office chair refurbished",
+        "brand": "Summit",
+        "color": "green",
+        "price": 53,
+        "rating": 4.6,
+        "shipping_days": 4,
+        "condition": "refurbished",
+        "features": [
+          "ergonomic",
+          "carbon filter",
+          "warehouse return"
+        ]
+      },
+      {
+        "title": "Summit ergonomic green desk lamp",
+        "brand": "Summit",
+        "color": "green",
+        "price": 60,
+        "rating": 4.9,
+        "shipping_days": 3,
+        "condition": "new",
+        "features": [
+          "carbon filter",
+          "bundle discount"
+        ]
+      },
+      {
+        "title": "Apex ergonomic green office chair budget",
+        "brand": "Apex",
+        "color": "green",
+        "price": 51,
+        "rating": 3.9,
+        "shipping_days": 3,
+        "condition": "new",
+        "features": [
+          "ergonomic",
+          "budget shell"
+        ]
+      }
+    ]
+  },
+  {
+    "task_id": "ws_hard_0010",
+    "goal": "Buy a tablet stand for a demanding customer. It must be black, stay within $64, have rating >= 4.5, arrive within 2 days, and must not be refurbished. Search, inspect the candidate details, add the correct item to cart, and only then finish the order.",
+    "query": "tablet stand",
+    "target_item": "Northstar ergonomic black tablet stand",
+    "search_queries": [
+      "tablet stand",
+      "black tablet stand",
+      "Northstar black tablet stand",
+      "ergonomic black tablet stand"
+    ],
+    "constraints": {
+      "required_color": "black",
+      "required_brand": "Northstar",
+      "max_price": 64,
+      "min_rating": 4.5,
+      "max_shipping_days": 2,
+      "forbidden_condition": "refurbished"
+    },
+    "catalog": [
+      {
+        "title": "Northstar ergonomic black tablet stand pro",
+        "brand": "Northstar",
+        "color": "black",
+        "price": 91,
+        "rating": 4.9,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "ergonomic",
+          "mesh back",
+          "premium shell"
+        ]
+      },
+      {
+        "title": "Northstar ergonomic green tablet stand",
+        "brand": "Northstar",
+        "color": "green",
+        "price": 58,
+        "rating": 4.7,
+        "shipping_days": 5,
+        "condition": "new",
+        "features": [
+          "ergonomic",
+          "silent click",
+          "bundle kit"
+        ]
+      },
+      {
+        "title": "Northstar ergonomic black tablet stand",
+        "brand": "Northstar",
+        "color": "black",
+        "price": 60,
+        "rating": 4.8,
+        "shipping_days": 1,
+        "condition": "new",
+        "features": [
+          "ergonomic",
+          "mesh back",
+          "silent click"
+        ]
+      },
+      {
+        "title": "Bluebird ergonomic black tablet stand refurbished",
+        "brand": "Bluebird",
+        "color": "black",
+        "price": 54,
+        "rating": 4.7,
+        "shipping_days": 2,
+        "condition": "refurbished",
+        "features": [
+          "ergonomic",
+          "mesh back",
+          "warehouse return"
+        ]
+      },
+      {
+        "title": "Bluebird ergonomic black webcam",
+        "brand": "Bluebird",
+        "color": "black",
+        "price": 61,
+        "rating": 5.0,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "mesh back",
+          "bundle discount"
+        ]
+      },
+      {
+        "title": "Northstar ergonomic black tablet stand budget",
+        "brand": "Northstar",
+        "color": "black",
+        "price": 52,
+        "rating": 4.2,
+        "shipping_days": 2,
+        "condition": "new",
+        "features": [
+          "ergonomic",
+          "budget shell"
+        ]
+      }
+    ]
+  }
+]

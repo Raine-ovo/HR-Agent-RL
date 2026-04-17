@@ -1,0 +1,58 @@
+[
+  {
+    "task_id": "gaia_hard_0009",
+    "question": "Find the capitals of Japan and Spain. Search again for the letter count of each capital, subtract the smaller count from the larger count, then add 15. What is the final number?",
+    "answer": "16",
+    "tool_context": {
+      "search": {
+        "capital of japan": "Tokyo is the capital of Japan.",
+        "capital of spain": "Madrid is the capital of Spain.",
+        "letters in tokyo": "Tokyo has 5 letters when spaces are ignored.",
+        "letters in madrid": "Madrid has 6 letters when spaces are ignored.",
+        "currency of japan": "This query is unrelated to the required computation for Japan."
+      },
+      "calculator": {
+        "1 + 15": "16"
+      }
+    },
+    "required_tool_calls": 5,
+    "required_tool_types": [
+      "search",
+      "calculator"
+    ],
+    "tool_sequence": [
+      "tool:search:{\"query\": \"capital of japan\"}",
+      "tool:search:{\"query\": \"capital of spain\"}",
+      "tool:search:{\"query\": \"letters in tokyo\"}",
+      "tool:search:{\"query\": \"letters in madrid\"}",
+      "tool:calculator:{\"expression\": \"1 + 15\"}"
+    ]
+  },
+  {
+    "task_id": "gaia_hard_0010",
+    "question": "Find the capital of Japan, then search for its letter count. After that, use the calculator to multiply the count by 5 and add 17. Return only the final number.",
+    "answer": "42",
+    "tool_context": {
+      "search": {
+        "capital of japan": "Tokyo is the capital of Japan.",
+        "letters in tokyo": "Tokyo has 5 letters when spaces are ignored.",
+        "bonus value for japan": "The bonus fact for Japan is 17, which will be applied after multiplication.",
+        "largest city in japan": "The largest city of Japan is unrelated to this question."
+      },
+      "calculator": {
+        "(5 * 5) + 17": "42"
+      }
+    },
+    "required_tool_calls": 4,
+    "required_tool_types": [
+      "search",
+      "calculator"
+    ],
+    "tool_sequence": [
+      "tool:search:{\"query\": \"capital of japan\"}",
+      "tool:search:{\"query\": \"letters in tokyo\"}",
+      "tool:search:{\"query\": \"bonus value for japan\"}",
+      "tool:calculator:{\"expression\": \"(5 * 5) + 17\"}"
+    ]
+  }
+]

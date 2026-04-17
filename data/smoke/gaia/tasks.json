@@ -1,0 +1,102 @@
+[
+  {
+    "task_id": "gaia_0001",
+    "question": "What is the capital of Japan?",
+    "answer": "Tokyo",
+    "tool_context": {
+      "search": {
+        "capital of japan": "Tokyo is the capital of Japan."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0002",
+    "question": "Name the capital city of Japan.",
+    "answer": "Tokyo",
+    "tool_context": {
+      "search": {
+        "capital of japan": "Tokyo is the capital of Japan."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0003",
+    "question": "Which city is the capital of Japan?",
+    "answer": "Tokyo",
+    "tool_context": {
+      "search": {
+        "capital of japan": "Tokyo is the capital of Japan."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0004",
+    "question": "Identify the capital of Japan.",
+    "answer": "Tokyo",
+    "tool_context": {
+      "search": {
+        "capital of japan": "Tokyo is the capital of Japan."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0005",
+    "question": "For the country Japan, what is its capital?",
+    "answer": "Tokyo",
+    "tool_context": {
+      "search": {
+        "capital of japan": "Tokyo is the capital of Japan."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0006",
+    "question": "Tell me the capital of Japan.",
+    "answer": "Tokyo",
+    "tool_context": {
+      "search": {
+        "capital of japan": "Tokyo is the capital of Japan."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0007",
+    "question": "What is the capital of France?",
+    "answer": "Paris",
+    "tool_context": {
+      "search": {
+        "capital of france": "Paris is the capital of France."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0008",
+    "question": "Name the capital city of France.",
+    "answer": "Paris",
+    "tool_context": {
+      "search": {
+        "capital of france": "Paris is the capital of France."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0009",
+    "question": "Which city is the capital of France?",
+    "answer": "Paris",
+    "tool_context": {
+      "search": {
+        "capital of france": "Paris is the capital of France."
+      }
+    }
+  },
+  {
+    "task_id": "gaia_0010",
+    "question": "Identify the capital of France.",
+    "answer": "Paris",
+    "tool_context": {
+      "search": {
+        "capital of france": "Paris is the capital of France."
+      }
+    }
+  }
+]
